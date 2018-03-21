@@ -6,4 +6,4 @@
 
 #### Visão do usuário Rajesh
 
-![Version 1.0: Rajesh](img/richpicture_version/persona_rajesh.png)
+![Version 1.0: Rajesh](img/richpicture_version/persona_rajesh.jpg)
