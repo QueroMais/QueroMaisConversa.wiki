@@ -1,0 +1,29 @@
+**Privacidade/Segurança**
+
+* Bloquear usuários
+* Restringir compartilhamento do “última vez visto”
+* Restringir quem pode ligar pra você
+* Definir uma senha para bloquear o aplicativo
+* Auto-destrição da conta (dado um período definido de inatividade)
+* Mandar mensagens que se autodestroem após um periódo de tempo
+
+**Notificações**
+
+* Possibilidade de desativar notificações (por 1h, 4h, 18h, 3 dias ou pra sempre) tanto para grupos quanto para contatos
+
+**Grupos**
+
+* Criação de grupos de até 200 membros
+* Criação de supergrupos de até 100000 membros
+* Fixação de mensagens
+* Definição de links curtos
+* Criação de bots através da API do Telegram
+
+**Outros/Geral**
+
+* Baseado na nuvem, você pode acessar suas mensagens em outros dispositivos
+* Enviar qualquer tipo de arquivo
+* Upload de arquivos de até 1.5 GB cada
+* Armazenamento na nuvem, através das Mensagens Salvas
+* Definir um username para facilitar a adição de amigos
+
