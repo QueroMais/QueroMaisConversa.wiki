@@ -1,5 +1,6 @@
 #### **RichPicture**
 [[1.0|RichPicture-1.0]]
+[[1.5|RichPicture-1.5]]
 
 #### **Argumentação**
 [[1.0|]]
