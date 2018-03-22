@@ -14,6 +14,6 @@ Data|Descrição|Autor
 ![Version 1.0](img/richpicture_version/richpicture_1.0.png)
 
 
-### Visão do usuário Rajesh
+### Visão da Persona Rajesh
 
 ![Version 1.0: Rajesh](img/richpicture_version/persona_rajesh.jpg)
