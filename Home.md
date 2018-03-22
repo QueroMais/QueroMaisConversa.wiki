@@ -1,5 +1,6 @@
 ## Bem vindos
-Welcome to the Requisitos-2018-1 wiki!
+
+Bem vindos ao repositório do GitHub da disciplina Requisitos de Software turma A 2018/1.
 
 ## **Componentes do grupo**
 
