@@ -8,6 +8,7 @@ Data|Descrição|Autor
 18/03/18|Confecção do RichPicture 1.0|Cleber, Guilherme, Felipe, Lucas Siqueira, Lucas Pereira, Lucas Hiroshi, Mateus
 19/03/18|Confecção do RichPicture da Persona Rajesh|Lucas Hiroshi, Cleber
 
+___
 
 ### Visão da aplicação
 
