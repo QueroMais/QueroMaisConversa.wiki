@@ -1,4 +1,17 @@
+## Argumentation 1.0
+
+### Histórico
+
+Data|Descrição|Autor
+-|-|-
+
+___
+
+### Grafo ACE
+
 ![argumentação](img/argumentacao/argumentacao.png)
+
+#### Legendas
 
 - i(P1): 3,2 bilhões de pessoas tem acesso à internet no mundo;
 - I(P2): Pessoas tem a necessidade de se comunicado;
