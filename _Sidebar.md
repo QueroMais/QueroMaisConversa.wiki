@@ -10,4 +10,4 @@
 
 #### **Pontos de controle**
 
-[[19/03|ponto_controle_1]]
+[[19/03|Ponto-de-Controle-1]]
