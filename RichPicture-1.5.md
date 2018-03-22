@@ -7,6 +7,6 @@ Data|Descrição|Autor
 
 ___
 
-### Versão da Aplicação
+### Visão da aplicação
 
 ![Version 1.5](img/richpicture_version/richpicture_1.5.jpg)
