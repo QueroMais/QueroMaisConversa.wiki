@@ -13,6 +13,7 @@
 
 **Grupos**
 
+* Criação de canais de comunicação
 * Criação de grupos de até 200 membros
 * Criação de supergrupos de até 100000 membros
 * Fixação de mensagens
