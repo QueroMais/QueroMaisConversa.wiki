@@ -20,6 +20,13 @@
 * Definição de links curtos
 * Criação de bots através da API do Telegram
 
+**Perfil**
+
+* Adicionar/editar nome  
+* Adicionar/alterar foto para que outros usuários visualizem
+* Adicionar/editar nome de usuário para identificação única
+* Adicionar/editar algumas linhas em que qualquer pessoa que abra o perfil possa ver
+
 **Outros/Geral**
 
 * Baseado na nuvem, você pode acessar suas mensagens em outros dispositivos
