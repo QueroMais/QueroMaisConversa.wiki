@@ -34,4 +34,4 @@
 * Upload de arquivos de até 1.5 GB cada
 * Armazenamento na nuvem, através das Mensagens Salvas
 * Definir um username para facilitar a adição de amigos
-
+* Criação de contatos dentro do próprio serviço
