@@ -8,6 +8,20 @@
 
  + [[Funcionalidades|]]
 
+ + [[Observação|Observation]]
+
+ + [[Introspecção|Insight]]
+
+ + [[Prototipação|Prototyping]]
+
+ + [[Questionário|Questionnaire]]
+
+ + [[MoSCoW|Moscow]]
+
+ + [[First Things First|FTF]]
+
+ + [[House of Quality|HoQ]]
+
 #### **Modelagem**
 
 #### **Analise**
