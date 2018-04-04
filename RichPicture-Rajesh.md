@@ -1,0 +1,11 @@
+## Persona Rajesh
+
+Data|Descrição|Autor
+-|-|-
+04/04/18|Criação da página para Persona Rajesh|Guilherme
+
+___
+
+A _persona_ Rajesh é o focada no usuário da pessoa comum que só deseja se comunicar com amigos e outras pessoas.
+
+![Version 1.0: Rajesh](img/richpicture_version/persona_rajesh.jpg)
