@@ -31,3 +31,6 @@
  + [[19/03|Ponto-de-Controle-1]]
 
  + [[28/03|Ponto-de-Controle-2]]
+
+#### **Scrum Master**
+ + [[Scrum Master|Scrum-Master]]
