@@ -31,7 +31,7 @@ os dados necessários em uma pesquisa, análise ou avaliação.
 5 - O que você mais utiliza no telegram?
 ![Utilidade](img/questionario/tipo_uso.png)
 
-### Referencias
+### Referências
 -----
 
 - [1] SIMONE DINIZ JUNQUEIRO BARBOSA, BRUNO SANTANA DA SILVA, Interação Humano-Computador, 1a Edição, Editora Campus, 2010.
