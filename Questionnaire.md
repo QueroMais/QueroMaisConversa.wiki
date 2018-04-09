@@ -22,6 +22,7 @@ os dados necessários em uma pesquisa, análise ou avaliação.
 ![Você usa outro mensageiro](img/questionario/praque_uso.png)
 
 3 - Por quê você utiliza outro mensageiro, o que falta ao telegram para suprir suas necessidades. Sugestões ou melhorias:
+
 ![Sugestôes e melhorias](img/questionario/pergunta_aberta.png)
 
 4 - Qual a frequência que você utiliza o app?
