@@ -31,6 +31,9 @@ os dados necessários em uma pesquisa, análise ou avaliação.
 5 - O que você mais utiliza no telegram?
 ![Utilidade](img/questionario/tipo_uso.png)
 
+6 - Dê uma nota para a interface do telegram:
+![Interface](img/questionario/interface.png)
+
 ### Referências
 -----
 
