@@ -4,7 +4,7 @@
 
  + [[Argumentações|Argumentation-Version]]
 
-#### **Elicitação**
+#### **Elicitação e Priorização**
 
  + [[Funcionalidades|]]
 
