@@ -1,6 +1,6 @@
 ### Módulos
 -----
-
+![Módulos](img/moscow/modulos.png)
 ### Módulo de Chat
 -----
 
