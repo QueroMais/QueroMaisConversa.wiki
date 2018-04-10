@@ -1,3 +1,10 @@
+### Histórico
+
+Data|Descrição|Autor
+-|-|-
+27/03/18|Desenvolvimento da observação|Lucas Siqueira e Felipe Borges
+
+
 ### Observação
 
 O usuário ao criar sua conta no Telegram:
