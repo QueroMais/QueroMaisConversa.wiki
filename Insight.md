@@ -1,3 +1,9 @@
+### Histórico
+
+Data|Descrição|Autor
+-|-|-
+27/03/18|Desenvolvimento da Introspecção|Lucas Siqueira e Felipe Borges
+
 ### Introspecção
 
 
