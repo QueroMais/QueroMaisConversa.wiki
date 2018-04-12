@@ -1,8 +1,8 @@
 ### Histórico
 
-Data|Descrição|Autor
--|-|-
-27/03/18|Confecção do questionário|Cleber Júnior
+|Data|Descrição|Autor|
+|-|-|-|
+|27/03/18|Confecção do questionário|Cleber Júnior|
 
 ### Introdução
 -----
