@@ -15,7 +15,7 @@ ____________
 #### Abrir um chat secreto
 
 |**Título:**|abrir um chat secreto|
-|-----------|---------------------|
+|:---------:|:--------------------|
 |**Objetivo:**|Descrever o fluxo de um [usuário]() abrindo um [chat]() secreto para conversar com um [contato]()|
 |**Contexto:**|Estar logado.<br/> Estar [conectado]() a internet.<br/> Ter o [contato]().
 |**Atores:**|Usuários|
@@ -26,7 +26,7 @@ ____________
 #### Adicionar à lista negra
 
 |**Título:**|adicionar à lista negra|
-|-----------|---------------------|
+|:---------:|:----------------------|
 |**Objetivo:**|Adicionar um [usuário]() à [lista negra]()|
 |**Contexto:**|Ser [administrador]() do [grupo]()|
 |**Atores:**|[Usuário]()|
@@ -37,7 +37,7 @@ ____________
 #### Adicionar um bot
 
 |**Título:**|adicionar um bot|
-|-----------|----------------|
+|:---------:|:---------------|
 |**Objetivo:**|Descrever os passos necessários para adicionar um [bot]() em um [chat]() do [telegram]()|
 |**Contexto:**|Ser [administrador]() do [grupo]()|
 |**Atores:**|Qualquer [administrador]() do [grupo]()|
@@ -48,7 +48,7 @@ ____________
 #### Apagar contato
 
 |**Título:**|apagar contato|
-|-----------|--------------|
+|:---------:|:-------------|
 |**Objetivo:**|Apagar um [contato]()|
 |**Contexto:**|Ter algum [contato]() para apagar|
 |**Atores:**|[Usuário]()|
@@ -59,7 +59,7 @@ ____________
 #### Conversar com contato
 
 |**Título:**|conversar com contato|
-|-----------|------------------------|
+|:---------:|:--------------------|
 |**Objetivo:**|Descrever o fluxo de uma conversa entre dois usuários|
 |**Contexto:**|Ter acessoa à internet|
 |**Atores:**|[Usuários]()|
@@ -70,13 +70,201 @@ ____________
 #### Convidar amigos
 
 |**Título:**|convidar amigos|
-|-----------|---------------|
+|:---------:|:---------------|
 |**Objetivo:**|Convidar amigos que não utilizam o [telegram]()|
 |**Contexto:**|Ter acesso à internet.<br> Estar logado no [telegram]().<br> Ter um [contato]() que não utiliza o [telegram]().|
 |**Atores:**|[Usuário]()|
 |**Recursos:**|Acesso ao aplicativo do [telegram]().<br> Amigos para convidar para o [telegram]().|
 |**Exceção:**|A [internet cair]() durante o processo|
 |**Episódios:**|O [usuário]() clica no menu lateral.<br> O [usuário]() seleciona a opção convidar amigos.<br> O [usuário]() seleciona os amigos que ele quer convidar e confirma.|
+
+#### Convidar para o grupo via link
+
+|**Título:**|convidar para o grupo via link|
+|:---------:|:-----------------------------|
+|**Objetivo:**|Criar [links]() para que [usuários]() possam ingressar em [grupos]()|
+|**Contexto:**|Ter acesso à internet.<br> Ser membro do [grupo](), [supergrupo]() ou [canal]().|
+|**Atores:**|[Usuários]()|
+|**Recursos:**|Aplicativo do [telegram]() instalado e atualizado para uma versão que suporte essa funcionalidade|
+|**Exceção:**|O [usuário]() convidado não possuir [cadastro]() no [telegram]()|
+|**Episódios:**|O [usuário]() clica no menu de opções do [grupo]().<br>O [usuário]() seleciona a opção adicionar membro.<br> O [usuário]() seleciona a opção convidar para o [grupo]() via [link]().<br> O [usuário]() envia o [link]() gerado para quem quiser convidar.|
+
+#### Criando supergrupo
+
+|**Título:**|criando supergrupo|
+|:---------:|:-----------------|
+|**Objetivo:**|Criar um [supergrupo]() para conseguir se comunicar com uma grande quantidade de [usuários]() ao mesmo tempo|
+|**Contexto:**|Ter acesso à internet.<br> Ter pelo menos um [contato]().|
+|**Atores:**|[Usuários]()|
+|**Recursos:**|Aplicativo do [telegram]() instalado e atualizado para uma versão que suporte essa funcionalidade|
+|**Exceção:**|Não ter nenhum [contato]() para compor o [grupo]().<br> Tentar acrescentar mais que cem mil [usuários]() ao [supergrupo]().|
+|**Episódios:**|O [usuário]() clica em criar [grupo]().<br> O [usuário]() seleciona os contatos para compor o [grupo]().<br> **Restrição:** Pode-se selecionar até 200 [usuários]().<br> O [usuário]() confirma a opção de criar [grupo]().<br> O [usuário]() clica no menu de opções do [grupo]().<br> O [usuário]() seleciona a opção converter a [supergrupo]().|
+
+#### Criar canal
+
+|**Título:**|criar canal|
+|:---------:|:----------|
+|**Objetivo:**|Criar um [canal]() de comunicação para conseguir enviar informação para usuários em grande escala|
+|**Contexto:**|Ter acesso à internet.<br> Ter pelo menos um [contato]().|
+|**Atores:**|[Usuários]()|
+|**Recursos:**|Aplicativo do [telegram]() instalado e atualizado para uma versão que suporte essa funcionalidade|
+|**Exceção:**|Não ter nenhum [contato]() para compor o [canal]()|
+|**Episódios:**|O [usuário]() clica em criar [canal]().<br> O [usuário]() seleciona os contatos para compor o [canal]().<br> O [usuário]() confirma a opção de [criar grupo]().|
+
+#### Criar grupo
+
+|**Título:**|criar grupo|
+|:---------:|:----------|
+|**Objetivo:**|Criar um [grupo]() para me comunicar com mais de um [contato]() ao mesmo tempo|
+|**Contexto:**|Ter acesso à internet.<br> Ter pelo menos um [contato]().|
+|**Atores:**|[Usuários]()|
+|**Recursos:**|Aplicativo do [telegram]() instalado e atualizado para uma versão que suporte essa funcionalidade|
+|**Exceção:**|Não ter nenhum [contato]() para compor o [grupo]()|
+|**Episódios:**|O [usuário]() clica em [criar grupos]().<br> O [usuário]() seleciona os [contatos]() para compor o [grupo]().<br> **Restrição:** Pode-se selecionar até 200 membros.|
+
+#### Definir papel de parede
+
+|**Título:**|definir papel de parede|
+|:---------:|:----------------------|
+|**Objetivo:**|Definir [papel de parede]() para um [grupo]() específico|
+|**Contexto:**|Ter acesso à internet.<br> Ter uma imagem para definir como [papel de parede]().|
+|**Atores:**|[Usuários]()|
+|**Recursos:**|Aplicativo do [telegram]() instalado e atualizado para uma versão que suporte essa funcionalidade|
+|**Exceção:**|Não possuir uma imagem para definir|
+|**Episódios:**|O [usuário]() seleciona um [grupo]().<br> O [usuário]() clica no menu de opções do [grupo]().<br> O [usuário]() clica na opção definir [papel de parede]().<br> O [usuário]() seleciona a imagem de [papel de parede]() e confirma.|
+
+#### Enviar arquivos
+
+|**Título:**|enviar arquivos|
+|:---------:|:--------------|
+|**Objetivo:**|Enviar arquivos de qualquer tipo de extensão|
+|**Contexto:**|Ter acesso à internet.<br> Possuir um arquivo para enviar.|
+|**Atores:**|[Usuários]()|
+|**Recursos:**|Aplicativo do [telegram]() instalado e atualizado para uma versão que suporte essa funcionalidade|
+|**Exceção:**|A [internet cair]() durante o envio do arquivo|
+|**Episódios:**|O [usuário]() seleciona o [chat]() que ele deseja enviar o arquivo.<br> **Restrição:** O [chat]() pode ser um [grupo](), [supergrupo](), [canal]() ou um [contato]().<br> O [usuário]() clica na opção de enviar arquivo.<br> O [usuário]() seleciona o tipo de arquivo desejado.<br> O [usuário]() seleciona o arquivo.<br>O [usuário]() clica em enviar arquivo.|
+
+#### Enviar áudio 
+
+|**Título:**|enviar áudio|
+|:---------:|:-----------|
+|**Objetivo:**|Enviar uma mensagem de voz para um [contato](), [grupo](), [supergrupo]() ou [canal]()|
+|**Contexto:**|Estar [conectado]() à internet.|
+|**Atores:**|[Usuário]()|
+|**Recursos:**|Aplicativo do [telegram]() instalado e atualizado para uma versão que suporte essa funcionalidade|
+|**Exceção:**|A [internet cair]() durante o envio da mensagem de voz|
+|**Episódios:**|O [usuário]() seleciona o [grupo](), [supergrupo](), [canal]() ou [contato]() que ele deseje enviar o [áudio]().<br> O [usuário]() pressiona o botão de enviar [áudio]() e continua pressionando até finalizar a mensagem.<br> Ao soltar o botão de enviar [áudio]() a mensagem será enviada automaticamente.|
+
+#### Enviar sticker
+
+|**Título:**|enviar sticker|
+|:---------:|:-------------|
+|**Objetivo:**|Enviar [sticker]() para um [contato](), [grupo](), [supergrupo]() ou [canal]()|
+|**Contexto:**|Estar [conectado]() à internet|
+|**Atores:**|[Usuário]()|
+|**Recursos:**|Aplicativo do [telegram]() instalado e atualizado para uma versão que suporte essa funcionalidade|
+|**Exceção:**|A [internet cair]() durante o envio do [sticker]()|
+|**Episódios:**|O [usuário]() seleciona o [chat]() que ele deseje enviar o [sticker]().<br> O [usuário]() clica no ícone do [sticker]().<br> O [usuário]() seleciona um [sticker]().|
+
+#### Fixar mensagem
+
+|**Título:**|fixar mensagem|
+|:---------:|:---------------|
+|**Objetivo:**|Fixar mensagem para destacá-la aos demais membros|
+|**Contexto:**|Ter acesso à internet.<br> Ter recebido ou enviado alguma mensagem.|
+|**Atores:**|[Usuários]()|
+|**Recursos:**|Aplicativo do [telegram]() instalado e atualizado para uma versão que suporte essa funcionalidade|
+|**Exceção:**|Não existirem mensagens enviadas antes|
+|**Episódios:**|O [usuário]() seleciona um [chat]().<br> **Restrição:** O [chat]() pode ser um [grupo](), [supergrupo](), [canal]() ou um [contato]().<br> O [usuário]() seleciona uma mensagem que ele queira fixar.<br> O [usuário]() clica em fixar mensagem.|
+
+#### ligar para um contato
+
+|**Título:**|ligar para um contato|
+|:---------:|:--------------------|
+|**Objetivo:**|Descrever como será feito a chamada no [telegram]()|
+|**Contexto:**||Estar [conectado]() à internet.<br> Possuir o [contato]().
+|**Atores:**|[Usuário]()|
+|**Recursos:**|Aplicativo do [telegram]() instalado e atualizado para um versão que suporte essa funcionalidade|
+|**Exceção:**|A [internet cair]() durante o procedimento.|
+|**Episódios:**|Clica na área de [contatos]().<br> **Restrição:** Necessita ter o [contato]() adicionado antes.<br> Seleciona o [contato]() para o qual quer ligar.<br> Clica na descrição ou menu de opções e depois clica no ícone para iniciar a chamada com o [contato]().|
+
+#### Limpar histórico de mensagens
+
+|**Título:**|limpar histórico de mensagens|
+|:---------:|:----------------------------|
+|**Objetivo:**|Limpar histórico de mensagens de um [chat]()|
+|**Contexto:**|Ter conversas em um [chat]()|
+|**Atores:**|[Usuário]()|
+|**Recursos:**|Ter acesso ao aplicativo do [telegram]()|
+|**Exceção:**||
+|**Episódios:**|O [usuário]() seleciona um [chat]().<br> O [usuário]() clina no menu.<br> O [usuário]() seleciona a opção limpar histórico e confirma.|
+
+#### Notificações
+
+|**Título:**|notificações|
+|:---------:|:-----------|
+|**Objetivo:**|Definir o fluxo de uma [notificação]()|
+|**Contexto:**|Ter acesso à internet.<br> Ter o aplicativo instalado.<br> Ter recebido alguma mensagem.|
+|**Atores:**|[Usuário]()|
+|**Recursos:**|Aplicativo do [telegram]() instalado e atualizado para uma versão que suporte essa funcionalidade|
+|**Exceção:**|Não ter acesso à internet|
+|**Episódios:**|Entrar em um [grupo](), [canal]() ou [supergrupo]().<br> Receber notificações de algum [grupo](), [canal]() ou [supergrupo]().<br> **Restrição:** Para cada tipo de [chat]() existe um nível de [notificação]() diferente.|
+
+#### Realizar chamada de vídeo com um contato
+
+|**Título:**|realizar chamada de vídeo com um contato|
+|:---------:|:---------------------------------------|
+|**Objetivo:**|Descrever como é realizada uma chamada de vídeo no [telegram]().|
+|**Contexto:**|Estar [conectado]() a internet.<br> Possuir o [contato]().|
+|**Atores:**|[Usuário]()|
+|**Recursos:**|Celular com [câmera]() e o aplicativo [telegram]() instalado e atualizado.|
+|**Exceção:**|A [internet cair]() durante o procedimento.<br> A bateria do celular acabar durante o procedimento.|
+|**Episódios:**|Clica na área de [contatos]().<br> Seleciona o [contato]() com que deseja realizar chamada de vídeo.<br> Clica na descrição ou menu de opções.<br> Clica no ícone para de iniciar chamada de vídeo com o [contato]().|
+
+#### Sair de grupo, supergrupo ou canal
+
+|**Título:**|sair de grupo, supergrupo ou canal|
+|:---------:|:---------------------------------|
+|**Objetivo:**|Sair de um [grupo](), [supergrupo]() ou [canal]()|
+|**Contexto:**|Ter acesso à internet.
+Estar em algum [grupo](), [supergrupo]() ou [canal]()|
+|**Atores:**|[Usuário]()|
+|**Recursos:**|	Aplicativo do [telegram]() instalado e atualizado para uma versão que suporte essa funcionalidade|
+|**Exceção:**||
+|**Episódios:**|O [usuário]() seleciona algum [grupo](), [supergrupo]() ou [canal]().<br> O [usuário]() clica no menu de opções do [grupo]().<br> O [usuário]() seleciona a opção sair do [grupo]().|
+
+#### Selecionar timer de autodestruição de mensagem em um chat secreto
+
+|**Título:**|selecionar timer de autodestruição de mensagem em um chat secreto|
+|:---------:|:-----------------------------|
+|**Objetivo:**|Descrever o fluxo de um [usuário]() definindo o tempo de autodestruição de uma mensagem em um [chat]() secreto.|
+|**Contexto:**|Estar logado.<br> Ter o [chat]() secreto.|
+|**Atores:**|[Usuário]()|
+|**Recursos:**|Aplicativo do [telegram]() instalado e atualizado, na plataforma que o usuário estiver utilizando.|
+|**Exceção:**|Dispositivo que o [usuário]() estiver utilizando desligar.|
+|**Episódios:**|Abrir menu de opções do [chat]() secreto.<br> Selecionar opção definir [timer]() de autodestruição.<br> Selecionar [timer]() de autodestruição dentre as opções disponíveis.|
+
+#### Trocar foto de perfil
+
+|**Título:**|trocar foto de perfil|
+|:---------:|:--------------------|
+|**Objetivo:**|Definir uma nova [foto de perfil]() do [usuário]()|
+|**Contexto:**|Ter acesso à internet.<br> Ter uma imagem para definir como [foto de perfil]().|
+|**Atores:**|[Usuário]()|
+|**Recursos:**|Aplicativo do [telegram]() instalado e atualizado para uma versão que suporte essa funcionalidade.<br> Imagem.|
+|**Exceção:**|O [usuário]() não possuir uma imagem para definir como [foto de perfil]().<br> A [internet cair]() durante o procedimento.|
+|**Episódios:**|O [usuário]() clica em configurações.<br> O [usuário]() clica no ícone de definir [foto de perfil]().<br> O [usuário]() seleciona uma imagem e confirma.|
+
+#### Validar ao logar em um novo aparelho
+
+|**Título:**|validar ao logar em um novo aparelho|
+|:---------:|:-----------------------------------|
+|**Objetivo:**|Validar em duas etapas ao [logar]() em um novo aparelho através de outro aparelho já logado|
+|**Contexto:**|Não estar logado no novo aparelho.<br> Ter acesso a um aparelho logado na conta desejada.<br> Os dois aparelhos conectados à internet.|
+|**Atores:**|[Usuário]()|
+|**Recursos:**|Aparelho com acesso à internet|
+|**Exceção:**|O [usuário]() não possuir um número de telefone|
+|**Episódios:**|O [usuário]() abre o aplicativo na plataforma desejada.<br> O [usuário]() insere o número do telefone.<br> O [usuário]() insere o código recebido em um aparelho logado.<br> **Restrição:** Caso esteja logando em um celular o [usuário]() receberá o código por [sms]().|
 
 ### Referências
 _______________
@@ -85,7 +273,7 @@ _______________
 ____________
 
 |**Título:**||
-|-----------|---------------------|
+|:---------:|:---------------------|
 |**Objetivo:**||
 |**Contexto:**||
 |**Atores:**||
