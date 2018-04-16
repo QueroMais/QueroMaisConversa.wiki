@@ -11,7 +11,7 @@ Data|Descrição|Autor
 
 Após a aplicação das técnicas de elicitação, são elicitados vários requisitos, para definir por onde começar a desenvolver, com o intuito de entregar desde o começo valor agregado ao cliente, é necessário priorizar esses requisitos. 
 
-Para realizar a priorização uma das técnicas escolhidas foi a First Things First, que consiste em priorizar os requisitos em:
+Para realizar a priorização uma das técnicas escolhidas foi a First Things First, que consiste em priorizar os requisitos de acordo com:
 
 ### Versões
 ------
