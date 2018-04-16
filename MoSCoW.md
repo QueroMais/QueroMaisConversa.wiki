@@ -24,7 +24,7 @@ Would Have|São requisitos com baixo retorno ou não adequados para serem realiz
 ### Versões
 ------
 
-**MoSCoW 1.0 -** Nossa primeira versão do MoSCoW foi feita priorizando os requisitos da aplicação Telegram de forma geral e ordenando nossa tabela por prioridade.
+**MoSCoW 1.0 -** Nossa [[primeira versão|MoSCoW 1.0]] do MoSCoW foi feita priorizando os requisitos da aplicação Telegram de forma geral e ordenando nossa tabela por prioridade.
 
 
 **MoSCoW 2.0 -** Nossa [[segunda versão|MoSCoW 2.0]] do MoSCoW foi feita priorizando primeiramente os módulos da aplicação Telegram, gerando uma tabela de priorização de módulos e posteriormente outras tabelas priorizando os requisitos de cada módulo, todas ordenadas por prioridade.
