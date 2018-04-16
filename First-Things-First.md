@@ -16,10 +16,10 @@ Para realizar a priorização uma das técnicas escolhidas foi a First Things Fi
 ### Versões
 ------
 
-**First Things First 1.0 -** Nossa [[primeira versão|]] do First Things First foi feita priorizando os requisitos da aplicação Telegram de forma geral.
+**First Things First 1.0 -** Nossa [[primeira versão|First Things First 1.0]] do First Things First foi feita priorizando os requisitos da aplicação Telegram de forma geral.
 
 
-**First Things First 2.0 -** Nossa [[segunda versão|]] do First Things First foi feita priorizando os requisitos de cada módulo definido no nosso [[MoSCoW 2.0|MoSCoW 2.0]] .
+**First Things First 2.0 -** Nossa [[segunda versão|First Things First 2.0]] do First Things First foi feita priorizando os requisitos de cada módulo definido no nosso [[MoSCoW 2.0|MoSCoW 2.0]] .
 
 ### Referências
 -----
