@@ -1,1 +1,1 @@
-.
+![Módulos](img/moscow/moscow1.png)
