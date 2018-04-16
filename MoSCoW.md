@@ -11,14 +11,14 @@ Data|Descrição|Autor
 
 Após a aplicação das técnicas de elicitação, são elicitados vários requisitos, para definir por onde começar a desenvolver, com o intuito de entregar desde o começo valor agregado ao cliente, é necessário priorizar esses requisitos. 
 
-Para realizar a priorização optamos pela técnica MoSCoW, que consiste em priorizar os requisitos em:
+Para realizar a priorização uma das técnicas escolhidas foi a MoSCoW, que consiste em priorizar os requisitos em:
 
 Prioridade|Descrição
 -|-
 Must Have|São requisitos prioritários/críticos para o negócio, devem ser implementados de imediato.
 Should Have|São requisitos importantes, mas não necessários imediatamente para o negócio, podendo aguardar um pouco para serem implementados.
 Could Have|São requisitos desejáveis, devem ser implementados quando houver disponibilidade de tempo e recursos, pois melhoram a satisfação do cliente.
-Would Have|São requisitos com baixo retorno ou não adequados para serem realizados, a implementação desses requisitos devem ter a concordância do cliente.
+Would Have|São requisitos com baixo retorno ou não adequados para serem realizados, a implementação desses requisitos deve ter a concordância do cliente.
 
 
 ### Versões
