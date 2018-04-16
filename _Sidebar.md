@@ -26,6 +26,10 @@
 
 + [[Cenários|Cenários]]
 
++ [[Léxicos | Lexicos]]
+
++ [[Ontologias | Ontologias]]
+
 #### **Analise**
 d
 #### **Pontos de controle**
