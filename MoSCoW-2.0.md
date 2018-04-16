@@ -1,3 +1,7 @@
+### Descrição e Justificativas
+-----
+Para aplicar pela segundad vez a técnica MoSCoW, optamos por uma abordagem um pouco diferente da habitual. Visando solucionar nossa insatisfação com a tabela desenvolvida anteriormente, modularizamos os requisitos por nós elicitados, o que possibilitou priorizar com maior coesão e destrichar melhor alguns requisitos que consideravamos muito gerais ou muito abrangentes. 
+
 ### Módulos
 -----
 ![Módulos](img/moscow/modulos.png)
