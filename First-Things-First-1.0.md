@@ -4,4 +4,4 @@ Para desenvolver nossa tabela de priorização através da técnica First Things
 
 ### Tabela de Priorização
 -----
-![Módulos](img/ftf/ftf1.png)
+![FTF1](img/ftf/ftf1.png)
