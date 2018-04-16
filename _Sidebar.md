@@ -18,7 +18,7 @@
 
  + [[MoSCoW|Moscow]]
 
- + [[First Things First|FTF]]
+ + [[First Things First|First Things First]]
 
  + [[House of Quality|HoQ]]
 
