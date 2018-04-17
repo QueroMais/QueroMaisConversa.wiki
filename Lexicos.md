@@ -79,6 +79,33 @@
 |**Impacto(s):**|Um usuário escolhe uma imagem em sua galeria para envia-la em um grupo.<br>Um papel de parede é escolhido por uma imagem contida na galeria do celular.|
 |**Sinônimos:**||
 
+### Administrador
+
+|**Nome:**|administrador|
+|:-------:|:---------------------|
+|**Noção:**|É responsável por gerenciar pessoas de grupos e canais.|
+|**Classificação:**|sujeito|
+|**Impacto(s):**|O administrador pode adicionar novos membros ao grupo.<br>O administrador pode excluir membros de um grupo.<br>O administrador pode banir membros de um grupo. |
+|**Sinônimos:**|gerente do grupo|
+
+### Área de Trabalho
+
+|**Nome:**|área de trabalho|
+|:-------:|:---------------------|
+|**Noção:**|É o ambiente que permite o usuário ter acesso fácil a todos os elementos que fazem parte do sistema operativo.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|O usuário ativa as notificação no telegram para aparecerem na área de trabalho.<br>O usuário acessa o telegram pelo ícone da área de trabalho.|
+|**Sinônimos:**|desktop|
+
+### Áudio
+
+|**Nome:**|áudio|
+|:-------:|:---------------------|
+|**Noção:**|Consiste em uma gravação de voz que um usuário manda para um contato ou grupo.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|O usuário ao invés de mandar um texto grande, ele manda um áudio.|
+|**Sinônimos:**|gravação de voz|
+
 ### Template
 
 |**Nome:**||
