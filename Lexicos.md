@@ -13,7 +13,7 @@
 |:-------:|:---|
 |**Noção:**|Uma palavra, texto ou imagem que quando é clicada pelo [usuário](), o encaminha para outra página na internet.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|Um [administrador]() cria um link para que novas pessoas entrem em um [grupo]().<br>|
+|**Impacto(s):**|Um [administrador]() cria um link para que novas pessoas entrem em um [grupo]().<br>Um link é enviado no [chat]() de [mensagens salvas]() para ser acessado em outro dispositivo logado no [telegram]().|
 |**Sinônimos:**||
 
 #### Logar
