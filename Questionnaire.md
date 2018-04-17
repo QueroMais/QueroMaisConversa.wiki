@@ -15,6 +15,11 @@ os dados necessários em uma pesquisa, análise ou avaliação.
 ### Perguntas
 ------
 
+![Questionário](img/questionario/perguntas.png)
+
+### Resultados
+------
+
 1 - Para qual finalidade você utiliza o telegram?
 ![Pra que você usa o telegram?](img/questionario/porque_uso.png)
 
