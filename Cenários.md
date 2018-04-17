@@ -3,8 +3,9 @@ _____________
 
 |Data|Descrição|Autor|
 |----|---------|-----|
-|09/04/18|Inserindo cenário abrir chat secreto|Lucas Pereira|
-||Inserindo cenário |Cleber Júnior|
+|08/04/18|Inserindo cenários|Cleber Júnior, Felipe Borges, Lucas Pereira|
+|09/04/18|Inserindo cenários|Cleber Júnior, Lucas Pereira|
+|11/04/18|Inserindo cenários|Cleber Júnior, Lucas Pereira|
 
 ### Introdução
 ______________
@@ -268,15 +269,3 @@ Estar em algum [grupo](), [supergrupo]() ou [canal]()|
 
 ### Referências
 _______________
-
-### Template
-____________
-
-|**Título:**||
-|:---------:|:---------------------|
-|**Objetivo:**||
-|**Contexto:**||
-|**Atores:**||
-|**Recursos:**||
-|**Exceção:**||
-|**Episódios:**||
