@@ -3,6 +3,7 @@
 |Data|Descrição|Autor|
 |-|-|-|
 |27/03/18|Confecção do questionário|Cleber Júnior|
+|02/04/18|Inserindo resultados|Cleber Júnior|
 
 ### Introdução
 -----
