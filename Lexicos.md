@@ -52,6 +52,33 @@
 |**Impacto(s):**|Duas pessoas conseguem trocar informações confidenciais entre elas.|
 |**Sinônimos:**||
 
+### Lista negra
+
+|**Nome:**|lista negra|
+|:-------:|:---------------------|
+|**Noção:**|É uma lista de usuários banidos, eles não podem entrar novamente no grupo por link voltam apenas se adicionados diretamente por um administrador.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|Um usuário na lista negra não pode entrar no grupo por um link.<br>Um administrador pode banir um usuário de um grupo colocando ele na lista negra.|
+|**Sinônimos:**|black list|
+
+### Grupo
+
+|**Nome:**|grupo|
+|:-------:|:---------------------|
+|**Noção:**|É um ambiente de conversa compartilhado entre um conjunto de pessoas.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|O grupo pode ser criado adicionando membros a ele, possuindo administradores para gerencia-lo.|
+|**Sinônimos:**||
+
+### Galeria
+
+|**Nome:**|galeria|
+|:-------:|:---------------------|
+|**Noção:**|Ambiente de visualização de imagens e videos.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|Um usuário escolhe uma imagem em sua galeria para envia-la em um grupo.<br>Um papel de parede é escolhido por uma imagem contida na galeria do celular.|
+|**Sinônimos:**||
+
 ### Template
 
 |**Nome:**||
@@ -60,4 +87,3 @@
 |**Classificação:**||
 |**Impacto(s):**||
 |**Sinônimos:**||
-
