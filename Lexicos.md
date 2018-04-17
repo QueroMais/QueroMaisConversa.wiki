@@ -106,6 +106,41 @@
 |**Impacto(s):**|O usuário ao invés de mandar um texto grande, ele manda um áudio.|
 |**Sinônimos:**|gravação de voz|
 
+### Autodestruir
+
+|**Nome:**|autodestruir|
+|:-------:|:---------------------|
+|**Noção:**|No telegram significa apagar dados ou mensagens automaticamente.|
+|**Classificação:**|verbo|
+|**Impacto(s):**|O usuário utiliza o timer para autodestruir uma mensagem.|
+|**Sinônimos:**|dstruição automática|
+
+### Bot
+
+|**Nome:**|bot|
+|:-------:|:---------------------|
+|**Noção:**|Uma aplicação que roda um certo fluxo de ações repetidas vezes, de maneira padrão.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|Rajesh pode jogar UNO com seus amigos sem precisar sair de casa |
+|**Sinônimos:**|robô|
+
+### Bio
+|**Nome:**|bio|
+|:-------:|:---------------------|
+|**Noção:**|Faz parte do perfil do usuário do telegram, são algumas linhas sobre o usuário que qualquer um que abra o perfil pode ver.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|O usuário coloca em sua bio uma frase para que os outros vejam.<br>A bio é utilizada para um usuário conhecer melhor o outro.|
+|**Sinônimos:**|descrição do usuário|
+
+### Cadastro
+
+|**Nome:**|cadastro|
+|:-------:|:---------------------|
+|**Noção:**|São informações de cadastro acerca do usuário.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|O cadastro do número é feito automaticamente quando uma conta é criada.<br>O cadastro é feito quando o usuário utiliza o telegram pela primeira vez.|
+|**Sinônimos:**|registro|
+
 ### Template
 
 |**Nome:**||
