@@ -10,6 +10,8 @@ _____________
 ### Introdução
 ______________
 
+Trata-se de uma estratégia reconhecida para compreender as interações entre ambientes e sistemas. Assim como elicitar a parte comportamental do software, sua dinâmica e/ou seu fluxo.
+
 ### Cenários
 ____________
 
@@ -266,6 +268,3 @@ Estar em algum [grupo](), [supergrupo]() ou [canal]()|
 |**Recursos:**|Aparelho com acesso à internet|
 |**Exceção:**|O [usuário]() não possuir um número de telefone|
 |**Episódios:**|O [usuário]() abre o aplicativo na plataforma desejada.<br> O [usuário]() insere o número do telefone.<br> O [usuário]() insere o código recebido em um aparelho logado.<br> **Restrição:** Caso esteja logando em um celular o [usuário]() receberá o código por [sms]().|
-
-### Referências
-_______________
