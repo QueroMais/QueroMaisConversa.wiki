@@ -205,6 +205,33 @@
 |**Impacto(s):**|Usado para responder as perguntas frequentes dos usuários.|
 |**Sinônimos:**|dúvidas|
 
+#### Foto de Perfil
+
+|**Nome:**|foto de perfil|
+|:-------:|:---------------------|
+|**Noção:**|É a imagem que o usuário escolhe para que seja vistas por outros quando acessam seu perfil.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|O usuário utiliza a câmera para alterar sua foto de perfil.<br>O usuário seleciona uma foto de perfil ao realizar seu cadastro no telegram.|
+|**Sinônimos:**|imagem de perfil|
+
+#### GIF
+
+|**Nome:**|gif|
+|:-------:|:---------------------|
+|**Noção:**|É um formato de imagem para imagens fixas ou animadas.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|Um gif é usado para tornar uma conversa mais divertida.<br>O usuário envia um gif para mostrar uma curta animação para outro usuário.|
+|**Sinônimos:**|imagem animada|
+
+#### Mensagens salvas
+
+|**Nome:**|mensagens salvas|
+|:-------:|:---------------------|
+|**Noção:**|É um chat onde o usuário pode enviar mensagens para ele mesmo, para acessa-las em qualquer um de seus dispositivos.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|O usuário envia um link para o chat de mensagens salvas para acessa-lo no computador posteriormente.<br>As mensagens salvas ajudam o usuário a não perder mensagens importantes.|
+|**Sinônimos:**||
+
 #### Template
 
 |**Nome:**||
