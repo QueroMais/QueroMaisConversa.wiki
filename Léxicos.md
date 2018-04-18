@@ -178,6 +178,33 @@
 |**Impacto(s):**|Um contato é selecionado para que um chat seja iniciado.<br>Um contato é adicionado á um grupo por um administrador.|
 |**Sinônimos:**||
 
+#### Emoji
+
+|**Nome:**|emoji|
+|:-------:|:---------------------|
+|**Noção:**|É uma imagem que transmite a ideia de uma palavra ou frase completa.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|Realiza a tarefa de se comunicar de forma diferente e patica.|
+|**Sinônimos:**|emoticon|
+
+#### Encaminhar mensagem
+
+|**Nome:**|encaminhar mensagem|
+|:-------:|:---------------------|
+|**Noção:**|É o ato de selecionar e reenviar uma mensagem para outro contato.|
+|**Classificação:**|verbo|
+|**Impacto(s):**|O usuário encaminha uma mensagem de grupo para o outro.|
+|**Sinônimos:**|compartilhar mensagem|
+
+#### FAQ
+
+|**Nome:**|faq|
+|:-------:|:---------------------|
+|**Noção:**|Um termo para a expressão inglesa "Frequently asked Questions" traduzindo para o português: perguntas frequentes.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|Usado para responder as perguntas frequentes dos usuários.|
+|**Sinônimos:**|dúvidas|
+
 #### Template
 
 |**Nome:**||
