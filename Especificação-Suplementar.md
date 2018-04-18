@@ -101,6 +101,6 @@ ___
 
 ## 7. <a name="7"> Observações Legais e Licença</a>
 
-<p align = "justify">O Telegram é uma plataforma de comunicação onde parte do seu código é _Open Source_, prometendo liberação de todo seu código fonte eventualmente. Todo o código liberado pelos desenvolvedores se encontra no <a href="https://telegram.org/apps#source-code">FAQ</a> do Telegram.</p>
+<p align = "justify">O Telegram é uma plataforma de comunicação onde parte do seu código é <i>Open Source</i>, prometendo liberação de todo seu código fonte eventualmente. Todo o código liberado pelos desenvolvedores se encontra no <a href="https://telegram.org/apps#source-code">FAQ</a> do Telegram.</p>
 
 <p align = "justify">A licença utilizada pelo Telegram é a <a href="http://www.gnu.org/licenses/gpl.html">GNU GPL</a> variando da versão 2 até a mais recente.</p>
