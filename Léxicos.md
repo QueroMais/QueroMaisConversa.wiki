@@ -52,7 +52,7 @@
 |**Impacto(s):**|Duas pessoas conseguem trocar informações confidenciais entre elas.|
 |**Sinônimos:**||
 
-### Lista negra
+#### Lista negra
 
 |**Nome:**|lista negra|
 |:-------:|:---------------------|
@@ -61,7 +61,7 @@
 |**Impacto(s):**|Um usuário na lista negra não pode entrar no grupo por um link.<br>Um administrador pode banir um usuário de um grupo colocando ele na lista negra.|
 |**Sinônimos:**|black list|
 
-### Grupo
+#### Grupo
 
 |**Nome:**|grupo|
 |:-------:|:---------------------|
@@ -70,7 +70,7 @@
 |**Impacto(s):**|O grupo pode ser criado adicionando membros a ele, possuindo administradores para gerencia-lo.|
 |**Sinônimos:**||
 
-### Galeria
+#### Galeria
 
 |**Nome:**|galeria|
 |:-------:|:---------------------|
@@ -79,7 +79,7 @@
 |**Impacto(s):**|Um usuário escolhe uma imagem em sua galeria para envia-la em um grupo.<br>Um papel de parede é escolhido por uma imagem contida na galeria do celular.|
 |**Sinônimos:**||
 
-### Administrador
+#### Administrador
 
 |**Nome:**|administrador|
 |:-------:|:---------------------|
@@ -88,7 +88,7 @@
 |**Impacto(s):**|O administrador pode adicionar novos membros ao grupo.<br>O administrador pode excluir membros de um grupo.<br>O administrador pode banir membros de um grupo. |
 |**Sinônimos:**|gerente do grupo|
 
-### Área de Trabalho
+#### Área de Trabalho
 
 |**Nome:**|área de trabalho|
 |:-------:|:---------------------|
@@ -97,7 +97,7 @@
 |**Impacto(s):**|O usuário ativa as notificação no telegram para aparecerem na área de trabalho.<br>O usuário acessa o telegram pelo ícone da área de trabalho.|
 |**Sinônimos:**|desktop|
 
-### Áudio
+#### Áudio
 
 |**Nome:**|áudio|
 |:-------:|:---------------------|
@@ -106,7 +106,7 @@
 |**Impacto(s):**|O usuário ao invés de mandar um texto grande, ele manda um áudio.|
 |**Sinônimos:**|gravação de voz|
 
-### Autodestruir
+#### Autodestruir
 
 |**Nome:**|autodestruir|
 |:-------:|:---------------------|
@@ -115,7 +115,7 @@
 |**Impacto(s):**|O usuário utiliza o timer para autodestruir uma mensagem.|
 |**Sinônimos:**|dstruição automática|
 
-### Bot
+#### Bot
 
 |**Nome:**|bot|
 |:-------:|:---------------------|
@@ -124,7 +124,8 @@
 |**Impacto(s):**|Rajesh pode jogar UNO com seus amigos sem precisar sair de casa |
 |**Sinônimos:**|robô|
 
-### Bio
+#### Bio
+
 |**Nome:**|bio|
 |:-------:|:---------------------|
 |**Noção:**|Faz parte do perfil do usuário do telegram, são algumas linhas sobre o usuário que qualquer um que abra o perfil pode ver.|
@@ -132,7 +133,7 @@
 |**Impacto(s):**|O usuário coloca em sua bio uma frase para que os outros vejam.<br>A bio é utilizada para um usuário conhecer melhor o outro.|
 |**Sinônimos:**|descrição do usuário|
 
-### Cadastro
+#### Cadastro
 
 |**Nome:**|cadastro|
 |:-------:|:---------------------|
@@ -141,7 +142,43 @@
 |**Impacto(s):**|O cadastro do número é feito automaticamente quando uma conta é criada.<br>O cadastro é feito quando o usuário utiliza o telegram pela primeira vez.|
 |**Sinônimos:**|registro|
 
-### Template
+#### Canal
+
+|**Nome:**|canal|
+|:-------:|:---------------------|
+|**Noção:**|É um tipo de grupo onde os administradores dele conseguem enviar mensagens.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|Um chefe usa um canal para mandar avisos aos seus funcinoários.|
+|**Sinônimos:**||
+
+#### Câmera
+
+|**Nome:**|câmera|
+|:-------:|:---------------------|
+|**Noção:**|No Telegram é uma opção acessada diretamente no chat ou no perfil, utilizada para tirar fotos ou gravar videos para usá-los em seguida.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|O usuário utiliza a câmera para registrar um momento único e envia-lo em um grupo.<br>O usuário utiliza a câmera para tirar uma nova foto e usa-la de perfil.|
+|**Sinônimos:**||
+
+#### Compartilhar contato
+
+|**Nome:**|compartilhar contato|
+|:-------:|:---------------------|
+|**Noção:**|É o ato de enviar um contato em um chat.|
+|**Classificação:**|verbo|
+|**Impacto(s):**|Um usuário compartilha contatos em um grupo para que eles sejam adicionados pelo administrador.<br>Um usuário compartilha um contato para ajudar outro usuário a iniciar um chat com esse contato.|
+|**Sinônimos:**|compartilhar dados de usuários|
+
+#### Contato
+
+|**Nome:**|contato|
+|:-------:|:---------------------|
+|**Noção:**|É o conjunto de informações sobre um usuário: nome, numero, foto.|
+|**Classificação:**|ojbeto|
+|**Impacto(s):**|Um contato é selecionado para que um chat seja iniciado.<br>Um contato é adicionado á um grupo por um administrador.|
+|**Sinônimos:**||
+
+#### Template
 
 |**Nome:**||
 |:-------:|:---------------------|
