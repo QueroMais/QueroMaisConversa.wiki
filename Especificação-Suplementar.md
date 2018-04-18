@@ -67,9 +67,26 @@ ___
 
 ## <a name="5">5. Restrições de *Design*</a>
 
+Na nossa aplicação há algumas restrições de *design*:
+
+* **Design Responsivo**: O nosso software deve se ajustar à resolução do dispositivo do usuário.
+
 ___
 
 ## 6. <a name="6">Interfaces do Usuário</a>
+
+<p align = "justify">As telas de interface para o usuário estão listada a seguir.</p>
+
+* Página Inicial
+* Login/Cadastro do usuário
+* Novo chat
+* Criação de um grupo
+* Criação de um canal
+* Criação de um chat secreto
+* Listagem de contatos
+* Listagem de chamadas
+* Configurações
+* Tela de mensagens
 
 
 ___
