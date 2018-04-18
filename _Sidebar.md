@@ -26,7 +26,7 @@
 
 + [[Cenários|Cenários]]
 
-+ [[Léxicos | Lexicos]]
++ [[Léxicos | Léxicos]]
 
 + [[Ontologias | Ontologias]]
 
