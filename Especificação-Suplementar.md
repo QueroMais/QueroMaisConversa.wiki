@@ -4,6 +4,7 @@
 |-|-|-|
 |17/04/18|Criação do documento |Cleber Júnior|
 |17/04/18|Template inicial|Mateus Nóbrega|
+|17/04/18|Adição do tópico 7 e revisão |Guilherme Marques|
 
 ___
 
@@ -19,25 +20,31 @@ ___
 4. [Suportabilidade](#4)
 5. [Restrições de Design](#5)
 6. [Interfaces do Usuário](#6)
+7. [Observações Legais e Licença](#7)
 
 ___
 
 ## 1. <a name="1">Introdução</a>
-<p align = "justify">Este documento captura os requisitos de qualidade relacionados à aplicação do Telegram.</p>
+<p align = "justify">Este documento captura os requisitos de qualidade relacionados à aplicação do Telegram, para a disciplina de Requisitos de Software da turma A 2018/1 da FGA.</p>
 
-### <a name="1_1">1.1 Finalidade</a>
+### 1.1<a name="1_1"> Finalidade</a>
+<p align = "justify">A finalidade deste documento é definir os requisitos de qualidade da aplicação do Telegram.</p>
 
-<p align = "justify">A finalidade deste documento é definir os requisitos de qualidade para a aplicação Telegram.
 
-### <a name="1_2">1.2 Escopo </a>
+### 1.2<a name="1_2"> Escopo</a>
 
-<p align = "justify"></p>
+<p align = "justify">Esse documento define os requisitos de qualidade associados ao Telegram, ferramenta de comunicação já existente no mercado. Essa especificação foi desenvolvida pelos alunos da disciplina de Requisitos de Software 2018/1 da FGA.</p>
 
 ### 1.3 <a name="1_3">Definições, Acrônimos e Abreviações</a>
 
+ * FGA: Faculdade UnB do Gama
+ * UnB: Universidade de Brasília.
+ * GPL: General Public License
 
-### <a name="1_4">1.4 Referências</a>
+### 1.4<a name="1_4"> Referências</a>
 
+ * [FAQ Telegram](https://telegram.org/faq)
+ * [Ebah](http://www.ebah.com.br/content/ABAAAejoYAI/exemplo-especificacao-suplementar)
 
 ___
 
@@ -51,11 +58,13 @@ ___
 
 O sistema deverá garantir:
 
- * O armazenamento dos dados, de forma a não serem acessados por terceiros; 
+ * O armazenamento dos dados, de forma a não serem acessados por terceiros;
 
- * A privacidade dos usuários; 
+ * A privacidade dos usuários;
 
  * O eventual acontecimento de falhas deve ser minimizado ao máximo pelo sistema.
+
+ * A disponibilidade do sistema.
 
 ___
 
@@ -65,7 +74,7 @@ ___
 
 ___
 
-## <a name="5">5. Restrições de *Design*</a>
+## 5.<a name="5"> Restrições de *Design*</a>
 
 Na nossa aplicação há algumas restrições de *design*:
 
@@ -88,5 +97,10 @@ ___
 * Configurações
 * Tela de mensagens
 
-
 ___
+
+## 7. <a name="7"> Observações Legais e Licença</a>
+
+<p align = "justify">O Telegram é uma plataforma de comunicação onde parte do seu código é _Open Source_, prometendo liberação de todo seu código fonte eventualmente. Todo o código liberado pelos desenvolvedores se encontra no <a href="https://telegram.org/apps#source-code">FAQ</a> do Telegram.</p>
+
+<p align = "justify">A licença utilizada pelo Telegram é a <a href="http://www.gnu.org/licenses/gpl.html">GNU GPL</a> variando da versão 2 até a mais recente.</p>
