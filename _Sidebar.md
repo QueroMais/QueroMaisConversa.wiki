@@ -32,10 +32,10 @@
 
 + [[Casos de Uso | Casos de Uso]]
 
-+ [[Especificação suplementar | Especificação suplementar]]
++ [[Especificação Suplementar | Especificação Suplementar]]
 
-#### **Analise**
-d
+#### **Análise**
+
 #### **Pontos de controle**
 
  + [[19/03|Ponto-de-Controle-1]]
