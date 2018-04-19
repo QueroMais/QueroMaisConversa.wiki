@@ -229,8 +229,7 @@ ____________
 |**Título:**|sair de grupo, supergrupo ou canal|
 |:---------:|:---------------------------------|
 |**Objetivo:**|Sair de um [grupo](), [supergrupo]() ou [canal]()|
-|**Contexto:**|Ter acesso à internet.
-Estar em algum [grupo](), [supergrupo]() ou [canal]()|
+|**Contexto:**|Ter acesso à internet.<br> Estar em algum [grupo](), [supergrupo]() ou [canal]()|
 |**Atores:**|[Usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio)|
 |**Recursos:**|	Aplicativo do [telegram]() instalado e atualizado para uma versão que suporte essa funcionalidade|
 |**Exceção:**||
