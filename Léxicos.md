@@ -257,8 +257,7 @@ _____________
 |:-------:|:---------------------|
 |**Noção:**|Conectado diretamente ou remotamente á um dispositivo com acesso a internet|
 |**Classificação:**|estado|
-|**Impacto(s):**|O usuário pode ver os membros do grupo que estão online.
-O usuário ao abrir o telegram está online.|
+|**Impacto(s):**|O usuário pode ver os membros do grupo que estão online.O usuário ao abrir o telegram está online.|
 |**Sinônimos:**|conectado|
 
 #### Papel de parede
@@ -267,8 +266,7 @@ O usuário ao abrir o telegram está online.|
 |:-------:|:---------------------|
 |**Noção:**|No telegram é o visual no fundo de um chat.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|Um usuário altera o papel de parede para uma cor mais agradável.
-Um usuário utiliza uma foto como papel de parede.|
+|**Impacto(s):**|Um usuário altera o papel de parede para uma cor mais agradável. Um usuário utiliza uma foto como papel de parede.|
 |**Sinônimos:**|plano de fundo|
 
 #### Perfil
@@ -277,8 +275,7 @@ Um usuário utiliza uma foto como papel de parede.|
 |:-------:|:---------------------|
 |**Noção:**|Informações acerca do usuário..|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O usuário edita seu perfil utilizando a câmera para tirar uma nova foto.
-O usuário adiciona uma nova bio em seu perfil.|
+|**Impacto(s):**|O usuário edita seu perfil utilizando a câmera para tirar uma nova foto. O usuário adiciona uma nova bio em seu perfil.|
 |**Sinônimos:**|dados pessoais do usuário|
 
 #### Responder mensagem
@@ -287,8 +284,7 @@ O usuário adiciona uma nova bio em seu perfil.|
 |:-------:|:---------------------|
 |**Noção:**|No telegram é o ato de marcar uma mensagem em um chat para relaciona-la á sua próxima mensagem.|
 |**Classificação:**|verbo|
-|**Impacto(s):**|Um usuário responde uma mensagem enviando um sticker.
-Um usuário usa a opção de responder mensagem para resgatar uma mensagem em um chat.|
+|**Impacto(s):**|Um usuário responde uma mensagem enviando um sticker. Um usuário usa a opção de responder mensagem para resgatar uma mensagem em um chat.|
 |**Sinônimos:**|selecionar uma mensagem.|
 
 #### Sms
@@ -298,8 +294,7 @@ Um usuário usa a opção de responder mensagem para resgatar uma mensagem em um
 |**Noção:**|Um termo para "Short Message Service" traduzindo 
 para o português: serviço de mensagem curtas, porém popularmente utilizado para se referir simplesmente á uma mensagem.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|Caso interpretado como mensagem: Usado pelos usuários para se comunicar.
-Caso interpretado como serviço: O telegram, por exemplo, é um aplicativo de sms.|
+|**Impacto(s):**|Caso interpretado como mensagem: Usado pelos usuários para se comunicar. Caso interpretado como serviço: O telegram, por exemplo, é um aplicativo de sms.|
 |**Sinônimos:**||
 
 #### Sobre
@@ -317,8 +312,7 @@ Caso interpretado como serviço: O telegram, por exemplo, é um aplicativo de sm
 |:-------:|:---------------------|
 |**Noção:**|É uma mensagem não solicitada pelo usuário, geralmente são desagradáveis e relacionados a anúncios.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|Um usuário recebe um spam de propaganda de um serviço que ele não está interessado e denuncia o spam.
-Um loja manda um spam para vários usuários pra anunciar seus produtos.|
+|**Impacto(s):**|Um usuário recebe um spam de propaganda de um serviço que ele não está interessado e denuncia o spam. Um loja manda um spam para vários usuários pra anunciar seus produtos.|
 |**Sinônimos:**|lixo no correio eletrônico.|
 
 #### Sticker
@@ -354,9 +348,7 @@ Um loja manda um spam para vários usuários pra anunciar seus produtos.|
 |:-------:|:---------|
 |**Noção:**|É um aplicativo de mensagens com foco em velocidade e segurança.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O telegram é usado por chefes de empresas para enviar avisos para seus funcionários.
-O telegram é usado por estudantes para criar grupos de estudos.
-O telegram é usado por pessoas comuns para comunicar com seus amigos.|
+|**Impacto(s):**|O telegram é usado por chefes de empresas para enviar avisos para seus funcionários. O telegram é usado por estudantes para criar grupos de estudos. O telegram é usado por pessoas comuns para comunicar com seus amigos.|
 |**Sinônimos:**||
 
 #### Tema
@@ -365,8 +357,7 @@ O telegram é usado por pessoas comuns para comunicar com seus amigos.|
 |:-------:|:---------|
 |**Noção:**|É aparência do aplicativo.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O usuário pode criar um novo tema para customizar seu aplicativo.
-O tema pode ser alterado para padrão, noturno, azul, escuro ou costomizado.|
+|**Impacto(s):**|O usuário pode criar um novo tema para customizar seu aplicativo. O tema pode ser alterado para padrão, noturno, azul, escuro ou costomizado.|
 |**Sinônimos:**||
 
 #### Timer
@@ -384,8 +375,7 @@ O tema pode ser alterado para padrão, noturno, azul, escuro ou costomizado.|
 |:-------:|:---------|
 |**Noção:**|É relacionado a o uso, no telegram o usuário é aquele que utiliza o aplicativo.|
 |**Classificação:**|sujeito|
-|**Impacto(s):**|O usuário pode conversar no telegram com seu contato através de um chat.
-O usuário pode editar seu perfil utilizando a câmera para alterar sua foto.|
+|**Impacto(s):**|O usuário pode conversar no telegram com seu contato através de um chat. O usuário pode editar seu perfil utilizando a câmera para alterar sua foto.|
 |**Sinônimos:**|cliente|
 
 #### Verificação em duas etapas
@@ -394,8 +384,7 @@ O usuário pode editar seu perfil utilizando a câmera para alterar sua foto.|
 |:-------:|:---------|
 |**Noção:**|Uma segunda senha é adicionada e quando um usuário logar em um novo aparelho, além do código que é enviado por mensagem para o número cadastro, é solicitada essa senha.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|Um usuário adiciona a verificação em duas etapas em suas configurações de segurança.
-É necessário uma verificação em duas etapas para logar no web app em uma conta com essa configuração ativada.|
+|**Impacto(s):**|Um usuário adiciona a verificação em duas etapas em suas configurações de segurança. É necessário uma verificação em duas etapas para logar no web app em uma conta com essa configuração ativada.|
 |**Sinônimos:**||
 
 #### Visto x minutos atrás
@@ -413,8 +402,7 @@ O usuário pode editar seu perfil utilizando a câmera para alterar sua foto.|
 |:-------:|:---------|
 |**Noção:**|	É a versão do aplicativo disponível para ser acessado em um navegador de internet.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O usuário utiliza o web app para usar o aplicativo em seu computador.
-O web app é utilizado em qualquer dispositivo que tenha um navegador web.|
+|**Impacto(s):**|O usuário utiliza o web app para usar o aplicativo em seu computador. O web app é utilizado em qualquer dispositivo que tenha um navegador web.|
 |**Sinônimos:**|aplicativo web|
 
 #### Template
