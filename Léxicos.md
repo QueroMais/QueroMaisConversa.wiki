@@ -1,3 +1,11 @@
+### Histórico
+_____________
+
+|Data|Descrição|Autor|
+|----|---------|-----|
+|08/04/18|Criação dos lexicos|Lucas Siqueira, Mateus Nóbrega|
+
+
 #### Abrir um chat secreto
 
 |**Nome:**|abrir um chat secreto|
