@@ -19,7 +19,7 @@ ____________
 
 |**Título:**|abrir um chat secreto|
 |:---------:|:--------------------|
-|**Objetivo:**|Descrever o fluxo de um [usuário]() abrindo um [chat]() secreto para conversar com um [contato]()|
+|**Objetivo:**|Descrever o fluxo de um [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) abrindo um [chat]() secreto para conversar com um [contato]()|
 |**Contexto:**|Estar logado.<br/> Estar [conectado]() a internet.<br/> Ter o [contato]().
 |**Atores:**|Usuários|
 |**Recursos:**|Aplicativo do [telegram]() instalado e atualizado no dispositivo que o [usuário]() estiver utilizando.|
