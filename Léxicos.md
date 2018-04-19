@@ -1,48 +1,3 @@
-#### Supergrupo
-
-|**Nome:**|supergrupo|
-|:-------:|:---------|
-|**Noção:**|É um [grupo]() que consegue suportar um grande número de usuários|
-|**Classificação:**|objeto|
-|**Impacto(s):**|Uma empresa média-grande contata todos os seus funcionários através do supergrupo da empresa.|
-|**Sinônimos:**||
-
-#### Link
-
-|**Nome:**|link|
-|:-------:|:---|
-|**Noção:**|Uma palavra, texto ou imagem que quando é clicada pelo [usuário](), o encaminha para outra página na internet.|
-|**Classificação:**|objeto|
-|**Impacto(s):**|Um [administrador]() cria um link para que novas pessoas entrem em um [grupo]().<br>Um link é enviado no [chat]() de [mensagens salvas]() para ser acessado em outro dispositivo logado no [telegram]().|
-|**Sinônimos:**||
-
-#### Logar
-
-|**Nome:**|logar|
-|:-------:|:-----|
-|**Noção:**|Ligar-se a um sistema atrás vez de identificação, geralmente utilizando login e senha, no [telegram]() utiliza-se o número como login e a senha é enviada por mensagem de texto.|
-|**Classificação:**|verbo|
-|**Impacto(s):**|O [usuário]() precisa estar logado para utilizar o [telegram]().<br> O [usuário]() para logar no [web app]() precisa da senha que é enviada para o numero de celular|
-|**Sinônimos:**||
-
-#### Chat
-
-|**Nome:**|chat|
-|:-------:|:---|
-|**Noção:**|Comunicação a distância entre duas ou mais pessoas, utilizando dispositivos conectados à internet|
-|**Classificação:**|objeto|
-|**Impacto(s):**|O chat é usado por duas pessoas muito distantes uma da outra conseguem se comunicar.<br>Uma empresa com uma filial na Argentina consegue conversar com sua filial na Ucrânia através de um chat.|
-|**Sinônimos:**|bate-papo|
-
-#### Internet cair
-
-|**Nome:**|internet cair|
-|:-------:|:------------|
-|**Noção:**|Quando um [usuário]() perde a conexão com os servidores da aplicação|
-|**Classificação:**|verbo|
-|**Impacto(s):**|Rajesh não consegue se conectar com os seus amigos, pois não tem conexão com os servidores da aplicação.|
-|**Sinônimos:**||
-
 #### Abrir um chat secreto
 
 |**Nome:**|abrir um chat secreto|
@@ -50,33 +5,6 @@
 |**Noção:**|Consiste em abrir um [chat]() na qual as mensagens são criptografadas e podem ser destruídas em um determinado período de tempo|
 |**Classificação:**|verbo|
 |**Impacto(s):**|Duas pessoas conseguem trocar informações confidenciais entre elas.|
-|**Sinônimos:**||
-
-#### Lista negra
-
-|**Nome:**|lista negra|
-|:-------:|:---------------------|
-|**Noção:**|É uma lista de usuários banidos, eles não podem entrar novamente no grupo por link voltam apenas se adicionados diretamente por um administrador.|
-|**Classificação:**|objeto|
-|**Impacto(s):**|Um usuário na lista negra não pode entrar no grupo por um link.<br>Um administrador pode banir um usuário de um grupo colocando ele na lista negra.|
-|**Sinônimos:**|black list|
-
-#### Grupo
-
-|**Nome:**|grupo|
-|:-------:|:---------------------|
-|**Noção:**|É um ambiente de conversa compartilhado entre um conjunto de pessoas.|
-|**Classificação:**|objeto|
-|**Impacto(s):**|O grupo pode ser criado adicionando membros a ele, possuindo administradores para gerencia-lo.|
-|**Sinônimos:**||
-
-#### Galeria
-
-|**Nome:**|galeria|
-|:-------:|:---------------------|
-|**Noção:**|Ambiente de visualização de imagens e videos.|
-|**Classificação:**|objeto|
-|**Impacto(s):**|Um usuário escolhe uma imagem em sua galeria para envia-la em um grupo.<br>Um papel de parede é escolhido por uma imagem contida na galeria do celular.|
 |**Sinônimos:**||
 
 #### Administrador
@@ -115,15 +43,6 @@
 |**Impacto(s):**|O usuário utiliza o timer para autodestruir uma mensagem.|
 |**Sinônimos:**|dstruição automática|
 
-#### Bot
-
-|**Nome:**|bot|
-|:-------:|:---------------------|
-|**Noção:**|Uma aplicação que roda um certo fluxo de ações repetidas vezes, de maneira padrão.|
-|**Classificação:**|objeto|
-|**Impacto(s):**|Rajesh pode jogar UNO com seus amigos sem precisar sair de casa |
-|**Sinônimos:**|robô|
-
 #### Bio
 
 |**Nome:**|bio|
@@ -132,6 +51,15 @@
 |**Classificação:**|objeto|
 |**Impacto(s):**|O usuário coloca em sua bio uma frase para que os outros vejam.<br>A bio é utilizada para um usuário conhecer melhor o outro.|
 |**Sinônimos:**|descrição do usuário|
+
+#### Bot
+
+|**Nome:**|bot|
+|:-------:|:---------------------|
+|**Noção:**|Uma aplicação que roda um certo fluxo de ações repetidas vezes, de maneira padrão.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|Rajesh pode jogar UNO com seus amigos sem precisar sair de casa |
+|**Sinônimos:**|robô|
 
 #### Cadastro
 
@@ -142,6 +70,15 @@
 |**Impacto(s):**|O cadastro do número é feito automaticamente quando uma conta é criada.<br>O cadastro é feito quando o usuário utiliza o telegram pela primeira vez.|
 |**Sinônimos:**|registro|
 
+#### Câmera
+
+|**Nome:**|câmera|
+|:-------:|:---------------------|
+|**Noção:**|No Telegram é uma opção acessada diretamente no chat ou no perfil, utilizada para tirar fotos ou gravar videos para usá-los em seguida.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|O usuário utiliza a câmera para registrar um momento único e envia-lo em um grupo.<br>O usuário utiliza a câmera para tirar uma nova foto e usa-la de perfil.|
+|**Sinônimos:**||
+
 #### Canal
 
 |**Nome:**|canal|
@@ -151,14 +88,14 @@
 |**Impacto(s):**|Um chefe usa um canal para mandar avisos aos seus funcinoários.|
 |**Sinônimos:**||
 
-#### Câmera
+#### Chat
 
-|**Nome:**|câmera|
-|:-------:|:---------------------|
-|**Noção:**|No Telegram é uma opção acessada diretamente no chat ou no perfil, utilizada para tirar fotos ou gravar videos para usá-los em seguida.|
+|**Nome:**|chat|
+|:-------:|:---|
+|**Noção:**|Comunicação a distância entre duas ou mais pessoas, utilizando dispositivos conectados à internet|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O usuário utiliza a câmera para registrar um momento único e envia-lo em um grupo.<br>O usuário utiliza a câmera para tirar uma nova foto e usa-la de perfil.|
-|**Sinônimos:**||
+|**Impacto(s):**|O chat é usado por duas pessoas muito distantes uma da outra conseguem se comunicar.<br>Uma empresa com uma filial na Argentina consegue conversar com sua filial na Ucrânia através de um chat.|
+|**Sinônimos:**|bate-papo|
 
 #### Compartilhar contato
 
@@ -214,6 +151,16 @@
 |**Impacto(s):**|O usuário utiliza a câmera para alterar sua foto de perfil.<br>O usuário seleciona uma foto de perfil ao realizar seu cadastro no telegram.|
 |**Sinônimos:**|imagem de perfil|
 
+#### Galeria
+
+|**Nome:**|galeria|
+|:-------:|:---------------------|
+|**Noção:**|Ambiente de visualização de imagens e videos.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|Um usuário escolhe uma imagem em sua galeria para envia-la em um grupo.<br>Um papel de parede é escolhido por uma imagem contida na galeria do celular.|
+|**Sinônimos:**||
+
+
 #### GIF
 
 |**Nome:**|gif|
@@ -223,6 +170,52 @@
 |**Impacto(s):**|Um gif é usado para tornar uma conversa mais divertida.<br>O usuário envia um gif para mostrar uma curta animação para outro usuário.|
 |**Sinônimos:**|imagem animada|
 
+#### Grupo
+
+|**Nome:**|grupo|
+|:-------:|:---------------------|
+|**Noção:**|É um ambiente de conversa compartilhado entre um conjunto de pessoas.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|O grupo pode ser criado adicionando membros a ele, possuindo administradores para gerencia-lo.|
+|**Sinônimos:**||
+
+#### Internet cair
+
+|**Nome:**|internet cair|
+|:-------:|:------------|
+|**Noção:**|Quando um [usuário]() perde a conexão com os servidores da aplicação|
+|**Classificação:**|verbo|
+|**Impacto(s):**|Rajesh não consegue se conectar com os seus amigos, pois não tem conexão com os servidores da aplicação.|
+|**Sinônimos:**||
+
+#### Link
+
+|**Nome:**|link|
+|:-------:|:---|
+|**Noção:**|Uma palavra, texto ou imagem que quando é clicada pelo [usuário](), o encaminha para outra página na internet.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|Um [administrador]() cria um link para que novas pessoas entrem em um [grupo]().<br>Um link é enviado no [chat]() de [mensagens salvas]() para ser acessado em outro dispositivo logado no [telegram]().|
+|**Sinônimos:**||
+
+#### Lista negra
+
+|**Nome:**|lista negra|
+|:-------:|:---------------------|
+|**Noção:**|É uma lista de usuários banidos, eles não podem entrar novamente no grupo por link voltam apenas se adicionados diretamente por um administrador.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|Um usuário na lista negra não pode entrar no grupo por um link.<br>Um administrador pode banir um usuário de um grupo colocando ele na lista negra.|
+|**Sinônimos:**|black list|
+
+#### Logar
+
+|**Nome:**|logar|
+|:-------:|:-----|
+|**Noção:**|Ligar-se a um sistema atrás vez de identificação, geralmente utilizando login e senha, no [telegram]() utiliza-se o número como login e a senha é enviada por mensagem de texto.|
+|**Classificação:**|verbo|
+|**Impacto(s):**|O [usuário]() precisa estar logado para utilizar o [telegram]().<br> O [usuário]() para logar no [web app]() precisa da senha que é enviada para o numero de celular|
+|**Sinônimos:**||
+
+
 #### Mensagens salvas
 
 |**Nome:**|mensagens salvas|
@@ -231,6 +224,190 @@
 |**Classificação:**|objeto|
 |**Impacto(s):**|O usuário envia um link para o chat de mensagens salvas para acessa-lo no computador posteriormente.<br>As mensagens salvas ajudam o usuário a não perder mensagens importantes.|
 |**Sinônimos:**||
+
+#### Nome de usuário
+
+|**Nome:**|nome de usuário|
+|:-------:|:---------------------|
+|**Noção:**|É um codinome que serve como identificação unica de usuário|
+|**Classificação:**|sujeito|
+|**Impacto(s):**|O nome de usuário pode ser utilizado para marcar um usuário em uma conversa, procurar uma pessoa para inciar uma conversa, adicionar uma pessoa em um grupo|
+|**Sinônimos:**|username|
+
+#### Notificação
+
+|**Nome:**|notificação|
+|:-------:|:---------------------|
+|**Noção:**|É um codinome que serve como identificação unica de usuário|
+|**Classificação:**|sujeito|
+|**Impacto(s):**|O nome de usuário pode ser utilizado para marcar um usuário em uma conversa, procurar uma pessoa para inciar uma conversa, adicionar uma pessoa em um grupo para não ser informado de novas mensagens nele|
+|**Sinônimos:**|avisos de mensagens|
+
+#### Online
+
+|**Nome:**|online|
+|:-------:|:---------------------|
+|**Noção:**|Conectado diretamente ou remotamente á um dispositivo com acesso a internet|
+|**Classificação:**|estado|
+|**Impacto(s):**|O usuário pode ver os membros do grupo que estão online.
+O usuário ao abrir o telegram está online.|
+|**Sinônimos:**|conectado|
+
+#### Papel de parede
+
+|**Nome:**|papel de parede|
+|:-------:|:---------------------|
+|**Noção:**|No telegram é o visual no fundo de um chat.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|Um usuário altera o papel de parede para uma cor mais agradável.
+Um usuário utiliza uma foto como papel de parede.|
+|**Sinônimos:**|plano de fundo|
+
+#### Perfil
+
+|**Nome:**|perfil|
+|:-------:|:---------------------|
+|**Noção:**|Informações acerca do usuário..|
+|**Classificação:**|objeto|
+|**Impacto(s):**|O usuário edita seu perfil utilizando a câmera para tirar uma nova foto.
+O usuário adiciona uma nova bio em seu perfil.|
+|**Sinônimos:**|dados pessoais do usuário|
+
+#### Responder mensagem
+
+|**Nome:**|responder mensagem|
+|:-------:|:---------------------|
+|**Noção:**|No telegram é o ato de marcar uma mensagem em um chat para relaciona-la á sua próxima mensagem.|
+|**Classificação:**|verbo|
+|**Impacto(s):**|Um usuário responde uma mensagem enviando um sticker.
+Um usuário usa a opção de responder mensagem para resgatar uma mensagem em um chat.|
+|**Sinônimos:**|selecionar uma mensagem.|
+
+#### sms
+
+|**Nome:**|sms|
+|:-------:|:---------------------|
+|**Noção:**|Um termo para "Short Message Service" traduzindo 
+para o português: serviço de mensagem curtas, porém popularmente utilizado para se referir simplesmente á uma mensagem.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|Caso interpretado como mensagem: Usado pelos usuários para se comunicar.
+Caso interpretado como serviço: O telegram, por exemplo, é um aplicativo de sms.|
+|**Sinônimos:**||
+
+#### sobre
+
+|**Nome:**|sobre|
+|:-------:|:---------------------|
+|**Noção:**|São informações adicionais sobre o telegram.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|O usuário acessa a aba sobre para obter mais informações acerca do telegram.|
+|**Sinônimos:**||
+
+#### spam
+
+|**Nome:**|spam|
+|:-------:|:---------------------|
+|**Noção:**|É uma mensagem não solicitada pelo usuário, geralmente são desagradáveis e relacionados a anúncios.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|Um usuário recebe um spam de propaganda de um serviço que ele não está interessado e denuncia o spam.
+Um loja manda um spam para vários usuários pra anunciar seus produtos.|
+|**Sinônimos:**|lixo no correio eletrônico.|
+
+#### sticker
+
+|**Nome:**|sticker|
+|:-------:|:---------------------|
+|**Noção:**|Uma imagem razoavelmente pequena que pode ser mandada dentro do chat da aplicação.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|Deixa uma conversa mais interativa e divertida.|
+|**Sinônimos:**|figurinha.|
+
+#### Supergrupo
+
+|**Nome:**|supergrupo|
+|:-------:|:---------|
+|**Noção:**|É um [grupo]() que consegue suportar um grande número de usuários|
+|**Classificação:**|objeto|
+|**Impacto(s):**|Uma empresa média-grande contata todos os seus funcionários através do supergrupo da empresa.|
+|**Sinônimos:**||
+
+#### Teclar
+
+|**Nome:**|teclar|
+|:-------:|:---------|
+|**Noção:**|É o ato de digitar, também usado para o simplificar a expressão: conversar por mensagens|
+|**Classificação:**|verbo|
+|**Impacto(s):**|O usuário está teclando com seu amigo.|
+|**Sinônimos:**|digitar|
+
+#### Telegram
+
+|**Nome:**|telegram|
+|:-------:|:---------|
+|**Noção:**|É um aplicativo de mensagens com foco em velocidade e segurança.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|O telegram é usado por chefes de empresas para enviar avisos para seus funcionários.
+O telegram é usado por estudantes para criar grupos de estudos.
+O telegram é usado por pessoas comuns para comunicar com seus amigos.|
+|**Sinônimos:**||
+
+#### Tema
+
+|**Nome:**|tema|
+|:-------:|:---------|
+|**Noção:**|É aparência do aplicativo.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|O usuário pode criar um novo tema para customizar seu aplicativo.
+O tema pode ser alterado para padrão, noturno, azul, escuro ou costomizado.|
+|**Sinônimos:**||
+
+#### Timer
+
+|**Nome:**|timer|
+|:-------:|:---------|
+|**Noção:**|Relacionado ao tempo, é um dispositivo visual ou sonoro que realiza uma determinada função em um certo período de tempo.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|O usuário utiliza o timer para autodestruir uma mensagem.|
+|**Sinônimos:**||
+
+#### Usuário
+
+|**Nome:**|usuário|
+|:-------:|:---------|
+|**Noção:**|É relacionado a o uso, no telegram o usuário é aquele que utiliza o aplicativo.|
+|**Classificação:**|sujeito|
+|**Impacto(s):**|O usuário pode conversar no telegram com seu contato através de um chat.
+O usuário pode editar seu perfil utilizando a câmera para alterar sua foto.|
+|**Sinônimos:**|cliente|
+
+#### Verificação em duas etapas
+
+|**Nome:**|verificação em duas etapas|
+|:-------:|:---------|
+|**Noção:**|Uma segunda senha é adicionada e quando um usuário logar em um novo aparelho, além do código que é enviado por mensagem para o número cadastro, é solicitada essa senha.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|Um usuário adiciona a verificação em duas etapas em suas configurações de segurança.
+É necessário uma verificação em duas etapas para logar no web app em uma conta com essa configuração ativada.|
+|**Sinônimos:**||
+
+#### Visto x minutos atrás
+
+|**Nome:**|visto x minutos atrás|
+|:-------:|:---------|
+|**Noção:**|É um dado que aparece no chat da ultima vez em que o usuário esteve online no telegram.|
+|**Classificação:**|verbo|
+|**Impacto(s):**|O usuário visualiza a ultima vez que um usuário esteve online antes de enviar uma mensagem.|
+|**Sinônimos:**|visto por ultimo|
+
+#### Wep app
+
+|**Nome:**|web app|
+|:-------:|:---------|
+|**Noção:**|	É a versão do aplicativo disponível para ser acessado em um navegador de internet.|
+|**Classificação:**|objeto|
+|**Impacto(s):**|O usuário utiliza o web app para usar o aplicativo em seu computador.
+O web app é utilizado em qualquer dispositivo que tenha um navegador web.|
+|**Sinônimos:**|aplicativo web|
 
 #### Template
 
