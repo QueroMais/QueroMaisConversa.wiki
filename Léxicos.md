@@ -291,7 +291,7 @@ O usuário adiciona uma nova bio em seu perfil.|
 Um usuário usa a opção de responder mensagem para resgatar uma mensagem em um chat.|
 |**Sinônimos:**|selecionar uma mensagem.|
 
-#### sms
+#### Sms
 
 |**Nome:**|sms|
 |:-------:|:---------------------|
@@ -302,7 +302,7 @@ para o português: serviço de mensagem curtas, porém popularmente utilizado pa
 Caso interpretado como serviço: O telegram, por exemplo, é um aplicativo de sms.|
 |**Sinônimos:**||
 
-#### sobre
+#### Sobre
 
 |**Nome:**|sobre|
 |:-------:|:---------------------|
@@ -311,7 +311,7 @@ Caso interpretado como serviço: O telegram, por exemplo, é um aplicativo de sm
 |**Impacto(s):**|O usuário acessa a aba sobre para obter mais informações acerca do telegram.|
 |**Sinônimos:**||
 
-#### spam
+#### Spam
 
 |**Nome:**|spam|
 |:-------:|:---------------------|
@@ -321,7 +321,7 @@ Caso interpretado como serviço: O telegram, por exemplo, é um aplicativo de sm
 Um loja manda um spam para vários usuários pra anunciar seus produtos.|
 |**Sinônimos:**|lixo no correio eletrônico.|
 
-#### sticker
+#### Sticker
 
 |**Nome:**|sticker|
 |:-------:|:---------------------|
