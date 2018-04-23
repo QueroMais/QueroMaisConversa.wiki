@@ -97,5 +97,5 @@
 ## Abrir chat:
 
 ### Diagrama Abrir chat:
-![Abrir chat](img/casos_de_uso/Abrir%chat.png)
+![Abrir chat](img/casos_de_uso/Abrir_chat.png)
 
