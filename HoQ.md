@@ -6,6 +6,9 @@ Data|Descrição|Autor
 02/04/18|Gráfico Geral Competidores|Hiroshi e Cleber
 02/04/18|Gráficos de Competidores do Telegram e de comparação com o Whatsapp|Hiroshi e Cleber
 
+<br></br>
+***
+
 
 ### Introdução
 -----
