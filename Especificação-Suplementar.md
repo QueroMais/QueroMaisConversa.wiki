@@ -6,7 +6,7 @@
 |17/04/18|Template inicial|Mateus Nóbrega|
 |17/04/18|Adição do tópico 7 e revisão |Guilherme Marques|
 
-___
+<br></br>
 
 ## Sumário
 
