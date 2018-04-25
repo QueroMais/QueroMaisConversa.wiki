@@ -81,7 +81,7 @@
 
 <br></br>
 
-### UC03: Visualizar chamadas recentes:
+### UC03: Visualizar chamadas recentes
 
 **Descrição:** Este caso de uso permite ao usuário visualizar uma lista com o histórico de chamadas realizadas no aplicativo.
 
