@@ -1,5 +1,4 @@
 ### Histórico
-_____________
 
 |Data|Descrição|Autor|
 |----|---------|-----|
@@ -7,13 +6,14 @@ _____________
 |09/04/18|Inserindo cenários|Cleber Júnior, Lucas Pereira|
 |11/04/18|Inserindo cenários|Cleber Júnior, Lucas Pereira|
 
+<br></br>
+
 ### Introdução
-______________
 
 Trata-se de uma estratégia reconhecida para compreender as interações entre ambientes e sistemas. Assim como elicitar a parte comportamental do software, sua dinâmica e/ou seu fluxo.
 
-### Cenários
-____________
+
+## Cenários
 
 #### Abrir um chat secreto
 
