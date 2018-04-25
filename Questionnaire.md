@@ -5,6 +5,8 @@
 |27/03/18|Confecção do questionário|Cleber Júnior|
 |02/04/18|Inserindo resultados|Cleber Júnior|
 
+<br></br>
+
 ### Introdução
 -----
 
@@ -21,26 +23,26 @@ os dados necessários em uma pesquisa, análise ou avaliação.
 ### Resultados
 ------
 
-1 - Para qual finalidade você utiliza o telegram?
+1 - Para qual finalidade você utiliza o Telegram?
 ![Pra que você usa o telegram?](img/questionario/porque_uso.png)
 
 2 - Você utiliza outro mensageiro no celular?
 ![Você usa outro mensageiro](img/questionario/praque_uso.png)
 
-3 - Por quê você utiliza outro mensageiro, o que falta ao telegram para suprir suas necessidades. Sugestões ou melhorias:
+3 - Por quê você utiliza outro mensageiro, o que falta ao Telegram para suprir suas necessidades. Sugestões ou melhorias:
 
 ![Sugestôes e melhorias](img/questionario/pergunta_aberta.png)
 
 4 - Qual a frequência que você utiliza o app?
 ![Freqência](img/questionario/frequencia.png)
 
-5 - O que você mais utiliza no telegram?
+5 - O que você mais utiliza no Telegram?
 ![Utilidade](img/questionario/tipo_uso.png)
 
-6 - Dê uma nota para a interface do telegram:
+6 - Dê uma nota para a interface do Telegram:
 ![Interface](img/questionario/interface.png)
 
 ### Referências
 -----
 
-- [1] SIMONE DINIZ JUNQUEIRO BARBOSA, BRUNO SANTANA DA SILVA, Interação Humano-Computador, 1a Edição, Editora Campus, 2010.
+- [1] SIMONE DINIZ JUNQUEIRO BARBOSA, BRUNO SANTANA DA SILVA, Interação Humano-Computador, 1ª Edição, Editora Campus, 2010.
