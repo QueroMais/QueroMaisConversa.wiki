@@ -4,17 +4,25 @@
 |-|-|-|
 |17/04/18|Criação do documento |Cleber Júnior|
 
-## Geral:
+<br></br>
 
-## Diagrama Geral:
+## Diagramas
+
+### Diagrama Geral
 
 ![geral](img/casos_de_uso/Geral.png)
+
+
+### Diagrama Abrir chat:
+![Abrir chat](img/casos_de_uso/Abrir_chat.png)
+
+<br></br>
 
 ## Especificações de casos de uso
 
 
 ### UC01: Fazer login
-----------------------------------
+
 **Descrição:** Este caso de uso permite o usuário acessar sua conta através de um login.
 
 **Ator principal:** Usuário
@@ -44,9 +52,9 @@
 
 **Condições posteriores:** O usuário está logado e apto a utilizar o sistema
 
+<br></br>
 
 ### UC02: Visualizar contatos
---------------------------------
 
 **Descrição:** Este caso de uso permite o usuário o acesso aos contatos existentes no seu celular pelo aplicativo do telegram.
 
@@ -71,8 +79,10 @@
 
 **Condições posteriores:** Caso o usuário escolha um contato um chat com o mesmo é aberto.
 
+<br></br>
+
 ### UC03: Visualizar chamadas recentes:
---------------------------------------
+
 **Descrição:** Este caso de uso permite ao usuário visualizar uma lista com o histórico de chamadas realizadas no aplicativo.
 
 **Fluxo Principal:** Este caso de uso se inicia quando o usuário utiliza a opção “chamadas” no menu.
@@ -94,8 +104,5 @@
 	FE03 - O usuário não possui chamadas pelo telegram.
 		1- A lista não existe.
 
-## Abrir chat:
 
-### Diagrama Abrir chat:
-![Abrir chat](img/casos_de_uso/Abrir_chat.png)
 
