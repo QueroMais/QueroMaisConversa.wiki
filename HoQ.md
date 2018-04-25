@@ -7,11 +7,9 @@ Data|Descrição|Autor
 02/04/18|Gráficos de Competidores do Telegram e de comparação com o Whatsapp|Hiroshi e Cleber
 
 <br></br>
-***
-
 
 ### Introdução
------
+
 Decidimos usar também uma House of Quality.
 
 <br>
@@ -25,7 +23,7 @@ Decidimos usar também uma House of Quality.
 
 ![Grafico de comparação competidores](img/HoQ/graficoGeral.png)
 <br>
-**Gráfico de comparação competidores**
+**Gráfico de comparação dos competidores**
 <br>
 <br>
 
@@ -37,7 +35,7 @@ Decidimos usar também uma House of Quality.
 
 ![Grafico Telegram vs Whatsapp](img/HoQ/graficoTelegramWhatsapp.png)
 <br>
-**Gráfico Telegram vs Whatsapp**
+**Gráfico Telegram vs WhatsApp**
 <br>
 <br>
 
