@@ -13,7 +13,7 @@
 ![geral](img/casos_de_uso/Geral.png)
 
 
-### Diagrama Abrir chat:
+### Diagrama Abrir Chat
 ![Abrir chat](img/casos_de_uso/Abrir_chat.png)
 
 <br></br>
