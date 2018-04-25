@@ -1,3 +1,13 @@
+### Histórico
+
+Data|Descrição|Autor
+-|-|-
+21/03/18|Versão Inicial|Mateus Nóbrega
+
+<br></br>
+
+## Funcionalidades
+
 **Privacidade/Segurança**
 
 * Bloquear usuários
