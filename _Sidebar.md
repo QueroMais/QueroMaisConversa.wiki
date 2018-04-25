@@ -35,7 +35,7 @@
 + [[Especificação Suplementar | Especificação Suplementar]]
 
 #### **Análise**
-
+___
 #### **Pontos de controle**
 
  + [[19/03|Ponto-de-Controle-1]]
@@ -46,5 +46,5 @@
 
  + [[16/04|Ponto-de-Controle-4]]
 
-#### **Scrum Master**
- + [[Scrum Master|Scrum-Master]]
+#### **Metodologia**
+ + [[Responsabilidades Scrum-Master|Scrum-Master]]
