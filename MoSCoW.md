@@ -6,12 +6,14 @@ Data|Descrição|Autor
 01/04/18|MoSCoW 2.0|Lucas Pereira
 
 
+<br></br>
+
 ### Introdução
 -----
 
-Após a aplicação das técnicas de elicitação, são elicitados vários requisitos, para definir por onde começar a desenvolver, com o intuito de entregar desde o começo valor agregado ao cliente, é necessário priorizar esses requisitos. 
+Após a aplicação das técnicas de elicitação, vários requisitos foram elicitados para definir por onde começar a desenvolver, com o intuito de entregar desde o começo, agregando valor ao cliente. Para isso, foi necessário priorizar esses requisitos. 
 
-Para realizar a priorização uma das técnicas escolhidas foi a MoSCoW, que consiste em priorizar os requisitos em:
+Para realizar a priorização, uma das técnicas escolhidas foi o MoSCoW, que consiste em priorizar os requisitos nas seguintes categorias:
 
 Prioridade|Descrição
 -|-
@@ -32,7 +34,4 @@ Would Have|São requisitos com baixo retorno ou não adequados para serem realiz
 ### Referências
 -----
 
-- [1] SIMONE DINIZ JUNQUEIRO BARBOSA, BRUNO SANTANA DA SILVA, Interação Humano-Computador, 1a Edição, Editora Campus, 2010.
-
-
-> Written with [StackEdit](https://stackedit.io/).
+- [1] SIMONE DINIZ JUNQUEIRO BARBOSA, BRUNO SANTANA DA SILVA, Interação Humano-Computador, 1ª Edição, Editora Campus, 2010.
