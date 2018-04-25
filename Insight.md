@@ -4,7 +4,9 @@ Data|Descrição|Autor
 -|-|-
 27/03/18|Desenvolvimento da Introspecção|Lucas Siqueira e Felipe Borges
 
-### Introspecção
+<br></br>
+
+## Introspecção
 
 
 1) A interface deve ser agradável e intuitiva
@@ -29,4 +31,8 @@ Data|Descrição|Autor
 20) Gostaria de silenciar notificações de grupos  
 21) Servidor estável 
 
-Referência: “https://telegram.org/faq/br”
+<br></br>
+
+**Referências**
+
+_Telegram FAQ. Acessível em: https://telegram.org/faq/br_
