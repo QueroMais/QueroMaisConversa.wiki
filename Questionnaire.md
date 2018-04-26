@@ -7,21 +7,20 @@
 
 <br></br>
 
-### Introdução
------
+## Introdução
 
 O uso de questionários é uma das técnicas de coleta de dados mais frequentemente
 utilizadas. Um questionário é um formulário impresso ou online com
 perguntas que os usuários e demais participantes devem responder, a fim de fornecer
 os dados necessários em uma pesquisa, análise ou avaliação.
 
-### Perguntas
-------
+-----
+## Perguntas
 
 ![Questionário](img/questionario/perguntas.png)
 
-### Resultados
 ------
+## Resultados
 
 1 - Para qual finalidade você utiliza o Telegram?
 ![Pra que você usa o telegram?](img/questionario/porque_uso.png)
@@ -42,7 +41,8 @@ os dados necessários em uma pesquisa, análise ou avaliação.
 6 - Dê uma nota para a interface do Telegram:
 ![Interface](img/questionario/interface.png)
 
-### Referências
------
+------
+## Referências
 
 - [1] SIMONE DINIZ JUNQUEIRO BARBOSA, BRUNO SANTANA DA SILVA, Interação Humano-Computador, 1ª Edição, Editora Campus, 2010.
+-----
