@@ -10,12 +10,8 @@ Data|Descrição|Autor
 
 ### House of Quality
 
-<br>
-<br>
-
 ![House of Quality](img/HoQ/HoQ.png)
 <br>
-**House of Quality**
 <br>
 <br>
 
