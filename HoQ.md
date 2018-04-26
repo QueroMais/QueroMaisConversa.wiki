@@ -22,7 +22,7 @@ Data|Descrição|Autor
 <br>
 <br>
 
-### Gráfico de desempenho do Telegram**
+### Gráfico de desempenho do Telegram
 
 ![Grafico de desempenho do Telegram](img/HoQ/graficoTelegram.png)
 <br>
