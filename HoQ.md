@@ -8,9 +8,7 @@ Data|Descrição|Autor
 
 <br></br>
 
-### Introdução
-
-Decidimos usar também uma House of Quality.
+### House of Quality
 
 <br>
 <br>
@@ -21,26 +19,30 @@ Decidimos usar também uma House of Quality.
 <br>
 <br>
 
+### Gráfico de comparação dos competidores
+
 ![Grafico de comparação competidores](img/HoQ/graficoGeral.png)
 <br>
-**Gráfico de comparação dos competidores**
 <br>
 <br>
+
+### Gráfico de desempenho do Telegram**
 
 ![Grafico de desempenho do Telegram](img/HoQ/graficoTelegram.png)
 <br>
-**Gráfico de desempenho do Telegram**
 <br>
 <br>
+
+### Gráfico Telegram vs WhatsApp
 
 ![Grafico Telegram vs Whatsapp](img/HoQ/graficoTelegramWhatsapp.png)
 <br>
-**Gráfico Telegram vs WhatsApp**
 <br>
 <br>
 
+### Tabela de Comparação
+
 ![Tabela de Comparacao](img/HoQ/tabelaComparacao.png)
 <br>
-**Tabela de Comparação**
 <br>
 <br>
