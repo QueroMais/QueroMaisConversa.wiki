@@ -19,45 +19,45 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 
 |**Título:**|abrir um chat secreto|
 |:---------:|:--------------------|
-|**Objetivo:**|Descrever o fluxo de um [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) abrindo um [chat]() secreto para conversar com um [contato]()|
-|**Contexto:**|Estar logado.<br/> Estar [conectado]() a internet.<br/> Ter o [contato]().
+|**Objetivo:**|Descrever o fluxo de um [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) abrindo um [chat](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#chat) secreto para conversar com um [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato)|
+|**Contexto:**|Estar logado.<br/> Estar [conectado](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#online) a internet.<br/> Ter o [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato).
 |**Atores:**|Usuários|
-|**Recursos:**|Aplicativo do [telegram]() instalado e atualizado no dispositivo que o [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) estiver utilizando.|
+|**Recursos:**|Aplicativo do [telegram](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#telegram) instalado e atualizado no dispositivo que o [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) estiver utilizando.|
 |**Exceção:**|A internet cair.<br/> O dispositivo desligar.|
-|**Episódios:**|Localizar o [contato]() em sua lista de contatos.<br/>Acessar o [perfil]() do [contato]().<br/> Clicar na opção iniciar [chat]() secreto.<br/> Conversar com o [contato]().|
+|**Episódios:**|Localizar o [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato) em sua lista de contatos.<br/>Acessar o [perfil](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#perfil) do [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato).<br/> Clicar na opção iniciar [chat](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#chat) secreto.<br/> Conversar com o [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato).|
 
 #### Adicionar à lista negra
 
 |**Título:**|adicionar à lista negra|
 |:---------:|:----------------------|
-|**Objetivo:**|Adicionar um [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) à [lista negra]()|
-|**Contexto:**|Ser [administrador]() do [grupo]()|
+|**Objetivo:**|Adicionar um [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) à [lista negra](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#lista-negra)|
+|**Contexto:**|Ser [administrador](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#administrador) do [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo)|
 |**Atores:**|[Usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio)|
-|**Recursos:**|Ter acesso ao aplicativo do [telegram]()|
+|**Recursos:**|Ter acesso ao aplicativo do [telegram](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#telegram)|
 |**Exceção:**||
-|**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona o [grupo](), [supergrupo]() ou [canal]().<br/> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) entra nas configurações do [grupo]().<br/> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica em [lista negra]().<br/> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica em banir [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio).<br/> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona o [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) e confirma.|
+|**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona o [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo), [supergrupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#supergrupo) ou [canal](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#canal).<br/> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) entra nas configurações do [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo).<br/> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica em [lista negra](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#lista-negra).<br/> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica em banir [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio).<br/> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona o [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) e confirma.|
 
 #### Adicionar um bot
 
 |**Título:**|adicionar um bot|
 |:---------:|:---------------|
-|**Objetivo:**|Descrever os passos necessários para adicionar um [bot]() em um [chat]() do [telegram]()|
-|**Contexto:**|Ser [administrador]() do [grupo]()|
-|**Atores:**|Qualquer [administrador]() do [grupo]()|
-|**Recursos:**|Aplicativo do [telegram]() instalado e atualizado para uma versão que suporte essa funcionalidade|
-|**Exceção:**|A [internet cair]() durante o procedimento|
-|**Episódios:**|O [administrador]() adiciona o [bot]() no [grupo]().<br> **Restrição:** Ele precisa saber o [username]() do [bot]().<br> Após isso ele precisa [digitar]() os comandos para configurar as atividades do [bot]().|
+|**Objetivo:**|Descrever os passos necessários para adicionar um [bot](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#bot) em um [chat](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#chat) do [telegram](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#telegram)|
+|**Contexto:**|Ser [administrador](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#administrador) do [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo)|
+|**Atores:**|Qualquer [administrador](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#administrador) do [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo)|
+|**Recursos:**|Aplicativo do [telegram](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#telegram) instalado e atualizado para uma versão que suporte essa funcionalidade|
+|**Exceção:**|A [internet cair](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#internet-cair) durante o procedimento|
+|**Episódios:**|O [administrador](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#administrador) adiciona o [bot](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#bot) no [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo).<br> **Restrição:** Ele precisa saber o [username](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#nome-de-usu%C3%A1rio) do [bot](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#bot).<br> Após isso ele precisa [digitar](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#teclar) os comandos para configurar as atividades do [bot](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#bot).|
 
 #### Apagar contato
 
 |**Título:**|apagar contato|
 |:---------:|:-------------|
-|**Objetivo:**|Apagar um [contato]()|
-|**Contexto:**|Ter algum [contato]() para apagar|
+|**Objetivo:**|Apagar um [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato)|
+|**Contexto:**|Ter algum [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato) para apagar|
 |**Atores:**|[Usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio)|
-|**Recursos:**|Aplicativo do [telegram]() instalado e atualizado para uma versão que suporte essa funcionalidade|
+|**Recursos:**|Aplicativo do [telegram](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#telegram) instalado e atualizado para uma versão que suporte essa funcionalidade|
 |**Exceção:**||
-|**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona o [contato]().<br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica no menu de opções.<br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica em apagar e confirma.|
+|**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona o [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato).<br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica no menu de opções.<br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica em apagar e confirma.|
 
 #### Conversar com contato
 
@@ -66,62 +66,62 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Objetivo:**|Descrever o fluxo de uma conversa entre dois usuários|
 |**Contexto:**|Ter acessoa à internet|
 |**Atores:**|[Usuários](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio)|
-|**Recursos:**|Aplicativo do [telegram]() instalado e atualizado para uma versão que suporte essa funcionalidade|
-|**Exceção:**|A [internet cair]() durante o envio da mensagem|
-|**Episódios:**|Um [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona outro e clica em seu ícone para iniciar a conversa.<br> O outro [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) recebe uma [notificação]() em seu telefone.<br> Cada [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) pode escrever mensagens um para o outro nessa conversa.|
+|**Recursos:**|Aplicativo do [telegram](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#telegram) instalado e atualizado para uma versão que suporte essa funcionalidade|
+|**Exceção:**|A [internet cair](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#internet-cair) durante o envio da mensagem|
+|**Episódios:**|Um [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona outro e clica em seu ícone para iniciar a conversa.<br> O outro [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) recebe uma [notificação](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#notifica%C3%A7%C3%A3o) em seu telefone.<br> Cada [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) pode escrever mensagens um para o outro nessa conversa.|
 
 #### Convidar amigos
 
 |**Título:**|convidar amigos|
 |:---------:|:---------------|
-|**Objetivo:**|Convidar amigos que não utilizam o [telegram]()|
-|**Contexto:**|Ter acesso à internet.<br> Estar logado no [telegram]().<br> Ter um [contato]() que não utiliza o [telegram]().|
+|**Objetivo:**|Convidar amigos que não utilizam o [telegram](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#telegram)|
+|**Contexto:**|Ter acesso à internet.<br> Estar logado no [telegram](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#telegram).<br> Ter um [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato) que não utiliza o [telegram](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#telegram).|
 |**Atores:**|[Usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio)|
-|**Recursos:**|Acesso ao aplicativo do [telegram]().<br> Amigos para convidar para o [telegram]().|
-|**Exceção:**|A [internet cair]() durante o processo|
+|**Recursos:**|Acesso ao aplicativo do [telegram](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#telegram).<br> Amigos para convidar para o [telegram](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#telegram).|
+|**Exceção:**|A [internet cair](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#internet-cair) durante o processo|
 |**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica no menu lateral.<br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona a opção convidar amigos.<br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona os amigos que ele quer convidar e confirma.|
 
 #### Convidar para o grupo via link
 
 |**Título:**|convidar para o grupo via link|
 |:---------:|:-----------------------------|
-|**Objetivo:**|Criar [links]() para que [usuários](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) possam ingressar em [grupos]()|
-|**Contexto:**|Ter acesso à internet.<br> Ser membro do [grupo](), [supergrupo]() ou [canal]().|
+|**Objetivo:**|Criar [links](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#link) para que [usuários](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) possam ingressar em [grupos](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo)|
+|**Contexto:**|Ter acesso à internet.<br> Ser membro do [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo), [supergrupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#supergrupo) ou [canal](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#canal).|
 |**Atores:**|[Usuários](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio)|
-|**Recursos:**|Aplicativo do [telegram]() instalado e atualizado para uma versão que suporte essa funcionalidade|
-|**Exceção:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) convidado não possuir [cadastro]() no [telegram]()|
-|**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica no menu de opções do [grupo]().<br>O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona a opção adicionar membro.<br> O [usuário]() seleciona a opção convidar para o [grupo]() via [link]().<br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) envia o [link]() gerado para quem quiser convidar.|
+|**Recursos:**|Aplicativo do [telegram](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#telegram) instalado e atualizado para uma versão que suporte essa funcionalidade|
+|**Exceção:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) convidado não possuir [cadastro](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#cadastro) no [telegram](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#telegram)|
+|**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica no menu de opções do [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo).<br>O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona a opção adicionar membro.<br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona a opção convidar para o [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo) via [link](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#link).<br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) envia o [link](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#link) gerado para quem quiser convidar.|
 
 #### Criando supergrupo
 
 |**Título:**|criando supergrupo|
 |:---------:|:-----------------|
-|**Objetivo:**|Criar um [supergrupo]() para conseguir se comunicar com uma grande quantidade de [usuários](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) ao mesmo tempo|
-|**Contexto:**|Ter acesso à internet.<br> Ter pelo menos um [contato]().|
+|**Objetivo:**|Criar um [supergrupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#supergrupo) para conseguir se comunicar com uma grande quantidade de [usuários](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) ao mesmo tempo|
+|**Contexto:**|Ter acesso à internet.<br> Ter pelo menos um [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato).|
 |**Atores:**|[Usuários](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio)|
-|**Recursos:**|Aplicativo do [telegram]() instalado e atualizado para uma versão que suporte essa funcionalidade|
-|**Exceção:**|Não ter nenhum [contato]() para compor o [grupo]().<br> Tentar acrescentar mais que cem mil [usuários](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) ao [supergrupo]().|
-|**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica em criar [grupo]().<br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona os contatos para compor o [grupo]().<br> **Restrição:** Pode-se selecionar até 200 [usuários](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio).<br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) confirma a opção de criar [grupo]().<br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica no menu de opções do [grupo]().<br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona a opção converter a [supergrupo]().|
+|**Recursos:**|Aplicativo do [telegram](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#telegram) instalado e atualizado para uma versão que suporte essa funcionalidade|
+|**Exceção:**|Não ter nenhum [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato) para compor o [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo).<br> Tentar acrescentar mais que cem mil [usuários](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) ao [supergrupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#supergrupo).|
+|**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica em criar [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo).<br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona os contatos para compor o [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo).<br> **Restrição:** Pode-se selecionar até 200 [usuários](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio).<br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) confirma a opção de criar [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo).<br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica no menu de opções do [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo).<br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona a opção converter a [supergrupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#supergrupo).|
 
 #### Criar canal
 
 |**Título:**|criar canal|
 |:---------:|:----------|
-|**Objetivo:**|Criar um [canal]() de comunicação para conseguir enviar informação para usuários em grande escala|
-|**Contexto:**|Ter acesso à internet.<br> Ter pelo menos um [contato]().|
+|**Objetivo:**|Criar um [canal](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#canal) de comunicação para conseguir enviar informação para usuários em grande escala|
+|**Contexto:**|Ter acesso à internet.<br> Ter pelo menos um [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato).|
 |**Atores:**|[Usuários](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio)|
-|**Recursos:**|Aplicativo do [telegram]() instalado e atualizado para uma versão que suporte essa funcionalidade|
-|**Exceção:**|Não ter nenhum [contato]() para compor o [canal]()|
-|**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica em criar [canal]().<br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona os contatos para compor o [canal]().<br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) confirma a opção de [criar grupo]().|
+|**Recursos:**|Aplicativo do [telegram](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#telegram) instalado e atualizado para uma versão que suporte essa funcionalidade|
+|**Exceção:**|Não ter nenhum [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato) para compor o [canal](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#canal)|
+|**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica em criar [canal](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#canal).<br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona os contatos para compor o [canal](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#canal).<br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) confirma a opção de criar [canal](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#canal).|
 
 #### Criar grupo
 
 |**Título:**|criar grupo|
 |:---------:|:----------|
-|**Objetivo:**|Criar um [grupo]() para me comunicar com mais de um [contato]() ao mesmo tempo|
-|**Contexto:**|Ter acesso à internet.<br> Ter pelo menos um [contato]().|
+|**Objetivo:**|Criar um [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo) para me comunicar com mais de um [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato) ao mesmo tempo|
+|**Contexto:**|Ter acesso à internet.<br> Ter pelo menos um [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato).|
 |**Atores:**|[Usuários](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio)|
-|**Recursos:**|Aplicativo do [telegram]() instalado e atualizado para uma versão que suporte essa funcionalidade|
+|**Recursos:**|Aplicativo do [telegram](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#telegram) instalado e atualizado para uma versão que suporte essa funcionalidade|
 |**Exceção:**|Não ter nenhum [contato]() para compor o [grupo]()|
 |**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica em [criar grupos]().<br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona os [contatos]() para compor o [grupo]().<br> **Restrição:** Pode-se selecionar até 200 membros.|
 
