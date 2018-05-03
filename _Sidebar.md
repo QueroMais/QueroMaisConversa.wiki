@@ -38,6 +38,8 @@
 
 + [[Especificação Suplementar | Especificação Suplementar]]
 
++ [[NFR Framework | NFR Framework]]
+
 #### **Análise**
 ___
 #### **Pontos de controle**
