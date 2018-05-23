@@ -16,13 +16,13 @@
 ![Chat](img/nfr/chat_nfr.jpg)
 
 ## NFR grupo
-![Grupo](img/nfr/NFR_GRUPO.jpg)
+![Grupo](img/nfr/NFR-GRUPO.jpg)
 
 ## NFR nuvem
 ![Nuvem](img/nfr/Nuvem-NFR.jpg)
 
 ## NFR privacidade
-![Privacidade](img/nfr/privacidade)
+![Privacidade](img/nfr/privacidade.jpg)
 
 ## Referências
 
