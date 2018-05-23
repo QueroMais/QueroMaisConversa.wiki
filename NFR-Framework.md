@@ -9,6 +9,21 @@
 ## Introdução
 
 ------
+## NFR da API
+![Api](img/nfr/api.jpg)
+
+## NFR do chat
+![Chat](img/nfr/chat_nfr.jpg)
+
+## NFR grupo
+![Grupo](img/nfr/NFR_GRUPO.jpg)
+
+## NFR nuvem
+![Nuvem](img/nfr/Nuvem-NFR.jpg)
+
+## NFR privacidade
+![Privacidade](img/nfr/privacidade)
+
 ## Referências
 
 -----
