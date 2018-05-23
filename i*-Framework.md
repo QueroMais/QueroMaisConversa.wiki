@@ -6,13 +6,13 @@
 
 ![Grupo SD](img/i_estrela/sd/SD-GRUPO.jpg)
 
-![Nuvem SD](img/i_estrela/sd/Nuvem.jpg)
+![Nuvem SD](img/i_estrela/sd/SD-Nuvem.jpg)
 
 ## Strategic Rationale
 
 ![Chat SR](img/i_estrela/sr/chat_2_SR.jpg)
 
-![Administrador SR](img/i_estrela/sr/SR-ADMINISTRADOR.JPG)
+![Administrador SR](img/i_estrela/sr/SR-ADMINISTRADOR.jpg)
 
 ![Nuvem SR](img/i_estrela/sr/SR-Nuvem.jpg)
 
