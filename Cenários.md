@@ -5,7 +5,7 @@
 |08/04/18|Inserindo cenários|Cleber Júnior, Felipe Borges, Lucas Pereira|
 |09/04/18|Inserindo cenários|Cleber Júnior, Lucas Pereira|
 |11/04/18|Inserindo cenários|Cleber Júnior, Lucas Pereira|
-
+|23/05/18|Inserindo cenário adicionando o bot|Felipe Borges de Souza Chaves|
 <br></br>
 
 ### Introdução
@@ -267,3 +267,15 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Recursos:**|Aparelho com acesso à internet|
 |**Exceção:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) não possuir um número de telefone|
 |**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) abre o aplicativo na plataforma desejada.<br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) insere o número do telefone.<br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) insere o código recebido em um aparelho logado.<br> **Restrição:** Caso esteja logando em um celular o [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) receberá o código por [sms](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#sms).|
+
+#### Criar um bot
+
+|**Título:**|Adicionando um bot ao telegram|
+|:---------:|:-----------------------------|
+|**Objetivo:**|Descrever o fluxo de criar um bot|
+|**Contexto:**|Desenvolver um bot|
+|**Atores:**|Desenvolvedor e bot API telegram|
+|**Recursos:**|Desenvolver o código do bot <br>
+Registrar o bot no bot API <br>
+Disponibilizar para o usuário os serviços do bot|
+|**Exceção:**|O desenvolvedor deve registrar o bot no telegram API|
