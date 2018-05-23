@@ -1,3 +1,10 @@
+### Histórico
+
+|Data|Descrição|Autor|
+|-|-|-|
+|13/05/18|Primeira versão do SD e SR da API|Cleber, Hiroshi|
+|16/05/18|Primeira versão do SD e SR da API|Cleber, Hiroshi|
+
 ## Strategic Dependency
 _______________________
 
