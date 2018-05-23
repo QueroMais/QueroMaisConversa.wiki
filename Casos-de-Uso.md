@@ -167,3 +167,30 @@
 > - **1.** -  A área de transferência está vazia.
 **Condições posteriores:** Condições posteriores: A mensagem é enviada.
 
+### UC: Enviar localização
+**Descrição:** Este caso de uso permite ao usuário enviar uma localização.
+
+**Ator principal:** Usuário
+
+**Pré Condições:** Existir um chat, Conexão com internet e ter bateria no dispositivo.
+
+**Fluxo Principal:**   Este caso de uso se inicia quando o usuário utiliza o símbolo de um clip e depois a opção de localização.
+> - **1.** - O usuário aperta o botão da localização.
+> - **2.** - A localização atual é carregada.[FE].
+> - **3.** - O usuário envia a localização.
+> - **4.** -  O caso de uso é encerrado.
+
+**Fluxo Alternativo:** 
+  
+##### [FA] O usuário envia a localização em tempo real:
+> - **1.** - O usuário aperta o botão da localização.
+> - **2.** - A localização atual é carregada[FE]
+> - **3.** - O usuário envia a localização em tempo real.
+> - **4.** - O caso de uso é encerrado.
+
+**Fluxo de Exceção:** 
+
+##### FE - O dispositivo não possui acesso aos mapas..
+> - **1.** -  O mapa não é carregado.
+**Condições posteriores:** Condições posteriores: A localização é enviada.
+
