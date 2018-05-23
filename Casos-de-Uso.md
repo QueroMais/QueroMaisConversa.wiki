@@ -18,7 +18,7 @@
 
 <br></br>
 
-## Especificações de casos de uso
+## Especificações de casos de uso do diagrama geral:
 
 
 ### UC01: Fazer login
@@ -104,5 +104,66 @@
 	FE03 - O usuário não possui chamadas pelo telegram.
 		1- A lista não existe.
 
+## Especificações de casos de uso abrir chat:
 
+
+### UC: Abrir chat
+**Descrição:** Este caso de uso permite o usuário acessar acessar um chat privado ou de grupo.
+
+**Ator principal:** Usuário
+
+**Pré Condições:** Conexão com a internet, existir um chat para ser aberto.
+
+**Fluxo Principal:**  Este caso de uso inicia quando o usuário abre um chat no histórico de conversas.
+> - **1.** - 1- O usuário seleciona o chat no histórico.[FE]
+> - **2.** - O chat é aberto.
+> - **3.** -  O caso de uso é encerrado. 
+
+**Fluxo Alternativo:** 
+  
+##### [FA] O usuário abre um chat pela lista de contatos:
+> - **1.** - O usuário abre a lista de contatos.[FE].
+> - **2.** - O usuário seleciona o contato.
+> - **3.** - O chat é aberto.
+> - **4.** -  O caso de uso é encerrado.
+
+**Fluxo de Exceção:** 
+
+##### FE - O usuário não possui um contato.
+> - **1.** - O sistema abre uma lista vazia.
+##### FE - O usuário não possui um histórico de conversas.
+> - **1.** - O sistema não carrega o histórico.
+> - **2.** - Para abrir um chat necessita acessar os contatos.
+**Condições posteriores:** Condições posteriores: O usuário pode enviar e ler mensagens.
+
+### UC: Enviar mensagem de texto
+**Descrição:** Este caso de uso permite o usuário enviar uma mensagem de texto em um chat.
+
+**Ator principal:** Usuário
+
+**Pré Condições:** Existir um chat, Conexão com internet e ter bateria no dispositivo.
+
+**Fluxo Principal:**  Este caso de uso se inicia quando o usuário abre um chat.
+> - **1.** - Uma caixa de texto é aberta com um marcador identificando onde está o cursor de onde o texto será inserido.
+> - **2.** - O usuário clica na caixa de texto.
+> - **3.** - Um teclado é aberto.
+> - **4.** - O usuário digita o texto.
+> - **5.** - O usuário envia o texto.
+> - **6.** - O caso de uso é encerrado.
+
+**Fluxo Alternativo:** 
+  
+##### [FA] O usuário envia uma mensagem copiada:
+> - **1.** - O usuário clica na caixa de texto.
+> - **2.** - O usuário pressiona a caixa de texto.
+> - **3.** - O usuário acessa sua área de transferência.[FE].
+> - **4.** - O usuário escolhe um texto da área de transferência.
+> - **5.** - O usuário envia o texto.
+> - **6.** - O caso de uso é encerrado.
+
+**Fluxo de Exceção:** 
+
+##### FE - O usuário não possui mensagens copiadas.
+> - **1.** -  A área de transferência está vazia.
+**Condições posteriores:** Condições posteriores: A mensagem é enviada.
 
