@@ -195,5 +195,28 @@
 ##### FE - O dispositivo não possui acesso aos mapas..
 > - **1.** -  O mapa não é carregado.
 
-**Condições posteriores:** Condições posteriores: A localização é enviada.
+**Condições posteriores:** A localização é enviada.
+
+### UC: Enviar audio
+**Descrição:** Este caso de uso permite ao usuário enviar uma mensagem de voz.
+
+**Ator principal:** Usuário
+
+**Pré Condições:** Existir um chat, existir um microfone , conexão com internet e ter bateria no dispositivo.
+
+**Fluxo Principal:** Este caso de uso se inicia quando o usuário utiliza o símbolo de um microfone.
+> - **1.** - O usuário pressiona o microfone.
+> - **2.** - O áudio começa a ser gravado.
+> - **3.** - O usuário para de pressionar o microfone..
+> - **5.** - O áudio é enviado.
+> - **5.** - O caso de uso é encerrado.
+
+**Fluxo de Exceção:** 
+
+##### FE - O usuário cancela o áudio.
+> - **1.** -  O usuário arrasta o microfone para á esquerda.
+> - **2.** - O áudio é excluido.
+
+**Condições posteriores:** O áudio é enviado.
+
 
