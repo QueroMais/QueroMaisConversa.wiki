@@ -3,8 +3,8 @@
 |Data|Descrição|Autor|
 |-|-|-|
 |03/05/18|Criação do documento|Cleber Júnior|
-
-<br></br>
+|06/05/18|Primeira versão do NFR da API|Hiroshi e Cleber|
+|07/05/18|Segunda versão do NFR da API|Hiroshi e Cleber|
 
 ## NFR da API
 ![Api](img/nfr/api.jpg)
