@@ -18,4 +18,4 @@
 
 ![Usuário do grupo SR](img/i_estrela/sr/SR-USUARIODOGRUPO.jpg)
 
-![Api SR](img/i_estrela/sr/Strategic Rationale1 api.jpg)
+![Api SR](img/i_estrela/sr/Strategic_Rationale1_api.jpg)
