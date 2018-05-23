@@ -40,9 +40,10 @@
 
 + [[NFR Framework | NFR Framework]]
 
++ [[i* Framework|i* Framework]]
+
 #### **Análise**
 
-+ [[i* Framework|i* Framework]]
 
 ___
 #### **Pontos de controle**
