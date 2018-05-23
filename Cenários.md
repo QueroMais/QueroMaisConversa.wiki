@@ -275,7 +275,5 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Objetivo:**|Descrever o fluxo de criar um bot|
 |**Contexto:**|Desenvolver um bot|
 |**Atores:**|Desenvolvedor e bot API telegram|
-|**Recursos:**|Desenvolver o código do bot <br>
-Registrar o bot no bot API <br>
-Disponibilizar para o usuário os serviços do bot|
+|**Recursos:**|Desenvolver o código do bot <br> Registrar o bot no bot API <br> Disponibilizar para o usuário os serviços do bot|
 |**Exceção:**|O desenvolvedor deve registrar o bot no telegram API|
