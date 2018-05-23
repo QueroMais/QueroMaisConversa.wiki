@@ -134,6 +134,7 @@
 ##### FE - O usuário não possui um histórico de conversas.
 > - **1.** - O sistema não carrega o histórico.
 > - **2.** - Para abrir um chat necessita acessar os contatos.
+
 **Condições posteriores:** Condições posteriores: O usuário pode enviar e ler mensagens.
 
 ### UC: Enviar mensagem de texto
@@ -165,6 +166,7 @@
 
 ##### FE - O usuário não possui mensagens copiadas.
 > - **1.** -  A área de transferência está vazia.
+
 **Condições posteriores:** Condições posteriores: A mensagem é enviada.
 
 ### UC: Enviar localização
@@ -192,5 +194,6 @@
 
 ##### FE - O dispositivo não possui acesso aos mapas..
 > - **1.** -  O mapa não é carregado.
+
 **Condições posteriores:** Condições posteriores: A localização é enviada.
 
