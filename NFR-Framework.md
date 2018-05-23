@@ -6,9 +6,6 @@
 
 <br></br>
 
-## Introdução
-
-------
 ## NFR da API
 ![Api](img/nfr/api.jpg)
 
@@ -23,7 +20,3 @@
 
 ## NFR privacidade
 ![Privacidade](img/nfr/privacidade.jpg)
-
-## Referências
-
------
