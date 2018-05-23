@@ -5,6 +5,7 @@
 |03/05/18|Criação do documento|Cleber Júnior|
 |06/05/18|Primeira versão do NFR da API|Hiroshi e Cleber|
 |07/05/18|Segunda versão do NFR da API|Hiroshi e Cleber|
+|07/05/18|Primeira versão do NFR de grupo|Lucas Siqueira|
 
 ## NFR da API
 ![Api](img/nfr/api.jpg)
