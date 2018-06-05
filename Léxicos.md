@@ -57,7 +57,7 @@
 
 |**Nome:**|bio|
 |:-------:|:---------------------|
-|**Noção:**|Faz parte do perfil do [usuário](#usuário) do [Telegram](#telegram), são algumas linhas sobre o [usuário](#usuário) que qualquer um que abra o perfil pode ver.|
+|**Noção:**|Faz parte do [perfil](#perfil) do [usuário](#usuário) do [Telegram](#telegram), são algumas linhas sobre o [usuário](#usuário) que qualquer um que abra o [perfil](#perfil) pode ver.|
 |**Classificação:**|objeto|
 |**Impacto(s):**|O [usuário](#usuário) coloca em sua bio uma frase para que os outros vejam.<br>A bio é utilizada para um [usuário](#usuário) conhecer melhor o outro.|
 |**Sinônimos:**|descrição do [usuário](#usuário)|
@@ -84,9 +84,9 @@
 
 |**Nome:**|câmera|
 |:-------:|:---------------------|
-|**Noção:**|No [Telegram](#telegram) é uma opção acessada diretamente no [chat](#chat) ou no perfil, utilizada para tirar fotos ou gravar videos para usá-los em seguida.|
+|**Noção:**|No [Telegram](#telegram) é uma opção acessada diretamente no [chat](#chat) ou no [perfil](#perfil), utilizada para tirar fotos ou gravar videos para usá-los em seguida.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O [usuário](#usuário) utiliza a câmera para registrar um momento único e envia-lo em um [grupo](#grupo).<br>O [usuário](#usuário) utiliza a câmera para tirar uma nova foto e usa-la de perfil.|
+|**Impacto(s):**|O [usuário](#usuário) utiliza a câmera para registrar um momento único e envia-lo em um [grupo](#grupo).<br>O [usuário](#usuário) utiliza a câmera para tirar uma nova foto e usa-la de [perfil](#perfil).|
 |**Sinônimos:**||
 
 #### Canal
@@ -155,10 +155,10 @@
 
 |**Nome:**|foto de perfil|
 |:-------:|:---------------------|
-|**Noção:**|É a imagem que o [usuário](#usuário) escolhe para que seja vistas por outros quando acessam seu perfil.|
+|**Noção:**|É a imagem que o [usuário](#usuário) escolhe para que seja vistas por outros quando acessam seu [perfil](#perfil).|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O [usuário](#usuário) utiliza a câmera para alterar sua foto de perfil.<br>O [usuário](#usuário) seleciona uma foto de perfil ao realizar seu cadastro no [Telegram](#telegram).|
-|**Sinônimos:**|imagem de perfil|
+|**Impacto(s):**|O [usuário](#usuário) utiliza a [câmera](#camera) para alterar sua foto de [perfil](#perfil).<br>O [usuário](#usuário) seleciona uma foto de [perfil](#perfil) ao realizar seu [cadastro](#cadastro) no [Telegram](#telegram).|
+|**Sinônimos:**|imagem de [perfil](#perfil)|
 
 #### Galeria
 
@@ -274,9 +274,9 @@
 
 |**Nome:**|perfil|
 |:-------:|:---------------------|
-|**Noção:**|Informações acerca do [usuário](#usuário)..|
+|**Noção:**|Informações acerca do [usuário](#usuário).|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O [usuário](#usuário) edita seu perfil utilizando a câmera para tirar uma nova foto. O [usuário](#usuário) adiciona uma nova bio em seu perfil.|
+|**Impacto(s):**|O [usuário](#usuário) edita seu perfil utilizando a [câmera](#camera) para tirar uma nova foto. O [usuário](#usuário) adiciona uma nova bio em seu perfil.|
 |**Sinônimos:**|dados pessoais do [usuário](#usuário)|
 
 #### Responder mensagem
@@ -375,7 +375,7 @@
 |:-------:|:---------|
 |**Noção:**|É relacionado a o uso, no [Telegram](#telegram) o usuário é aquele que utiliza o aplicativo.|
 |**Classificação:**|sujeito|
-|**Impacto(s):**|O usuário pode conversar no [Telegram](#telegram) com seu [contato](#contato) através de um [chat](#chat). O usuário pode editar seu perfil utilizando a câmera para alterar sua foto.|
+|**Impacto(s):**|O usuário pode conversar no [Telegram](#telegram) com seu [contato](#contato) através de um [chat](#chat). O usuário pode editar seu [perfil](#perfil) utilizando a [câmera](#camera) para alterar sua foto.|
 |**Sinônimos:**|cliente|
 
 #### Verificação em duas etapas
