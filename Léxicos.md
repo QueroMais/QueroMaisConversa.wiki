@@ -2,7 +2,7 @@
 
 |Data|Descrição|Autor|
 |----|---------|-----|
-|08/04/18|Criação dos lexicos|Lucas Siqueira, Mateus Nóbrega|
+|08/04/18|Criação dos léxicos|Lucas Siqueira, Mateus Nóbrega|
 
 <br></br>
 
