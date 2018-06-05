@@ -12,7 +12,7 @@
 
 |**Nome:**|abrir um chat secreto|
 |:-------:|:--------------------|
-|**Noção:**|Consiste em abrir um [chat](#Chat) na qual as mensagens são criptografadas e podem ser destruídas em um determinado período de tempo|
+|**Noção:**|Consiste em abrir um [chat](#chat) na qual as mensagens são criptografadas e podem ser destruídas em um determinado período de tempo|
 |**Classificação:**|verbo|
 |**Impacto(s):**|Duas pessoas conseguem trocar informações confidenciais entre elas.|
 |**Sinônimos:**||
@@ -98,8 +98,7 @@
 |**Impacto(s):**|Um chefe usa um canal para mandar avisos aos seus funcinoários.|
 |**Sinônimos:**||
 
-#### <a name="Chat">Chat</a>
-
+#### Chat
 |**Nome:**|chat|
 |:-------:|:---|
 |**Noção:**|Comunicação a distância entre duas ou mais pessoas, utilizando dispositivos conectados à internet|
