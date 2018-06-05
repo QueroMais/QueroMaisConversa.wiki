@@ -39,7 +39,7 @@
 
 |**Nome:**|áudio|
 |:-------:|:---------------------|
-|**Noção:**|Consiste em uma gravação de voz que um usuário manda para um contato ou [grupo](#grupo).|
+|**Noção:**|Consiste em uma gravação de voz que um [usuário](#usuário) manda para um contato ou [grupo](#grupo).|
 |**Classificação:**|objeto|
 |**Impacto(s):**|O usuário ao invés de mandar um texto grande, ele manda um áudio.|
 |**Sinônimos:**|gravação de voz|
