@@ -32,7 +32,7 @@
 |:-------:|:---------------------|
 |**Noção:**|É o ambiente que permite o [usuário](#usuário) ter acesso fácil a todos os elementos que fazem parte do sistema operativo.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O [usuário](#usuário) ativa as notificação no telegram para aparecerem na área de trabalho.<br>O [usuário](#usuário) acessa o telegram pelo ícone da área de trabalho.|
+|**Impacto(s):**|O [usuário](#usuário) ativa as notificação no [Telegram](#telegram) para aparecerem na área de trabalho.<br>O [usuário](#usuário) acessa o [Telegram](#telegram) pelo ícone da área de trabalho.|
 |**Sinônimos:**|desktop|
 
 #### Áudio
@@ -48,7 +48,7 @@
 
 |**Nome:**|autodestruir|
 |:-------:|:---------------------|
-|**Noção:**|No telegram significa apagar dados ou mensagens automaticamente.|
+|**Noção:**|No [Telegram](#telegram) significa apagar dados ou mensagens automaticamente.|
 |**Classificação:**|verbo|
 |**Impacto(s):**|O [usuário](#usuário) utiliza o timer para autodestruir uma mensagem.|
 |**Sinônimos:**|dstruição automática|
@@ -57,7 +57,7 @@
 
 |**Nome:**|bio|
 |:-------:|:---------------------|
-|**Noção:**|Faz parte do perfil do [usuário](#usuário) do telegram, são algumas linhas sobre o [usuário](#usuário) que qualquer um que abra o perfil pode ver.|
+|**Noção:**|Faz parte do perfil do [usuário](#usuário) do [Telegram](#telegram), são algumas linhas sobre o [usuário](#usuário) que qualquer um que abra o perfil pode ver.|
 |**Classificação:**|objeto|
 |**Impacto(s):**|O [usuário](#usuário) coloca em sua bio uma frase para que os outros vejam.<br>A bio é utilizada para um [usuário](#usuário) conhecer melhor o outro.|
 |**Sinônimos:**|descrição do [usuário](#usuário)|
@@ -77,14 +77,14 @@
 |:-------:|:---------------------|
 |**Noção:**|São informações de cadastro acerca do [usuário](#usuário).|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O cadastro do número é feito automaticamente quando uma conta é criada.<br>O cadastro é feito quando o [usuário](#usuário) utiliza o telegram pela primeira vez.|
+|**Impacto(s):**|O cadastro do número é feito automaticamente quando uma conta é criada.<br>O cadastro é feito quando o [usuário](#usuário) utiliza o [Telegram](#telegram) pela primeira vez.|
 |**Sinônimos:**|registro|
 
 #### Câmera
 
 |**Nome:**|câmera|
 |:-------:|:---------------------|
-|**Noção:**|No Telegram é uma opção acessada diretamente no [chat](#chat) ou no perfil, utilizada para tirar fotos ou gravar videos para usá-los em seguida.|
+|**Noção:**|No [Telegram](#telegram) é uma opção acessada diretamente no [chat](#chat) ou no perfil, utilizada para tirar fotos ou gravar videos para usá-los em seguida.|
 |**Classificação:**|objeto|
 |**Impacto(s):**|O [usuário](#usuário) utiliza a câmera para registrar um momento único e envia-lo em um [grupo](#grupo).<br>O [usuário](#usuário) utiliza a câmera para tirar uma nova foto e usa-la de perfil.|
 |**Sinônimos:**||
@@ -157,7 +157,7 @@
 |:-------:|:---------------------|
 |**Noção:**|É a imagem que o [usuário](#usuário) escolhe para que seja vistas por outros quando acessam seu perfil.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O [usuário](#usuário) utiliza a câmera para alterar sua foto de perfil.<br>O [usuário](#usuário) seleciona uma foto de perfil ao realizar seu cadastro no telegram.|
+|**Impacto(s):**|O [usuário](#usuário) utiliza a câmera para alterar sua foto de perfil.<br>O [usuário](#usuário) seleciona uma foto de perfil ao realizar seu cadastro no [Telegram](#telegram).|
 |**Sinônimos:**|imagem de perfil|
 
 #### Galeria
@@ -203,7 +203,7 @@
 |:-------:|:---|
 |**Noção:**|Uma palavra, texto ou imagem que quando é clicada pelo [usuário](#usuário), o encaminha para outra página na internet.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|Um [administrador](#administrador) cria um link para que novas pessoas entrem em um [grupo](#grupo).<br>Um link é enviado no [chat](#chat) de [mensagens salvas]() para ser acessado em outro dispositivo logado no [telegram]().|
+|**Impacto(s):**|Um [administrador](#administrador) cria um link para que novas pessoas entrem em um [grupo](#grupo).<br>Um link é enviado no [chat](#chat) de [mensagens salvas]() para ser acessado em outro dispositivo logado no [Telegram](#telegram).|
 |**Sinônimos:**||
 
 #### Lista negra
@@ -219,9 +219,9 @@
 
 |**Nome:**|logar|
 |:-------:|:-----|
-|**Noção:**|Ligar-se a um sistema atrás vez de identificação, geralmente utilizando login e senha, no [telegram]() utiliza-se o número como login e a senha é enviada por mensagem de texto.|
+|**Noção:**|Ligar-se a um sistema atrás vez de identificação, geralmente utilizando login e senha, no [Telegram]() utiliza-se o número como login e a senha é enviada por mensagem de texto.|
 |**Classificação:**|verbo|
-|**Impacto(s):**|O [usuário](#usuário) precisa estar logado para utilizar o [telegram]().<br> O [usuário](#usuário) para logar no [web app](#web-app) precisa da senha que é enviada para o numero de celular|
+|**Impacto(s):**|O [usuário](#usuário) precisa estar logado para utilizar o [Telegram](#telegram).<br> O [usuário](#usuário) para logar no [web app](#web-app) precisa da senha que é enviada para o numero de celular|
 |**Sinônimos:**||
 
 
@@ -258,14 +258,14 @@
 |:-------:|:---------------------|
 |**Noção:**|Conectado diretamente ou remotamente á um dispositivo com acesso a internet|
 |**Classificação:**|estado|
-|**Impacto(s):**|O [usuário](#usuário) pode ver os membros do [grupo](#grupo) que estão online.O [usuário](#usuário) ao abrir o telegram está online.|
+|**Impacto(s):**|O [usuário](#usuário) pode ver os membros do [grupo](#grupo) que estão online.O [usuário](#usuário) ao abrir o [Telegram](#telegram) está online.|
 |**Sinônimos:**|conectado|
 
 #### Papel de parede
 
 |**Nome:**|papel de parede|
 |:-------:|:---------------------|
-|**Noção:**|No telegram é o visual no fundo de um [chat](#chat).|
+|**Noção:**|No [Telegram](#telegram) é o visual no fundo de um [chat](#chat).|
 |**Classificação:**|objeto|
 |**Impacto(s):**|Um [usuário](#usuário) altera o papel de parede para uma cor mais agradável. Um [usuário](#usuário) utiliza uma foto como papel de parede.|
 |**Sinônimos:**|plano de fundo|
@@ -283,9 +283,9 @@
 
 |**Nome:**|responder mensagem|
 |:-------:|:---------------------|
-|**Noção:**|No telegram é o ato de marcar uma mensagem em um [chat](#chat) para relaciona-la á sua próxima mensagem.|
+|**Noção:**|No [Telegram](#telegram) é o ato de marcar uma mensagem em um [chat](#chat) para relaciona-la á sua próxima mensagem.|
 |**Classificação:**|verbo|
-|**Impacto(s):**|Um [usuário](#usuário) responde uma mensagem enviando um sticker. Um [usuário](#usuário) usa a opção de responder mensagem para resgatar uma mensagem em um [chat](#chat).|
+|**Impacto(s):**|Um [usuário](#usuário) responde uma mensagem enviando um [sticker](#sticker). Um [usuário](#usuário) usa a opção de responder mensagem para resgatar uma mensagem em um [chat](#chat).|
 |**Sinônimos:**|selecionar uma mensagem.|
 
 #### Sms
@@ -294,16 +294,16 @@
 |:-------:|:---------------------|
 |**Noção:**|Um termo para "Short Message Service" traduzindo para o português: serviço de mensagem curtas, porém popularmente utilizado para se referir simplesmente á uma mensagem.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|Caso interpretado como mensagem: Usado pelos [usuários](#usuário) para se comunicar. Caso interpretado como serviço: O telegram, por exemplo, é um aplicativo de sms.|
+|**Impacto(s):**|Caso interpretado como mensagem: Usado pelos [usuários](#usuário) para se comunicar. Caso interpretado como serviço: O [Telegram](#telegram), por exemplo, é um aplicativo de sms.|
 |**Sinônimos:**||
 
 #### Sobre
 
 |**Nome:**|sobre|
 |:-------:|:---------------------|
-|**Noção:**|São informações adicionais sobre o telegram.|
+|**Noção:**|São informações adicionais sobre o [Telegram](#telegram).|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O [usuário](#usuário) acessa a aba sobre para obter mais informações acerca do telegram.|
+|**Impacto(s):**|O [usuário](#usuário) acessa a aba sobre para obter mais informações acerca do [Telegram](#telegram).|
 |**Sinônimos:**||
 
 #### Spam
@@ -348,7 +348,7 @@
 |:-------:|:---------|
 |**Noção:**|É um aplicativo de mensagens com foco em velocidade e segurança.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O telegram é usado por chefes de empresas para enviar avisos para seus funcionários. O telegram é usado por estudantes para criar [grupos](#grupo) de estudos. O telegram é usado por pessoas comuns para comunicar com seus amigos.|
+|**Impacto(s):**|O Telegram é usado por chefes de empresas para enviar avisos para seus funcionários. O Telegram é usado por estudantes para criar [grupos](#grupo) de estudos. O Telegram é usado por pessoas comuns para comunicar com seus amigos.|
 |**Sinônimos:**||
 
 #### Tema
@@ -373,9 +373,9 @@
 
 |**Nome:**|usuário|
 |:-------:|:---------|
-|**Noção:**|É relacionado a o uso, no telegram o usuário é aquele que utiliza o aplicativo.|
+|**Noção:**|É relacionado a o uso, no [Telegram](#telegram) o usuário é aquele que utiliza o aplicativo.|
 |**Classificação:**|sujeito|
-|**Impacto(s):**|O usuário pode conversar no telegram com seu [contato](#contato) através de um [chat](#chat). O usuário pode editar seu perfil utilizando a câmera para alterar sua foto.|
+|**Impacto(s):**|O usuário pode conversar no [Telegram](#telegram) com seu [contato](#contato) através de um [chat](#chat). O usuário pode editar seu perfil utilizando a câmera para alterar sua foto.|
 |**Sinônimos:**|cliente|
 
 #### Verificação em duas etapas
@@ -391,7 +391,7 @@
 
 |**Nome:**|visto x minutos atrás|
 |:-------:|:---------|
-|**Noção:**|É um dado que aparece no [chat](#chat) da ultima vez em que o [usuário](#usuário) esteve online no telegram.|
+|**Noção:**|É um dado que aparece no [chat](#chat) da ultima vez em que o [usuário](#usuário) esteve online no [Telegram](#telegram).|
 |**Classificação:**|verbo|
 |**Impacto(s):**|O [usuário](#usuário) visualiza a ultima vez que um [usuário](#usuário) esteve online antes de enviar uma mensagem.|
 |**Sinônimos:**|visto por ultimo|
