@@ -3,6 +3,7 @@
 |Data|Descrição|Autor|
 |-|-|-|
 |17/04/18|Criação do documento |Cleber Júnior|
+|18/04/18|Desenvolvimento do documento | Cleber Júnior, Lucas Siqueira, Lucas Pereira
 
 <br></br>
 
