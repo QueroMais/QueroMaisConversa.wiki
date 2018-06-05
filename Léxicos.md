@@ -21,10 +21,10 @@
 
 |**Nome:**|administrador|
 |:-------:|:---------------------|
-|**Noção:**|É responsável por gerenciar pessoas de grupos e canais.|
+|**Noção:**|É responsável por gerenciar pessoas de [grupos](#grupo) e canais.|
 |**Classificação:**|sujeito|
-|**Impacto(s):**|O administrador pode adicionar novos membros ao grupo.<br>O administrador pode excluir membros de um grupo.<br>O administrador pode banir membros de um grupo. |
-|**Sinônimos:**|gerente do grupo|
+|**Impacto(s):**|O administrador pode adicionar novos membros ao [grupo](#grupo).<br>O administrador pode excluir membros de um [grupo](#grupo).<br>O administrador pode banir membros de um [grupo](#grupo). |
+|**Sinônimos:**|gerente do [grupo](#grupo)|
 
 #### Área de Trabalho
 
@@ -39,7 +39,7 @@
 
 |**Nome:**|áudio|
 |:-------:|:---------------------|
-|**Noção:**|Consiste em uma gravação de voz que um usuário manda para um contato ou grupo.|
+|**Noção:**|Consiste em uma gravação de voz que um usuário manda para um contato ou [grupo](#grupo).|
 |**Classificação:**|objeto|
 |**Impacto(s):**|O usuário ao invés de mandar um texto grande, ele manda um áudio.|
 |**Sinônimos:**|gravação de voz|
@@ -86,14 +86,14 @@
 |:-------:|:---------------------|
 |**Noção:**|No Telegram é uma opção acessada diretamente no chat ou no perfil, utilizada para tirar fotos ou gravar videos para usá-los em seguida.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O usuário utiliza a câmera para registrar um momento único e envia-lo em um grupo.<br>O usuário utiliza a câmera para tirar uma nova foto e usa-la de perfil.|
+|**Impacto(s):**|O usuário utiliza a câmera para registrar um momento único e envia-lo em um [grupo](#grupo).<br>O usuário utiliza a câmera para tirar uma nova foto e usa-la de perfil.|
 |**Sinônimos:**||
 
 #### Canal
 
 |**Nome:**|canal|
 |:-------:|:---------------------|
-|**Noção:**|É um tipo de grupo onde os administradores dele conseguem enviar mensagens.|
+|**Noção:**|É um tipo de [grupo](#grupo) onde os administradores dele conseguem enviar mensagens.|
 |**Classificação:**|objeto|
 |**Impacto(s):**|Um chefe usa um canal para mandar avisos aos seus funcinoários.|
 |**Sinônimos:**||
@@ -112,7 +112,7 @@
 |:-------:|:---------------------|
 |**Noção:**|É o ato de enviar um contato em um chat.|
 |**Classificação:**|verbo|
-|**Impacto(s):**|Um usuário compartilha contatos em um grupo para que eles sejam adicionados pelo administrador.<br>Um usuário compartilha um contato para ajudar outro usuário a iniciar um chat com esse contato.|
+|**Impacto(s):**|Um usuário compartilha contatos em um [grupo](#grupo) para que eles sejam adicionados pelo administrador.<br>Um usuário compartilha um contato para ajudar outro usuário a iniciar um chat com esse contato.|
 |**Sinônimos:**|compartilhar dados de usuários|
 
 #### Contato
@@ -121,7 +121,7 @@
 |:-------:|:---------------------|
 |**Noção:**|É o conjunto de informações sobre um usuário: nome, numero, foto.|
 |**Classificação:**|ojbeto|
-|**Impacto(s):**|Um contato é selecionado para que um chat seja iniciado.<br>Um contato é adicionado á um grupo por um administrador.|
+|**Impacto(s):**|Um contato é selecionado para que um chat seja iniciado.<br>Um contato é adicionado á um [grupo](#grupo) por um administrador.|
 |**Sinônimos:**||
 
 #### Emoji
@@ -139,7 +139,7 @@
 |:-------:|:---------------------|
 |**Noção:**|É o ato de selecionar e reenviar uma mensagem para outro contato.|
 |**Classificação:**|verbo|
-|**Impacto(s):**|O usuário encaminha uma mensagem de grupo para o outro.|
+|**Impacto(s):**|O usuário encaminha uma mensagem de [grupo](#grupo) para o outro.|
 |**Sinônimos:**|compartilhar mensagem|
 
 #### FAQ
@@ -166,7 +166,7 @@
 |:-------:|:---------------------|
 |**Noção:**|Ambiente de visualização de imagens e videos.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|Um usuário escolhe uma imagem em sua galeria para envia-la em um grupo.<br>Um papel de parede é escolhido por uma imagem contida na galeria do celular.|
+|**Impacto(s):**|Um usuário escolhe uma imagem em sua galeria para envia-la em um [grupo](#grupo).<br>Um papel de parede é escolhido por uma imagem contida na galeria do celular.|
 |**Sinônimos:**||
 
 
@@ -203,16 +203,16 @@
 |:-------:|:---|
 |**Noção:**|Uma palavra, texto ou imagem que quando é clicada pelo [usuário](), o encaminha para outra página na internet.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|Um [administrador]() cria um link para que novas pessoas entrem em um [grupo]().<br>Um link é enviado no [chat]() de [mensagens salvas]() para ser acessado em outro dispositivo logado no [telegram]().|
+|**Impacto(s):**|Um [administrador]() cria um link para que novas pessoas entrem em um [[grupo](#grupo)]().<br>Um link é enviado no [chat]() de [mensagens salvas]() para ser acessado em outro dispositivo logado no [telegram]().|
 |**Sinônimos:**||
 
 #### Lista negra
 
 |**Nome:**|lista negra|
 |:-------:|:---------------------|
-|**Noção:**|É uma lista de usuários banidos, eles não podem entrar novamente no grupo por link voltam apenas se adicionados diretamente por um administrador.|
+|**Noção:**|É uma lista de usuários banidos, eles não podem entrar novamente no [grupo](#grupo) por link voltam apenas se adicionados diretamente por um administrador.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|Um usuário na lista negra não pode entrar no grupo por um link.<br>Um administrador pode banir um usuário de um grupo colocando ele na lista negra.|
+|**Impacto(s):**|Um usuário na lista negra não pode entrar no [grupo](#grupo) por um link.<br>Um administrador pode banir um usuário de um [grupo](#grupo) colocando ele na lista negra.|
 |**Sinônimos:**|black list|
 
 #### Logar
@@ -240,7 +240,7 @@
 |:-------:|:---------------------|
 |**Noção:**|É um codinome que serve como identificação unica de usuário|
 |**Classificação:**|sujeito|
-|**Impacto(s):**|O nome de usuário pode ser utilizado para marcar um usuário em uma conversa, procurar uma pessoa para inciar uma conversa, adicionar uma pessoa em um grupo|
+|**Impacto(s):**|O nome de usuário pode ser utilizado para marcar um usuário em uma conversa, procurar uma pessoa para inciar uma conversa, adicionar uma pessoa em um [grupo](#grupo)|
 |**Sinônimos:**|username|
 
 #### Notificação
@@ -249,7 +249,7 @@
 |:-------:|:---------------------|
 |**Noção:**|É um codinome que serve como identificação unica de usuário|
 |**Classificação:**|sujeito|
-|**Impacto(s):**|O nome de usuário pode ser utilizado para marcar um usuário em uma conversa, procurar uma pessoa para inciar uma conversa, adicionar uma pessoa em um grupo para não ser informado de novas mensagens nele|
+|**Impacto(s):**|O nome de usuário pode ser utilizado para marcar um usuário em uma conversa, procurar uma pessoa para inciar uma conversa, adicionar uma pessoa em um [grupo](#grupo) para não ser informado de novas mensagens nele|
 |**Sinônimos:**|avisos de mensagens|
 
 #### Online
@@ -258,7 +258,7 @@
 |:-------:|:---------------------|
 |**Noção:**|Conectado diretamente ou remotamente á um dispositivo com acesso a internet|
 |**Classificação:**|estado|
-|**Impacto(s):**|O usuário pode ver os membros do grupo que estão online.O usuário ao abrir o telegram está online.|
+|**Impacto(s):**|O usuário pode ver os membros do [grupo](#grupo) que estão online.O usuário ao abrir o telegram está online.|
 |**Sinônimos:**|conectado|
 
 #### Papel de parede
@@ -329,7 +329,7 @@ para o português: serviço de mensagem curtas, porém popularmente utilizado pa
 
 |**Nome:**|supergrupo|
 |:-------:|:---------|
-|**Noção:**|É um [grupo]() que consegue suportar um grande número de usuários|
+|**Noção:**|É um [grupo](#grupo) que consegue suportar um grande número de usuários|
 |**Classificação:**|objeto|
 |**Impacto(s):**|Uma empresa média-grande contata todos os seus funcionários através do supergrupo da empresa.|
 |**Sinônimos:**||
@@ -349,7 +349,7 @@ para o português: serviço de mensagem curtas, porém popularmente utilizado pa
 |:-------:|:---------|
 |**Noção:**|É um aplicativo de mensagens com foco em velocidade e segurança.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O telegram é usado por chefes de empresas para enviar avisos para seus funcionários. O telegram é usado por estudantes para criar grupos de estudos. O telegram é usado por pessoas comuns para comunicar com seus amigos.|
+|**Impacto(s):**|O telegram é usado por chefes de empresas para enviar avisos para seus funcionários. O telegram é usado por estudantes para criar [grupos](#grupo) de estudos. O telegram é usado por pessoas comuns para comunicar com seus amigos.|
 |**Sinônimos:**||
 
 #### Tema
