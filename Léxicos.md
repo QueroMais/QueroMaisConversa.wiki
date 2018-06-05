@@ -93,7 +93,7 @@
 
 |**Nome:**|canal|
 |:-------:|:---------------------|
-|**Noção:**|É um tipo de [grupo](#grupo) onde os administradores dele conseguem enviar mensagens.|
+|**Noção:**|É um tipo de [grupo](#grupo) onde os [administradores](#administrador) dele conseguem enviar mensagens.|
 |**Classificação:**|objeto|
 |**Impacto(s):**|Um chefe usa um canal para mandar avisos aos seus funcinoários.|
 |**Sinônimos:**||
@@ -112,7 +112,7 @@
 |:-------:|:---------------------|
 |**Noção:**|É o ato de enviar um [contato](#contato) em um [chat](#chat).|
 |**Classificação:**|verbo|
-|**Impacto(s):**|Um [usuário](#usuário) compartilha [contatos](#contato) em um [grupo](#grupo) para que eles sejam adicionados pelo administrador.<br>Um [usuário](#usuário) compartilha um [contato](#contato) para ajudar outro [usuário](#usuário) a iniciar um chat com esse [contato](#contato).|
+|**Impacto(s):**|Um [usuário](#usuário) compartilha [contatos](#contato) em um [grupo](#grupo) para que eles sejam adicionados pelo [administrador](#administrador).<br>Um [usuário](#usuário) compartilha um [contato](#contato) para ajudar outro [usuário](#usuário) a iniciar um chat com esse [contato](#contato).|
 |**Sinônimos:**|compartilhar dados de [usuários](#usuário)|
 
 #### Contato
@@ -121,7 +121,7 @@
 |:-------:|:---------------------|
 |**Noção:**|É o conjunto de informações sobre um [usuário](#usuário): nome, numero, foto.|
 |**Classificação:**|ojbeto|
-|**Impacto(s):**|Um contato é selecionado para que um [chat](#chat) seja iniciado.<br>Um contato é adicionado á um [grupo](#grupo) por um administrador.|
+|**Impacto(s):**|Um contato é selecionado para que um [chat](#chat) seja iniciado.<br>Um contato é adicionado á um [grupo](#grupo) por um [administrador](#administrador).|
 |**Sinônimos:**||
 
 #### Emoji
@@ -185,7 +185,7 @@
 |:-------:|:---------------------|
 |**Noção:**|É um ambiente de conversa compartilhado entre um conjunto de pessoas.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O grupo pode ser criado adicionando membros a ele, possuindo administradores para gerencia-lo.|
+|**Impacto(s):**|O grupo pode ser criado adicionando membros a ele, possuindo [administradores](#administrador) para gerencia-lo.|
 |**Sinônimos:**||
 
 #### Internet cair
@@ -203,16 +203,16 @@
 |:-------:|:---|
 |**Noção:**|Uma palavra, texto ou imagem que quando é clicada pelo [usuário](#usuário), o encaminha para outra página na internet.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|Um [administrador]() cria um link para que novas pessoas entrem em um [grupo](#grupo).<br>Um link é enviado no [chat](#chat) de [mensagens salvas]() para ser acessado em outro dispositivo logado no [telegram]().|
+|**Impacto(s):**|Um [administrador](#administrador) cria um link para que novas pessoas entrem em um [grupo](#grupo).<br>Um link é enviado no [chat](#chat) de [mensagens salvas]() para ser acessado em outro dispositivo logado no [telegram]().|
 |**Sinônimos:**||
 
 #### Lista negra
 
 |**Nome:**|lista negra|
 |:-------:|:---------------------|
-|**Noção:**|É uma lista de [usuários](#usuário) banidos, eles não podem entrar novamente no [grupo](#grupo) por link voltam apenas se adicionados diretamente por um administrador.|
+|**Noção:**|É uma lista de [usuários](#usuário) banidos, eles não podem entrar novamente no [grupo](#grupo) por link voltam apenas se adicionados diretamente por um [administrador](#administrador).|
 |**Classificação:**|objeto|
-|**Impacto(s):**|Um [usuário](#usuário) na lista negra não pode entrar no [grupo](#grupo) por um link.<br>Um administrador pode banir um [usuário](#usuário) de um [grupo](#grupo) colocando ele na lista negra.|
+|**Impacto(s):**|Um [usuário](#usuário) na lista negra não pode entrar no [grupo](#grupo) por um link.<br>Um [administrador](#administrador) pode banir um [usuário](#usuário) de um [grupo](#grupo) colocando ele na lista negra.|
 |**Sinônimos:**|black list|
 
 #### Logar
