@@ -39,7 +39,7 @@
 
 |**Nome:**|áudio|
 |:-------:|:---------------------|
-|**Noção:**|Consiste em uma gravação de voz que um [usuário](#usuário) manda para um contato ou [grupo](#grupo).|
+|**Noção:**|Consiste em uma gravação de voz que um [usuário](#usuário) manda para um [contato](#contato) ou [grupo](#grupo).|
 |**Classificação:**|objeto|
 |**Impacto(s):**|O [usuário](#usuário) ao invés de mandar um texto grande, ele manda um áudio.|
 |**Sinônimos:**|gravação de voz|
@@ -110,9 +110,9 @@
 
 |**Nome:**|compartilhar contato|
 |:-------:|:---------------------|
-|**Noção:**|É o ato de enviar um contato em um chat.|
+|**Noção:**|É o ato de enviar um [contato](#contato) em um chat.|
 |**Classificação:**|verbo|
-|**Impacto(s):**|Um [usuário](#usuário) compartilha contatos em um [grupo](#grupo) para que eles sejam adicionados pelo administrador.<br>Um [usuário](#usuário) compartilha um contato para ajudar outro [usuário](#usuário) a iniciar um chat com esse contato.|
+|**Impacto(s):**|Um [usuário](#usuário) compartilha [contatos](#contato) em um [grupo](#grupo) para que eles sejam adicionados pelo administrador.<br>Um [usuário](#usuário) compartilha um [contato](#contato) para ajudar outro [usuário](#usuário) a iniciar um chat com esse [contato](#contato).|
 |**Sinônimos:**|compartilhar dados de [usuários](#usuário)|
 
 #### Contato
@@ -137,7 +137,7 @@
 
 |**Nome:**|encaminhar mensagem|
 |:-------:|:---------------------|
-|**Noção:**|É o ato de selecionar e reenviar uma mensagem para outro contato.|
+|**Noção:**|É o ato de selecionar e reenviar uma mensagem para outro [contato](#contato).|
 |**Classificação:**|verbo|
 |**Impacto(s):**|O [usuário](#usuário) encaminha uma mensagem de [grupo](#grupo) para o outro.|
 |**Sinônimos:**|compartilhar mensagem|
@@ -376,7 +376,7 @@ para o português: serviço de mensagem curtas, porém popularmente utilizado pa
 |:-------:|:---------|
 |**Noção:**|É relacionado a o uso, no telegram o usuário é aquele que utiliza o aplicativo.|
 |**Classificação:**|sujeito|
-|**Impacto(s):**|O usuário pode conversar no telegram com seu contato através de um chat. O usuário pode editar seu perfil utilizando a câmera para alterar sua foto.|
+|**Impacto(s):**|O usuário pode conversar no telegram com seu [contato](#contato) através de um chat. O usuário pode editar seu perfil utilizando a câmera para alterar sua foto.|
 |**Sinônimos:**|cliente|
 
 #### Verificação em duas etapas
