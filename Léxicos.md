@@ -3,6 +3,7 @@
 |Data|Descrição|Autor|
 |----|---------|-----|
 |08/04/18|Criação dos léxicos|Lucas Siqueira, Mateus Nóbrega|
+|04/06/18|Linkagem dos léxicos|Mateus Nóbrega|
 
 <br></br>
 
