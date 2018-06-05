@@ -236,7 +236,7 @@
 
 #### Nome de usuário
 
-|**Nome:**|nome de [usuário](#usuário)|
+|**Nome:**|nome de usuário|
 |:-------:|:---------------------|
 |**Noção:**|É um codinome que serve como identificação única de [usuário](#usuário)|
 |**Classificação:**|sujeito|
