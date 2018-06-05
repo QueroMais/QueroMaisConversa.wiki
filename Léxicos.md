@@ -32,7 +32,7 @@
 |:-------:|:---------------------|
 |**Noção:**|É o ambiente que permite o [usuário](#usuário) ter acesso fácil a todos os elementos que fazem parte do sistema operativo.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O [usuário](#usuário) ativa as notificação no [Telegram](#telegram) para aparecerem na área de trabalho.<br>O [usuário](#usuário) acessa o [Telegram](#telegram) pelo ícone da área de trabalho.|
+|**Impacto(s):**|O [usuário](#usuário) ativa as [notificações](#notificacao) no [Telegram](#telegram) para aparecerem na área de trabalho.<br>O [usuário](#usuário) acessa o [Telegram](#telegram) pelo ícone da área de trabalho.|
 |**Sinônimos:**|desktop|
 
 #### Áudio
@@ -50,7 +50,7 @@
 |:-------:|:---------------------|
 |**Noção:**|No [Telegram](#telegram) significa apagar dados ou mensagens automaticamente.|
 |**Classificação:**|verbo|
-|**Impacto(s):**|O [usuário](#usuário) utiliza o timer para autodestruir uma mensagem.|
+|**Impacto(s):**|O [usuário](#usuário) utiliza o [timer](#timer) para autodestruir uma mensagem.|
 |**Sinônimos:**|dstruição automática|
 
 #### Bio
@@ -101,7 +101,7 @@
 #### Chat
 |**Nome:**|chat|
 |:-------:|:---|
-|**Noção:**|Comunicação a distância entre duas ou mais pessoas, utilizando dispositivos conectados à internet|
+|**Noção:**|Comunicação a distância entre duas ou mais pessoas, utilizando dispositivos conectados à internet.|
 |**Classificação:**|objeto|
 |**Impacto(s):**|O chat é usado por duas pessoas muito distantes uma da outra conseguem se comunicar.<br>Uma empresa com uma filial na Argentina consegue conversar com sua filial na Ucrânia através de um chat.|
 |**Sinônimos:**|bate-papo|
@@ -146,7 +146,7 @@
 
 |**Nome:**|faq|
 |:-------:|:---------------------|
-|**Noção:**|Um termo para a expressão inglesa "Frequently asked Questions" traduzindo para o português: perguntas frequentes.|
+|**Noção:**|Um termo para a expressão inglesa "Frequently Asked Questions" traduzindo para o português: Perguntas Frequentes.|
 |**Classificação:**|objeto|
 |**Impacto(s):**|Usado para responder as perguntas frequentes dos [usuários](#usuário).|
 |**Sinônimos:**|dúvidas|
@@ -166,7 +166,7 @@
 |:-------:|:---------------------|
 |**Noção:**|Ambiente de visualização de imagens e videos.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|Um [usuário](#usuário) escolhe uma imagem em sua galeria para envia-la em um [grupo](#grupo).<br>Um papel de parede é escolhido por uma imagem contida na galeria do celular.|
+|**Impacto(s):**|Um [usuário](#usuário) escolhe uma imagem em sua galeria para envia-la em um [grupo](#grupo). Um [papel de parede](#papel-de-parede) é escolhido por uma imagem contida na galeria do celular.|
 |**Sinônimos:**||
 
 
@@ -203,7 +203,7 @@
 |:-------:|:---|
 |**Noção:**|Uma palavra, texto ou imagem que quando é clicada pelo [usuário](#usuário), o encaminha para outra página na internet.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|Um [administrador](#administrador) cria um link para que novas pessoas entrem em um [grupo](#grupo).<br>Um link é enviado no [chat](#chat) de [mensagens salvas]() para ser acessado em outro dispositivo logado no [Telegram](#telegram).|
+|**Impacto(s):**|Um [administrador](#administrador) cria um link para que novas pessoas entrem em um [grupo](#grupo).<br>Um link é enviado no [chat](#chat) de [mensagens salvas](#mensagens-salvas) para ser acessado em outro dispositivo logado no [Telegram](#telegram).|
 |**Sinônimos:**||
 
 #### Lista negra
@@ -219,7 +219,7 @@
 
 |**Nome:**|logar|
 |:-------:|:-----|
-|**Noção:**|Ligar-se a um sistema atrás vez de identificação, geralmente utilizando login e senha, no [Telegram]() utiliza-se o número como login e a senha é enviada por mensagem de texto.|
+|**Noção:**|Ligar-se a um sistema atrás vez de identificação, geralmente utilizando login e senha, no [Telegram](#telegram) utiliza-se o número como login e a senha é enviada por mensagem de texto.|
 |**Classificação:**|verbo|
 |**Impacto(s):**|O [usuário](#usuário) precisa estar logado para utilizar o [Telegram](#telegram).<br> O [usuário](#usuário) para logar no [web app](#web-app) precisa da senha que é enviada para o numero de celular|
 |**Sinônimos:**||
@@ -249,7 +249,7 @@
 |:-------:|:---------------------|
 |**Noção:**|É um codinome que serve como identificação unica de [usuário](#usuário)|
 |**Classificação:**|sujeito|
-|**Impacto(s):**|O nome de [usuário](#usuário) pode ser utilizado para marcar um [usuário](#usuário) em uma conversa, procurar uma pessoa para inciar uma conversa, adicionar uma pessoa em um [grupo](#grupo) para não ser informado de novas mensagens nele|
+|**Impacto(s):**|O [nome de usuário](#nome-de-usuário) pode ser utilizado para marcar um [usuário](#usuário) em uma conversa, procurar uma pessoa para inciar uma conversa, adicionar uma pessoa em um [grupo](#grupo) para não ser informado de novas mensagens nele|
 |**Sinônimos:**|avisos de mensagens|
 
 #### Online
@@ -276,7 +276,7 @@
 |:-------:|:---------------------|
 |**Noção:**|Informações acerca do [usuário](#usuário).|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O [usuário](#usuário) edita seu perfil utilizando a [câmera](#camera) para tirar uma nova foto. O [usuário](#usuário) adiciona uma nova bio em seu perfil.|
+|**Impacto(s):**|O [usuário](#usuário) edita seu perfil utilizando a [câmera](#camera) para tirar uma nova foto. O [usuário](#usuário) adiciona uma nova [bio](#bio) em seu perfil.|
 |**Sinônimos:**|dados pessoais do [usuário](#usuário)|
 
 #### Responder mensagem
@@ -288,7 +288,7 @@
 |**Impacto(s):**|Um [usuário](#usuário) responde uma mensagem enviando um [sticker](#sticker). Um [usuário](#usuário) usa a opção de responder mensagem para resgatar uma mensagem em um [chat](#chat).|
 |**Sinônimos:**|selecionar uma mensagem.|
 
-#### Sms
+#### SMS
 
 |**Nome:**|sms|
 |:-------:|:---------------------|
@@ -346,7 +346,7 @@
 
 |**Nome:**|telegram|
 |:-------:|:---------|
-|**Noção:**|É um aplicativo de mensagens com foco em velocidade e segurança.|
+|**Noção:**|É um aplicativo de [mensagens](#sms) com foco em velocidade e segurança.|
 |**Classificação:**|objeto|
 |**Impacto(s):**|O Telegram é usado por chefes de empresas para enviar avisos para seus funcionários. O Telegram é usado por estudantes para criar [grupos](#grupo) de estudos. O Telegram é usado por pessoas comuns para comunicar com seus amigos.|
 |**Sinônimos:**||
@@ -366,7 +366,7 @@
 |:-------:|:---------|
 |**Noção:**|Relacionado ao tempo, é um dispositivo visual ou sonoro que realiza uma determinada função em um certo período de tempo.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O [usuário](#usuário) utiliza o timer para autodestruir uma mensagem.|
+|**Impacto(s):**|O [usuário](#usuário) utiliza o timer para [autodestruir](#autodestruir) uma mensagem.|
 |**Sinônimos:**||
 
 #### Usuário
@@ -382,18 +382,18 @@
 
 |**Nome:**|verificação em duas etapas|
 |:-------:|:---------|
-|**Noção:**|Uma segunda senha é adicionada e quando um [usuário](#usuário) logar em um novo aparelho, além do código que é enviado por mensagem para o número cadastro, é solicitada essa senha.|
+|**Noção:**|Uma segunda senha é adicionada e quando um [usuário](#usuário) [logar](#logar) em um novo aparelho, além do código que é enviado por mensagem para o número [cadastrado](#cadastro), é solicitada essa senha.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|Um [usuário](#usuário) adiciona a verificação em duas etapas em suas configurações de segurança. É necessário uma verificação em duas etapas para logar no [web app](#web-app) em uma conta com essa configuração ativada.|
+|**Impacto(s):**|Um [usuário](#usuário) adiciona a verificação em duas etapas em suas configurações de segurança. É necessário uma verificação em duas etapas para [logar](#logar) no [web app](#web-app) em uma conta com essa configuração ativada.|
 |**Sinônimos:**||
 
 #### Visto x minutos atrás
 
 |**Nome:**|visto x minutos atrás|
 |:-------:|:---------|
-|**Noção:**|É um dado que aparece no [chat](#chat) da ultima vez em que o [usuário](#usuário) esteve online no [Telegram](#telegram).|
+|**Noção:**|É um dado que aparece no [chat](#chat) da ultima vez em que o [usuário](#usuário) esteve [online](#online) no [Telegram](#telegram).|
 |**Classificação:**|verbo|
-|**Impacto(s):**|O [usuário](#usuário) visualiza a ultima vez que um [usuário](#usuário) esteve online antes de enviar uma mensagem.|
+|**Impacto(s):**|O [usuário](#usuário) visualiza a ultima vez que um [usuário](#usuário) esteve [online](#online) antes de enviar uma mensagem.|
 |**Sinônimos:**|visto por ultimo|
 
 #### Web app
