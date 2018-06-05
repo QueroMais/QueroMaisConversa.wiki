@@ -155,7 +155,7 @@
 
 |**Nome:**|foto de perfil|
 |:-------:|:---------------------|
-|**Noção:**|É a imagem que o [usuário](#usuário) escolhe para que seja vistas por outros quando acessam seu [perfil](#perfil).|
+|**Noção:**|É a imagem que o [usuário](#usuário) escolhe para que seja [vistas](#visto-x-minutos-atras) por outros quando acessam seu [perfil](#perfil).|
 |**Classificação:**|objeto|
 |**Impacto(s):**|O [usuário](#usuário) utiliza a [câmera](#camera) para alterar sua foto de [perfil](#perfil).<br>O [usuário](#usuário) seleciona uma foto de [perfil](#perfil) ao realizar seu [cadastro](#cadastro) no [Telegram](#telegram).|
 |**Sinônimos:**|imagem de [perfil](#perfil)|
