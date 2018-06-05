@@ -84,7 +84,7 @@
 
 |**Nome:**|câmera|
 |:-------:|:---------------------|
-|**Noção:**|No Telegram é uma opção acessada diretamente no chat ou no perfil, utilizada para tirar fotos ou gravar videos para usá-los em seguida.|
+|**Noção:**|No Telegram é uma opção acessada diretamente no [chat](#chat) ou no perfil, utilizada para tirar fotos ou gravar videos para usá-los em seguida.|
 |**Classificação:**|objeto|
 |**Impacto(s):**|O [usuário](#usuário) utiliza a câmera para registrar um momento único e envia-lo em um [grupo](#grupo).<br>O [usuário](#usuário) utiliza a câmera para tirar uma nova foto e usa-la de perfil.|
 |**Sinônimos:**||
@@ -110,7 +110,7 @@
 
 |**Nome:**|compartilhar contato|
 |:-------:|:---------------------|
-|**Noção:**|É o ato de enviar um [contato](#contato) em um chat.|
+|**Noção:**|É o ato de enviar um [contato](#contato) em um [chat](#chat).|
 |**Classificação:**|verbo|
 |**Impacto(s):**|Um [usuário](#usuário) compartilha [contatos](#contato) em um [grupo](#grupo) para que eles sejam adicionados pelo administrador.<br>Um [usuário](#usuário) compartilha um [contato](#contato) para ajudar outro [usuário](#usuário) a iniciar um chat com esse [contato](#contato).|
 |**Sinônimos:**|compartilhar dados de [usuários](#usuário)|
@@ -121,7 +121,7 @@
 |:-------:|:---------------------|
 |**Noção:**|É o conjunto de informações sobre um [usuário](#usuário): nome, numero, foto.|
 |**Classificação:**|ojbeto|
-|**Impacto(s):**|Um contato é selecionado para que um chat seja iniciado.<br>Um contato é adicionado á um [grupo](#grupo) por um administrador.|
+|**Impacto(s):**|Um contato é selecionado para que um [chat](#chat) seja iniciado.<br>Um contato é adicionado á um [grupo](#grupo) por um administrador.|
 |**Sinônimos:**||
 
 #### Emoji
@@ -203,7 +203,7 @@
 |:-------:|:---|
 |**Noção:**|Uma palavra, texto ou imagem que quando é clicada pelo [usuário](#usuário), o encaminha para outra página na internet.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|Um [administrador]() cria um link para que novas pessoas entrem em um [grupo](#grupo).<br>Um link é enviado no [chat]() de [mensagens salvas]() para ser acessado em outro dispositivo logado no [telegram]().|
+|**Impacto(s):**|Um [administrador]() cria um link para que novas pessoas entrem em um [grupo](#grupo).<br>Um link é enviado no [chat](#chat) de [mensagens salvas]() para ser acessado em outro dispositivo logado no [telegram]().|
 |**Sinônimos:**||
 
 #### Lista negra
@@ -229,9 +229,9 @@
 
 |**Nome:**|mensagens salvas|
 |:-------:|:---------------------|
-|**Noção:**|É um chat onde o [usuário](#usuário) pode enviar mensagens para ele mesmo, para acessa-las em qualquer um de seus dispositivos.|
+|**Noção:**|É um [chat](#chat) onde o [usuário](#usuário) pode enviar mensagens para ele mesmo, para acessa-las em qualquer um de seus dispositivos.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O [usuário](#usuário) envia um link para o chat de mensagens salvas para acessa-lo no computador posteriormente.<br>As mensagens salvas ajudam o [usuário](#usuário) a não perder mensagens importantes.|
+|**Impacto(s):**|O [usuário](#usuário) envia um link para o [chat](#chat) de mensagens salvas para acessa-lo no computador posteriormente.<br>As mensagens salvas ajudam o [usuário](#usuário) a não perder mensagens importantes.|
 |**Sinônimos:**||
 
 #### Nome de usuário
@@ -265,7 +265,7 @@
 
 |**Nome:**|papel de parede|
 |:-------:|:---------------------|
-|**Noção:**|No telegram é o visual no fundo de um chat.|
+|**Noção:**|No telegram é o visual no fundo de um [chat](#chat).|
 |**Classificação:**|objeto|
 |**Impacto(s):**|Um [usuário](#usuário) altera o papel de parede para uma cor mais agradável. Um [usuário](#usuário) utiliza uma foto como papel de parede.|
 |**Sinônimos:**|plano de fundo|
@@ -283,17 +283,16 @@
 
 |**Nome:**|responder mensagem|
 |:-------:|:---------------------|
-|**Noção:**|No telegram é o ato de marcar uma mensagem em um chat para relaciona-la á sua próxima mensagem.|
+|**Noção:**|No telegram é o ato de marcar uma mensagem em um [chat](#chat) para relaciona-la á sua próxima mensagem.|
 |**Classificação:**|verbo|
-|**Impacto(s):**|Um [usuário](#usuário) responde uma mensagem enviando um sticker. Um [usuário](#usuário) usa a opção de responder mensagem para resgatar uma mensagem em um chat.|
+|**Impacto(s):**|Um [usuário](#usuário) responde uma mensagem enviando um sticker. Um [usuário](#usuário) usa a opção de responder mensagem para resgatar uma mensagem em um [chat](#chat).|
 |**Sinônimos:**|selecionar uma mensagem.|
 
 #### Sms
 
 |**Nome:**|sms|
 |:-------:|:---------------------|
-|**Noção:**|Um termo para "Short Message Service" traduzindo 
-para o português: serviço de mensagem curtas, porém popularmente utilizado para se referir simplesmente á uma mensagem.|
+|**Noção:**|Um termo para "Short Message Service" traduzindo para o português: serviço de mensagem curtas, porém popularmente utilizado para se referir simplesmente á uma mensagem.|
 |**Classificação:**|objeto|
 |**Impacto(s):**|Caso interpretado como mensagem: Usado pelos [usuários](#usuário) para se comunicar. Caso interpretado como serviço: O telegram, por exemplo, é um aplicativo de sms.|
 |**Sinônimos:**||
@@ -320,7 +319,7 @@ para o português: serviço de mensagem curtas, porém popularmente utilizado pa
 
 |**Nome:**|sticker|
 |:-------:|:---------------------|
-|**Noção:**|Uma imagem razoavelmente pequena que pode ser mandada dentro do chat da aplicação.|
+|**Noção:**|Uma imagem razoavelmente pequena que pode ser mandada dentro do [chat](#chat) da aplicação.|
 |**Classificação:**|objeto|
 |**Impacto(s):**|Deixa uma conversa mais interativa e divertida.|
 |**Sinônimos:**|figurinha.|
@@ -376,7 +375,7 @@ para o português: serviço de mensagem curtas, porém popularmente utilizado pa
 |:-------:|:---------|
 |**Noção:**|É relacionado a o uso, no telegram o usuário é aquele que utiliza o aplicativo.|
 |**Classificação:**|sujeito|
-|**Impacto(s):**|O usuário pode conversar no telegram com seu [contato](#contato) através de um chat. O usuário pode editar seu perfil utilizando a câmera para alterar sua foto.|
+|**Impacto(s):**|O usuário pode conversar no telegram com seu [contato](#contato) através de um [chat](#chat). O usuário pode editar seu perfil utilizando a câmera para alterar sua foto.|
 |**Sinônimos:**|cliente|
 
 #### Verificação em duas etapas
@@ -392,7 +391,7 @@ para o português: serviço de mensagem curtas, porém popularmente utilizado pa
 
 |**Nome:**|visto x minutos atrás|
 |:-------:|:---------|
-|**Noção:**|É um dado que aparece no chat da ultima vez em que o [usuário](#usuário) esteve online no telegram.|
+|**Noção:**|É um dado que aparece no [chat](#chat) da ultima vez em que o [usuário](#usuário) esteve online no telegram.|
 |**Classificação:**|verbo|
 |**Impacto(s):**|O [usuário](#usuário) visualiza a ultima vez que um [usuário](#usuário) esteve online antes de enviar uma mensagem.|
 |**Sinônimos:**|visto por ultimo|
