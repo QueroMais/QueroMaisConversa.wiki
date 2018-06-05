@@ -30,18 +30,18 @@
 
 |**Nome:**|área de trabalho|
 |:-------:|:---------------------|
-|**Noção:**|É o ambiente que permite o usuário ter acesso fácil a todos os elementos que fazem parte do sistema operativo.|
+|**Noção:**|É o ambiente que permite o [usuário](#usuário) ter acesso fácil a todos os elementos que fazem parte do sistema operativo.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O usuário ativa as notificação no telegram para aparecerem na área de trabalho.<br>O usuário acessa o telegram pelo ícone da área de trabalho.|
+|**Impacto(s):**|O [usuário](#usuário) ativa as notificação no telegram para aparecerem na área de trabalho.<br>O [usuário](#usuário) acessa o telegram pelo ícone da área de trabalho.|
 |**Sinônimos:**|desktop|
 
 #### Áudio
 
 |**Nome:**|áudio|
 |:-------:|:---------------------|
-|**Noção:**|Consiste em uma gravação de voz que um usuário manda para um contato ou [grupo](#grupo).|
+|**Noção:**|Consiste em uma gravação de voz que um [usuário](#usuário) manda para um contato ou [grupo](#grupo).|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O usuário ao invés de mandar um texto grande, ele manda um áudio.|
+|**Impacto(s):**|O [usuário](#usuário) ao invés de mandar um texto grande, ele manda um áudio.|
 |**Sinônimos:**|gravação de voz|
 
 #### Autodestruir
@@ -50,17 +50,17 @@
 |:-------:|:---------------------|
 |**Noção:**|No telegram significa apagar dados ou mensagens automaticamente.|
 |**Classificação:**|verbo|
-|**Impacto(s):**|O usuário utiliza o timer para autodestruir uma mensagem.|
+|**Impacto(s):**|O [usuário](#usuário) utiliza o timer para autodestruir uma mensagem.|
 |**Sinônimos:**|dstruição automática|
 
 #### Bio
 
 |**Nome:**|bio|
 |:-------:|:---------------------|
-|**Noção:**|Faz parte do perfil do usuário do telegram, são algumas linhas sobre o usuário que qualquer um que abra o perfil pode ver.|
+|**Noção:**|Faz parte do perfil do [usuário](#usuário) do telegram, são algumas linhas sobre o [usuário](#usuário) que qualquer um que abra o perfil pode ver.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O usuário coloca em sua bio uma frase para que os outros vejam.<br>A bio é utilizada para um usuário conhecer melhor o outro.|
-|**Sinônimos:**|descrição do usuário|
+|**Impacto(s):**|O [usuário](#usuário) coloca em sua bio uma frase para que os outros vejam.<br>A bio é utilizada para um [usuário](#usuário) conhecer melhor o outro.|
+|**Sinônimos:**|descrição do [usuário](#usuário)|
 
 #### Bot
 
@@ -75,9 +75,9 @@
 
 |**Nome:**|cadastro|
 |:-------:|:---------------------|
-|**Noção:**|São informações de cadastro acerca do usuário.|
+|**Noção:**|São informações de cadastro acerca do [usuário](#usuário).|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O cadastro do número é feito automaticamente quando uma conta é criada.<br>O cadastro é feito quando o usuário utiliza o telegram pela primeira vez.|
+|**Impacto(s):**|O cadastro do número é feito automaticamente quando uma conta é criada.<br>O cadastro é feito quando o [usuário](#usuário) utiliza o telegram pela primeira vez.|
 |**Sinônimos:**|registro|
 
 #### Câmera
@@ -86,7 +86,7 @@
 |:-------:|:---------------------|
 |**Noção:**|No Telegram é uma opção acessada diretamente no chat ou no perfil, utilizada para tirar fotos ou gravar videos para usá-los em seguida.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O usuário utiliza a câmera para registrar um momento único e envia-lo em um [grupo](#grupo).<br>O usuário utiliza a câmera para tirar uma nova foto e usa-la de perfil.|
+|**Impacto(s):**|O [usuário](#usuário) utiliza a câmera para registrar um momento único e envia-lo em um [grupo](#grupo).<br>O [usuário](#usuário) utiliza a câmera para tirar uma nova foto e usa-la de perfil.|
 |**Sinônimos:**||
 
 #### Canal
@@ -112,14 +112,14 @@
 |:-------:|:---------------------|
 |**Noção:**|É o ato de enviar um contato em um chat.|
 |**Classificação:**|verbo|
-|**Impacto(s):**|Um usuário compartilha contatos em um [grupo](#grupo) para que eles sejam adicionados pelo administrador.<br>Um usuário compartilha um contato para ajudar outro usuário a iniciar um chat com esse contato.|
-|**Sinônimos:**|compartilhar dados de usuários|
+|**Impacto(s):**|Um [usuário](#usuário) compartilha contatos em um [grupo](#grupo) para que eles sejam adicionados pelo administrador.<br>Um [usuário](#usuário) compartilha um contato para ajudar outro [usuário](#usuário) a iniciar um chat com esse contato.|
+|**Sinônimos:**|compartilhar dados de [usuários](#usuário)|
 
 #### Contato
 
 |**Nome:**|contato|
 |:-------:|:---------------------|
-|**Noção:**|É o conjunto de informações sobre um usuário: nome, numero, foto.|
+|**Noção:**|É o conjunto de informações sobre um [usuário](#usuário): nome, numero, foto.|
 |**Classificação:**|ojbeto|
 |**Impacto(s):**|Um contato é selecionado para que um chat seja iniciado.<br>Um contato é adicionado á um [grupo](#grupo) por um administrador.|
 |**Sinônimos:**||
@@ -139,7 +139,7 @@
 |:-------:|:---------------------|
 |**Noção:**|É o ato de selecionar e reenviar uma mensagem para outro contato.|
 |**Classificação:**|verbo|
-|**Impacto(s):**|O usuário encaminha uma mensagem de [grupo](#grupo) para o outro.|
+|**Impacto(s):**|O [usuário](#usuário) encaminha uma mensagem de [grupo](#grupo) para o outro.|
 |**Sinônimos:**|compartilhar mensagem|
 
 #### FAQ
@@ -148,16 +148,16 @@
 |:-------:|:---------------------|
 |**Noção:**|Um termo para a expressão inglesa "Frequently asked Questions" traduzindo para o português: perguntas frequentes.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|Usado para responder as perguntas frequentes dos usuários.|
+|**Impacto(s):**|Usado para responder as perguntas frequentes dos [usuários](#usuário).|
 |**Sinônimos:**|dúvidas|
 
 #### Foto de Perfil
 
 |**Nome:**|foto de perfil|
 |:-------:|:---------------------|
-|**Noção:**|É a imagem que o usuário escolhe para que seja vistas por outros quando acessam seu perfil.|
+|**Noção:**|É a imagem que o [usuário](#usuário) escolhe para que seja vistas por outros quando acessam seu perfil.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O usuário utiliza a câmera para alterar sua foto de perfil.<br>O usuário seleciona uma foto de perfil ao realizar seu cadastro no telegram.|
+|**Impacto(s):**|O [usuário](#usuário) utiliza a câmera para alterar sua foto de perfil.<br>O [usuário](#usuário) seleciona uma foto de perfil ao realizar seu cadastro no telegram.|
 |**Sinônimos:**|imagem de perfil|
 
 #### Galeria
@@ -166,7 +166,7 @@
 |:-------:|:---------------------|
 |**Noção:**|Ambiente de visualização de imagens e videos.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|Um usuário escolhe uma imagem em sua galeria para envia-la em um [grupo](#grupo).<br>Um papel de parede é escolhido por uma imagem contida na galeria do celular.|
+|**Impacto(s):**|Um [usuário](#usuário) escolhe uma imagem em sua galeria para envia-la em um [grupo](#grupo).<br>Um papel de parede é escolhido por uma imagem contida na galeria do celular.|
 |**Sinônimos:**||
 
 
@@ -176,7 +176,7 @@
 |:-------:|:---------------------|
 |**Noção:**|É um formato de imagem para imagens fixas ou animadas.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|Um gif é usado para tornar uma conversa mais divertida.<br>O usuário envia um gif para mostrar uma curta animação para outro usuário.|
+|**Impacto(s):**|Um gif é usado para tornar uma conversa mais divertida.<br>O [usuário](#usuário) envia um gif para mostrar uma curta animação para outro [usuário](#usuário).|
 |**Sinônimos:**|imagem animada|
 
 #### Grupo
@@ -192,7 +192,7 @@
 
 |**Nome:**|internet cair|
 |:-------:|:------------|
-|**Noção:**|Quando um [usuário]() perde a conexão com os servidores da aplicação|
+|**Noção:**|Quando um [usuário](#usuário) perde a conexão com os servidores da aplicação|
 |**Classificação:**|verbo|
 |**Impacto(s):**|Rajesh não consegue se conectar com os seus amigos, pois não tem conexão com os servidores da aplicação.|
 |**Sinônimos:**||
@@ -201,18 +201,18 @@
 
 |**Nome:**|link|
 |:-------:|:---|
-|**Noção:**|Uma palavra, texto ou imagem que quando é clicada pelo [usuário](), o encaminha para outra página na internet.|
+|**Noção:**|Uma palavra, texto ou imagem que quando é clicada pelo [usuário](#usuário), o encaminha para outra página na internet.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|Um [administrador]() cria um link para que novas pessoas entrem em um [[grupo](#grupo)]().<br>Um link é enviado no [chat]() de [mensagens salvas]() para ser acessado em outro dispositivo logado no [telegram]().|
+|**Impacto(s):**|Um [administrador]() cria um link para que novas pessoas entrem em um [grupo](#grupo).<br>Um link é enviado no [chat]() de [mensagens salvas]() para ser acessado em outro dispositivo logado no [telegram]().|
 |**Sinônimos:**||
 
 #### Lista negra
 
 |**Nome:**|lista negra|
 |:-------:|:---------------------|
-|**Noção:**|É uma lista de usuários banidos, eles não podem entrar novamente no [grupo](#grupo) por link voltam apenas se adicionados diretamente por um administrador.|
+|**Noção:**|É uma lista de [usuários](#usuário) banidos, eles não podem entrar novamente no [grupo](#grupo) por link voltam apenas se adicionados diretamente por um administrador.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|Um usuário na lista negra não pode entrar no [grupo](#grupo) por um link.<br>Um administrador pode banir um usuário de um [grupo](#grupo) colocando ele na lista negra.|
+|**Impacto(s):**|Um [usuário](#usuário) na lista negra não pode entrar no [grupo](#grupo) por um link.<br>Um administrador pode banir um [usuário](#usuário) de um [grupo](#grupo) colocando ele na lista negra.|
 |**Sinônimos:**|black list|
 
 #### Logar
@@ -221,7 +221,7 @@
 |:-------:|:-----|
 |**Noção:**|Ligar-se a um sistema atrás vez de identificação, geralmente utilizando login e senha, no [telegram]() utiliza-se o número como login e a senha é enviada por mensagem de texto.|
 |**Classificação:**|verbo|
-|**Impacto(s):**|O [usuário]() precisa estar logado para utilizar o [telegram]().<br> O [usuário]() para logar no [web app]() precisa da senha que é enviada para o numero de celular|
+|**Impacto(s):**|O [usuário](#usuário) precisa estar logado para utilizar o [telegram]().<br> O [usuário](#usuário) para logar no [web app]() precisa da senha que é enviada para o numero de celular|
 |**Sinônimos:**||
 
 
@@ -229,27 +229,27 @@
 
 |**Nome:**|mensagens salvas|
 |:-------:|:---------------------|
-|**Noção:**|É um chat onde o usuário pode enviar mensagens para ele mesmo, para acessa-las em qualquer um de seus dispositivos.|
+|**Noção:**|É um chat onde o [usuário](#usuário) pode enviar mensagens para ele mesmo, para acessa-las em qualquer um de seus dispositivos.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O usuário envia um link para o chat de mensagens salvas para acessa-lo no computador posteriormente.<br>As mensagens salvas ajudam o usuário a não perder mensagens importantes.|
+|**Impacto(s):**|O [usuário](#usuário) envia um link para o chat de mensagens salvas para acessa-lo no computador posteriormente.<br>As mensagens salvas ajudam o [usuário](#usuário) a não perder mensagens importantes.|
 |**Sinônimos:**||
 
 #### Nome de usuário
 
-|**Nome:**|nome de usuário|
+|**Nome:**|nome de [usuário](#usuário)|
 |:-------:|:---------------------|
-|**Noção:**|É um codinome que serve como identificação unica de usuário|
+|**Noção:**|É um codinome que serve como identificação única de [usuário](#usuário)|
 |**Classificação:**|sujeito|
-|**Impacto(s):**|O nome de usuário pode ser utilizado para marcar um usuário em uma conversa, procurar uma pessoa para inciar uma conversa, adicionar uma pessoa em um [grupo](#grupo)|
+|**Impacto(s):**|O nome de [usuário](#usuário) pode ser utilizado para marcar um [usuário](#usuário) em uma conversa, procurar uma pessoa para inciar uma conversa, adicionar uma pessoa em um [grupo](#grupo)|
 |**Sinônimos:**|username|
 
 #### Notificação
 
 |**Nome:**|notificação|
 |:-------:|:---------------------|
-|**Noção:**|É um codinome que serve como identificação unica de usuário|
+|**Noção:**|É um codinome que serve como identificação unica de [usuário](#usuário)|
 |**Classificação:**|sujeito|
-|**Impacto(s):**|O nome de usuário pode ser utilizado para marcar um usuário em uma conversa, procurar uma pessoa para inciar uma conversa, adicionar uma pessoa em um [grupo](#grupo) para não ser informado de novas mensagens nele|
+|**Impacto(s):**|O nome de [usuário](#usuário) pode ser utilizado para marcar um [usuário](#usuário) em uma conversa, procurar uma pessoa para inciar uma conversa, adicionar uma pessoa em um [grupo](#grupo) para não ser informado de novas mensagens nele|
 |**Sinônimos:**|avisos de mensagens|
 
 #### Online
@@ -258,7 +258,7 @@
 |:-------:|:---------------------|
 |**Noção:**|Conectado diretamente ou remotamente á um dispositivo com acesso a internet|
 |**Classificação:**|estado|
-|**Impacto(s):**|O usuário pode ver os membros do [grupo](#grupo) que estão online.O usuário ao abrir o telegram está online.|
+|**Impacto(s):**|O [usuário](#usuário) pode ver os membros do [grupo](#grupo) que estão online.O [usuário](#usuário) ao abrir o telegram está online.|
 |**Sinônimos:**|conectado|
 
 #### Papel de parede
@@ -267,17 +267,17 @@
 |:-------:|:---------------------|
 |**Noção:**|No telegram é o visual no fundo de um chat.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|Um usuário altera o papel de parede para uma cor mais agradável. Um usuário utiliza uma foto como papel de parede.|
+|**Impacto(s):**|Um [usuário](#usuário) altera o papel de parede para uma cor mais agradável. Um [usuário](#usuário) utiliza uma foto como papel de parede.|
 |**Sinônimos:**|plano de fundo|
 
 #### Perfil
 
 |**Nome:**|perfil|
 |:-------:|:---------------------|
-|**Noção:**|Informações acerca do usuário..|
+|**Noção:**|Informações acerca do [usuário](#usuário)..|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O usuário edita seu perfil utilizando a câmera para tirar uma nova foto. O usuário adiciona uma nova bio em seu perfil.|
-|**Sinônimos:**|dados pessoais do usuário|
+|**Impacto(s):**|O [usuário](#usuário) edita seu perfil utilizando a câmera para tirar uma nova foto. O [usuário](#usuário) adiciona uma nova bio em seu perfil.|
+|**Sinônimos:**|dados pessoais do [usuário](#usuário)|
 
 #### Responder mensagem
 
@@ -285,7 +285,7 @@
 |:-------:|:---------------------|
 |**Noção:**|No telegram é o ato de marcar uma mensagem em um chat para relaciona-la á sua próxima mensagem.|
 |**Classificação:**|verbo|
-|**Impacto(s):**|Um usuário responde uma mensagem enviando um sticker. Um usuário usa a opção de responder mensagem para resgatar uma mensagem em um chat.|
+|**Impacto(s):**|Um [usuário](#usuário) responde uma mensagem enviando um sticker. Um [usuário](#usuário) usa a opção de responder mensagem para resgatar uma mensagem em um chat.|
 |**Sinônimos:**|selecionar uma mensagem.|
 
 #### Sms
@@ -295,7 +295,7 @@
 |**Noção:**|Um termo para "Short Message Service" traduzindo 
 para o português: serviço de mensagem curtas, porém popularmente utilizado para se referir simplesmente á uma mensagem.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|Caso interpretado como mensagem: Usado pelos usuários para se comunicar. Caso interpretado como serviço: O telegram, por exemplo, é um aplicativo de sms.|
+|**Impacto(s):**|Caso interpretado como mensagem: Usado pelos [usuários](#usuário) para se comunicar. Caso interpretado como serviço: O telegram, por exemplo, é um aplicativo de sms.|
 |**Sinônimos:**||
 
 #### Sobre
@@ -304,16 +304,16 @@ para o português: serviço de mensagem curtas, porém popularmente utilizado pa
 |:-------:|:---------------------|
 |**Noção:**|São informações adicionais sobre o telegram.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O usuário acessa a aba sobre para obter mais informações acerca do telegram.|
+|**Impacto(s):**|O [usuário](#usuário) acessa a aba sobre para obter mais informações acerca do telegram.|
 |**Sinônimos:**||
 
 #### Spam
 
 |**Nome:**|spam|
 |:-------:|:---------------------|
-|**Noção:**|É uma mensagem não solicitada pelo usuário, geralmente são desagradáveis e relacionados a anúncios.|
+|**Noção:**|É uma mensagem não solicitada pelo [usuário](#usuário), geralmente são desagradáveis e relacionados a anúncios.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|Um usuário recebe um spam de propaganda de um serviço que ele não está interessado e denuncia o spam. Um loja manda um spam para vários usuários pra anunciar seus produtos.|
+|**Impacto(s):**|Um [usuário](#usuário) recebe um spam de propaganda de um serviço que ele não está interessado e denuncia o spam. Um loja manda um spam para vários [usuários](#usuário) pra anunciar seus produtos.|
 |**Sinônimos:**|lixo no correio eletrônico.|
 
 #### Sticker
@@ -329,7 +329,7 @@ para o português: serviço de mensagem curtas, porém popularmente utilizado pa
 
 |**Nome:**|supergrupo|
 |:-------:|:---------|
-|**Noção:**|É um [grupo](#grupo) que consegue suportar um grande número de usuários|
+|**Noção:**|É um [grupo](#grupo) que consegue suportar um grande número de [usuários](#usuário)|
 |**Classificação:**|objeto|
 |**Impacto(s):**|Uma empresa média-grande contata todos os seus funcionários através do supergrupo da empresa.|
 |**Sinônimos:**||
@@ -340,7 +340,7 @@ para o português: serviço de mensagem curtas, porém popularmente utilizado pa
 |:-------:|:---------|
 |**Noção:**|É o ato de digitar, também usado para o simplificar a expressão: conversar por mensagens|
 |**Classificação:**|verbo|
-|**Impacto(s):**|O usuário está teclando com seu amigo.|
+|**Impacto(s):**|O [usuário](#usuário) está teclando com seu amigo.|
 |**Sinônimos:**|digitar|
 
 #### Telegram
@@ -358,7 +358,7 @@ para o português: serviço de mensagem curtas, porém popularmente utilizado pa
 |:-------:|:---------|
 |**Noção:**|É aparência do aplicativo.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O usuário pode criar um novo tema para customizar seu aplicativo. O tema pode ser alterado para padrão, noturno, azul, escuro ou costomizado.|
+|**Impacto(s):**|O [usuário](#usuário) pode criar um novo tema para customizar seu aplicativo. O tema pode ser alterado para padrão, noturno, azul, escuro ou costomizado.|
 |**Sinônimos:**||
 
 #### Timer
@@ -367,7 +367,7 @@ para o português: serviço de mensagem curtas, porém popularmente utilizado pa
 |:-------:|:---------|
 |**Noção:**|Relacionado ao tempo, é um dispositivo visual ou sonoro que realiza uma determinada função em um certo período de tempo.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O usuário utiliza o timer para autodestruir uma mensagem.|
+|**Impacto(s):**|O [usuário](#usuário) utiliza o timer para autodestruir uma mensagem.|
 |**Sinônimos:**||
 
 #### Usuário
@@ -383,18 +383,18 @@ para o português: serviço de mensagem curtas, porém popularmente utilizado pa
 
 |**Nome:**|verificação em duas etapas|
 |:-------:|:---------|
-|**Noção:**|Uma segunda senha é adicionada e quando um usuário logar em um novo aparelho, além do código que é enviado por mensagem para o número cadastro, é solicitada essa senha.|
+|**Noção:**|Uma segunda senha é adicionada e quando um [usuário](#usuário) logar em um novo aparelho, além do código que é enviado por mensagem para o número cadastro, é solicitada essa senha.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|Um usuário adiciona a verificação em duas etapas em suas configurações de segurança. É necessário uma verificação em duas etapas para logar no web app em uma conta com essa configuração ativada.|
+|**Impacto(s):**|Um [usuário](#usuário) adiciona a verificação em duas etapas em suas configurações de segurança. É necessário uma verificação em duas etapas para logar no web app em uma conta com essa configuração ativada.|
 |**Sinônimos:**||
 
 #### Visto x minutos atrás
 
 |**Nome:**|visto x minutos atrás|
 |:-------:|:---------|
-|**Noção:**|É um dado que aparece no chat da ultima vez em que o usuário esteve online no telegram.|
+|**Noção:**|É um dado que aparece no chat da ultima vez em que o [usuário](#usuário) esteve online no telegram.|
 |**Classificação:**|verbo|
-|**Impacto(s):**|O usuário visualiza a ultima vez que um usuário esteve online antes de enviar uma mensagem.|
+|**Impacto(s):**|O [usuário](#usuário) visualiza a ultima vez que um [usuário](#usuário) esteve online antes de enviar uma mensagem.|
 |**Sinônimos:**|visto por ultimo|
 
 #### Wep app
@@ -403,7 +403,7 @@ para o português: serviço de mensagem curtas, porém popularmente utilizado pa
 |:-------:|:---------|
 |**Noção:**|	É a versão do aplicativo disponível para ser acessado em um navegador de internet.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O usuário utiliza o web app para usar o aplicativo em seu computador. O web app é utilizado em qualquer dispositivo que tenha um navegador web.|
+|**Impacto(s):**|O [usuário](#usuário) utiliza o web app para usar o aplicativo em seu computador. O web app é utilizado em qualquer dispositivo que tenha um navegador web.|
 |**Sinônimos:**|aplicativo web|
 
 #### Template
