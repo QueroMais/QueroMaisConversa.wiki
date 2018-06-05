@@ -10,7 +10,7 @@
 
 #### Abrir um chat secreto
 
-|**Nome:**|abrir um chat secreto|
+|**Nome:**|abrir um chat fsecreto|
 |:-------:|:--------------------|
 |**Noção:**|Consiste em abrir um [chat](#Chat) na qual as mensagens são criptografadas e podem ser destruídas em um determinado período de tempo|
 |**Classificação:**|verbo|
@@ -98,7 +98,7 @@
 |**Impacto(s):**|Um chefe usa um canal para mandar avisos aos seus funcinoários.|
 |**Sinônimos:**||
 
-#### Chat
+#### <a name="Chat">Chat</a>
 
 |**Nome:**|chat|
 |:-------:|:---|
