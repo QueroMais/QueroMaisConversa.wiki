@@ -221,7 +221,7 @@
 |:-------:|:-----|
 |**Noção:**|Ligar-se a um sistema atrás vez de identificação, geralmente utilizando login e senha, no [telegram]() utiliza-se o número como login e a senha é enviada por mensagem de texto.|
 |**Classificação:**|verbo|
-|**Impacto(s):**|O [usuário](#usuário) precisa estar logado para utilizar o [telegram]().<br> O [usuário](#usuário) para logar no [web app]() precisa da senha que é enviada para o numero de celular|
+|**Impacto(s):**|O [usuário](#usuário) precisa estar logado para utilizar o [telegram]().<br> O [usuário](#usuário) para logar no [web app](#web-app) precisa da senha que é enviada para o numero de celular|
 |**Sinônimos:**||
 
 
@@ -384,7 +384,7 @@
 |:-------:|:---------|
 |**Noção:**|Uma segunda senha é adicionada e quando um [usuário](#usuário) logar em um novo aparelho, além do código que é enviado por mensagem para o número cadastro, é solicitada essa senha.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|Um [usuário](#usuário) adiciona a verificação em duas etapas em suas configurações de segurança. É necessário uma verificação em duas etapas para logar no web app em uma conta com essa configuração ativada.|
+|**Impacto(s):**|Um [usuário](#usuário) adiciona a verificação em duas etapas em suas configurações de segurança. É necessário uma verificação em duas etapas para logar no [web app](#web-app) em uma conta com essa configuração ativada.|
 |**Sinônimos:**||
 
 #### Visto x minutos atrás
@@ -396,11 +396,11 @@
 |**Impacto(s):**|O [usuário](#usuário) visualiza a ultima vez que um [usuário](#usuário) esteve online antes de enviar uma mensagem.|
 |**Sinônimos:**|visto por ultimo|
 
-#### Wep app
+#### Web app
 
 |**Nome:**|web app|
 |:-------:|:---------|
-|**Noção:**|	É a versão do aplicativo disponível para ser acessado em um navegador de internet.|
+|**Noção:**|É a versão do aplicativo disponível para ser acessado em um navegador de internet.|
 |**Classificação:**|objeto|
 |**Impacto(s):**|O [usuário](#usuário) utiliza o web app para usar o aplicativo em seu computador. O web app é utilizado em qualquer dispositivo que tenha um navegador web.|
 |**Sinônimos:**|aplicativo web|
