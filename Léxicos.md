@@ -12,7 +12,7 @@
 
 |**Nome:**|abrir um chat secreto|
 |:-------:|:--------------------|
-|**Noção:**|Consiste em abrir um [chat]() na qual as mensagens são criptografadas e podem ser destruídas em um determinado período de tempo|
+|**Noção:**|Consiste em abrir um [chat](#Chat) na qual as mensagens são criptografadas e podem ser destruídas em um determinado período de tempo|
 |**Classificação:**|verbo|
 |**Impacto(s):**|Duas pessoas conseguem trocar informações confidenciais entre elas.|
 |**Sinônimos:**||
