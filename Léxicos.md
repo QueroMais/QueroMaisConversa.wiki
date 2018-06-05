@@ -211,7 +211,7 @@
 
 |**Nome:**|lista negra|
 |:-------:|:---------------------|
-|**Noção:**|É uma lista de [usuários](#usuário) banidos, eles não podem entrar novamente no [grupo](#grupo) por link voltam apenas se adicionados diretamente por um [administrador](#administrador).|
+|**Noção:**|É uma lista de [usuários](#usuário) banidos, eles não podem entrar novamente no [grupo](#grupo) por [link](#link) voltam apenas se adicionados diretamente por um [administrador](#administrador).|
 |**Classificação:**|objeto|
 |**Impacto(s):**|Um [usuário](#usuário) na lista negra não pode entrar no [grupo](#grupo) por um link.<br>Um [administrador](#administrador) pode banir um [usuário](#usuário) de um [grupo](#grupo) colocando ele na lista negra.|
 |**Sinônimos:**|black list|
