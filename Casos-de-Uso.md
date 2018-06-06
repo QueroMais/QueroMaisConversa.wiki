@@ -309,3 +309,17 @@
 
 **Condições posteriores:** O vídeo é enviado.
 
+### UC: Enviar arquivo
+**Descrição:** Este caso de uso permite ao usuário enviar um arquivo.
+
+**Ator principal:** Usuário
+
+**Pré Condições:** Existir um chat, existir um arquivo, conexão com internet e ter bateria no dispositivo.
+
+**Fluxo Principal:** Este caso de uso se inicia quando o usuário utiliza o símbolo de um clip e em seguida a opção de enviar um arquivo.
+> - **1.** - É carregado uma lista de arquivos recentes.
+> - **2.** - O usuário escolhe o arquivo.
+> - **3.** - O usuário envia o arquivo.
+> - **4.** - O caso de uso é encerrado.
+
+**Condições posteriores:** O arquivo é enviado.
