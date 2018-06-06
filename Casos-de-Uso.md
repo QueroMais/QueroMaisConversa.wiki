@@ -265,4 +265,20 @@
 
 **Condições posteriores:** O contato é enviado.
 
+### UC: Enviar música
+**Descrição:** Este caso de uso permite ao usuário enviar uma música.
+
+**Ator principal:** Usuário
+
+**Pré Condições:**  Existir um chat, existir uma música, conexão com internet e ter bateria no dispositivo.
+
+**Fluxo Principal:**  Este caso de uso se inicia quando o usuário utiliza o símbolo de um clip e em seguida de um fone de ouvido.
+
+> - **1.** - É carregado uma lista com arquivos de áudio.
+> - **2.** - O usuário escolhe o arquivo de áudio.
+> - **3.** - O usuário envia o áudio.
+> - **4.** - O caso de uso é encerrado.
+
+**Condições posteriores:** O contato é enviado.
+
 
