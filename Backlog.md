@@ -15,6 +15,7 @@ ___
 
 <p align=justify>Foi decidido pelo grupo a divisão do Backlog em Módulos, que são Chat, Segurança, Perfil e Privacidade, Grupos, Nuvem e API.</p>
 
+___
 ## Backlog dos Módulos
 
 |ID||Eu, como|Gostaria de|
@@ -26,7 +27,7 @@ ___
 |5|Épico |Desenvolvedor |Implementar o módulo de Nuvem|
 |6|Épico |Desenvolvedor |Implementar o módulo de API|
 
-
+___
 ## Módulo de Chat
 
 |ID|Funcionalidade|Eu, como|Gostaria de|Para|Comentários|
@@ -39,7 +40,7 @@ ___
 |12|Funcional |Usuário |Gostaria de poder referenciar mensagens anteriores ao enviar uma nova mensagem|Informar que a nova mensagem está relacionada á mensagem marcada| - |
 |13|Funcional |Usuário |Gostaria de defenir um papel de parede para um chat específico|Ter uma personalização diferente para cada chat.| - |
 
-
+___
 ## Módulo de Segurança
 
 |ID|Funcionalidade|Eu, como|Gostaria de|Para|Comentários|
@@ -52,7 +53,7 @@ ___
 |19|Funcional |Usuário |poder desabilitar pré-visualização de links |fins de segurança| - |
 |20|Funcional |Usuário |definir um prazo de autodestruição da minha conta por inatividade|fins de segurança| - |
 
-
+___
 ## Módulo de Perfil e Privacidade
 
 |ID|Funcionalidade|Eu, como|Gostaria de|Para|Comentários|
@@ -63,6 +64,7 @@ ___
 |24|Funcional |Usuário |ter um username único|manter minha identidade| - |
 |25|Funcional |Usuário |poder ativar e desativar notificações|decidir quando desejo ser notificado| - |
 
+___
 ## Módulo de Grupos
 
 |ID|Funcionalidade|Eu, como|Gostaria de|Para|Comentários|
@@ -75,6 +77,7 @@ ___
 |31|Funcional |Usuário |fixar uma mensagem|destacar essa mensagem para todos os membros do grupo| - |
 |32|Funcional |Usuário |definir um papel de parede para cada grupo|pra ter uma identidade associada a cada grupo| - |
 
+___
 ## Módulos de Nuvem
 
 |ID|Funcionalidade|Eu, como|Gostaria de|Para|Comentários|
@@ -83,7 +86,7 @@ ___
 |34|Funcional |Usuário |utilizar a nuvem do app para salvar links, textos, arquivos e imagens.|poder acessar posteriormente em qualquer dispositivo que eu logue com minha conta telegram| - |
 |35|Funcional |Usuário |gostaria de ter um sistema de busca| localizar rapidamente um link, texto, arquivo ou imagem salvo em nuvem.| - |
 
-
+___
 ## Módulos de API
 
 |ID|Funcionalidade|Eu, como|Gostaria de|Para|Comentários|
