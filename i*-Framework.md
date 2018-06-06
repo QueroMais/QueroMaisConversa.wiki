@@ -6,6 +6,12 @@
 |14/05/18|Primeira versão do SD e SR do Chat|Felipe|
 |16/05/18|Primeira versão do SD e SR da API|Cleber, Hiroshi|
 
+## Introdução
+O i*(iStar) é uma framework de modelagem de Engenharia de Requisitos orientada à *goals* e *softgoals*.
+Possui dois modelos, um sendo o *Strategic Dependency Model (SD)*, que é o Modelo Estratégico de Dependência e o 
+*Strategic Rationale Model (SR)*, que é o Modelo de Raciocínio Estratégico.
+
+Para realizar a modelagem, os modelos de Racioncínio Estratégico e o de Dependência foram separados em módulos, para facilitar a visualização.
 
 ## Strategic Dependency
 _______________________
