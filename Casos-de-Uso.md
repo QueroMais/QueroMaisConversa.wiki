@@ -3,7 +3,7 @@
 |Data|Descrição|Autor|
 |-|-|-|
 |17/04/18|Criação do documento |Cleber Júnior|
-|18/04/18|Desenvolvimento do documento | Cleber Júnior, Lucas Siqueira, Lucas Pereira
+|18/04/18|Desenvolvimento do documento | Cleber Júnior, Lucas Siqueira, Lucas Pereira|
 
 <br></br>
 
@@ -219,5 +219,34 @@
 > - **2.** - O áudio é excluido.
 
 **Condições posteriores:** O áudio é enviado.
+
+### UC: Enviar Imagem
+**Descrição:** Este caso de uso permite ao usuário enviar uma imagem.
+
+**Ator principal:** Usuário
+
+**Pré Condições:** Existir um chat, conexão com internet e ter bateria no dispositivo.
+
+**Fluxo Principal:** Este caso de uso se inicia quando o usuário utiliza o símbolo de um microfone.
+> - **1.** - O usuário entra na galeria.
+> - **2.** - O usuário escolhe a foto.
+> - **3.** - O usuário pode editar a foto..
+> - **5.** - O usuário envia a foto.
+> - **5.** - O caso de uso é encerrado.
+
+**Fluxo Alternativo:**
+##### [FA] O usuário seleciona a câmera:
+> - **1.** - O usuário tira uma foto[FE].
+> - **2.** - O usuário escolhe a foto.
+> - **3.** - O usuário pode editar a foto..
+> - **5.** - O usuário envia a foto.
+> - **5.** - O caso de uso é encerrado.
+**Fluxo de Exceção:** 
+
+##### FE - A foto tirada não agradou o usuário.
+> - **1.** - O usuário volta para a câmera, a foto é excluída e uma nova foto é tirada.
+> - **2.** - O caso de uso é encerrado.
+
+**Condições posteriores:** A foto é enviada.
 
 
