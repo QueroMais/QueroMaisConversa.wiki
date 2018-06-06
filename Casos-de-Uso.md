@@ -102,8 +102,8 @@
 > - **3.** - Um chat é iniciado com o usuário da lista e o caso de uso é encerrado.
 
 **Fluxo de Exceção:**
-	FE03 - O usuário não possui chamadas pelo telegram.
-		1- A lista não existe.
+##### FE03 - O usuário não possui chamadas pelo telegram.
+> - **1.** - A lista não existe.
 
 ## Especificações de casos de uso abrir chat:
 
