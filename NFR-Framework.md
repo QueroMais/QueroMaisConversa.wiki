@@ -14,6 +14,10 @@
 
 ## Introdução
 
+O *Non-Functional Requirements* ou NFR é uma framework de Engenharia de Requisitos orientada à requisitos não funcionais baseada no GORE (Goal-Oriented Requirements Engineering).
+
+Para realizar a modelagem, foi decidido separar em cinco diagramas, definidos pelos módulos da aplicação.
+
 ## NFR
 
 ### NFR da API
