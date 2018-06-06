@@ -6,6 +6,7 @@
 |06/05/18|Primeira versão do NFR da API|Hiroshi e Cleber|
 |07/05/18|Segunda versão do NFR da API|Hiroshi e Cleber|
 |07/05/18|Primeira versão do NFR de grupo|Lucas Siqueira|
+|07/05/18|Primeira versão do NFR do chat|Felipe Borges|
 |07/05/18|Primeira versão do NFR de privacidade|Lucas Macêdo|
 
 ## NFR da API
