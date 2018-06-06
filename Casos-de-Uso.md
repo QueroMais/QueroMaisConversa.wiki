@@ -231,7 +231,7 @@
 > - **1.** - O usuário entra na galeria.
 > - **2.** - O usuário escolhe a foto.
 > - **3.** - O usuário pode editar a foto..
-> - **5.** - O usuário envia a foto.
+> - **4.** - O usuário envia a foto.
 > - **5.** - O caso de uso é encerrado.
 
 **Fluxo Alternativo:**
