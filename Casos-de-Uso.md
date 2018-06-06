@@ -209,7 +209,7 @@
 > - **1.** - O usuário pressiona o microfone.
 > - **2.** - O áudio começa a ser gravado.
 > - **3.** - O usuário para de pressionar o microfone..
-> - **5.** - O áudio é enviado.
+> - **4.** - O áudio é enviado.
 > - **5.** - O caso de uso é encerrado.
 
 **Fluxo de Exceção:** 
@@ -239,7 +239,7 @@
 > - **1.** - O usuário tira uma foto[FE].
 > - **2.** - O usuário escolhe a foto.
 > - **3.** - O usuário pode editar a foto..
-> - **5.** - O usuário envia a foto.
+> - **4.** - O usuário envia a foto.
 > - **5.** - O caso de uso é encerrado.
 **Fluxo de Exceção:** 
 
