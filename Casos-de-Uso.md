@@ -249,4 +249,20 @@
 
 **Condições posteriores:** A foto é enviada.
 
+### UC: Compartilhar contato
+**Descrição:** Este caso de uso permite ao usuário compartilhar um contato.
+
+**Ator principal:** Usuário
+
+**Pré Condições:**  Existir um chat, existir um contato, conexão com internet e ter bateria no dispositivo.
+
+**Fluxo Principal:**  Este caso de uso se inicia quando o usuário utiliza o símbolo de um clip e em seguida a imagem de um contato.
+
+> - **1.** - Uma lista com os contatos é aberta.
+> - **2.** -O usuário escolhe o contato.
+> - **3.** - O contato é enviado.
+> - **4.** - O caso de uso é encerrado.
+
+**Condições posteriores:** O contato é enviado.
+
 
