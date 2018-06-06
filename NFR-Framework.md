@@ -8,18 +8,25 @@
 |07/05/18|Primeira versão do NFR de grupo|Lucas Siqueira|
 |07/05/18|Primeira versão do NFR do chat|Felipe Borges|
 |07/05/18|Primeira versão do NFR de privacidade|Lucas Macêdo|
+|05/06/18|Introdução|Mateus Nóbrega|
 
-## NFR da API
+<br></br>
+
+## Introdução
+
+## NFR
+
+### NFR da API
 ![Api](img/nfr/api.jpg)
 
-## NFR do chat
+### NFR Chat
 ![Chat](img/nfr/chat_nfr.jpg)
 
-## NFR grupo
+### NFR Grupo
 ![Grupo](img/nfr/NFR-GRUPO.jpg)
 
-## NFR nuvem
+### NFR Nuvem
 ![Nuvem](img/nfr/Nuvem-NFR.jpg)
 
-## NFR privacidade
+### NFR Privacidade
 ![Privacidade](img/nfr/privacidade.jpg)
