@@ -3,7 +3,7 @@
 |Data|Descrição|Autor|
 |-|-|-|
 |17/04/18|Criação do documento |Cleber Júnior|
-|18/04/18|Desenvolvimento do documento | Cleber Júnior, Lucas Siqueira, Lucas Pereira
+|18/04/18|Desenvolvimento do documento | Cleber Júnior, Lucas Siqueira, Lucas Pereira|
 
 <br></br>
 
@@ -102,8 +102,8 @@
 > - **3.** - Um chat é iniciado com o usuário da lista e o caso de uso é encerrado.
 
 **Fluxo de Exceção:**
-	FE03 - O usuário não possui chamadas pelo telegram.
-		1- A lista não existe.
+##### FE03 - O usuário não possui chamadas pelo telegram.
+> - **1.** - A lista não existe.
 
 ## Especificações de casos de uso abrir chat:
 
@@ -209,7 +209,7 @@
 > - **1.** - O usuário pressiona o microfone.
 > - **2.** - O áudio começa a ser gravado.
 > - **3.** - O usuário para de pressionar o microfone..
-> - **5.** - O áudio é enviado.
+> - **4.** - O áudio é enviado.
 > - **5.** - O caso de uso é encerrado.
 
 **Fluxo de Exceção:** 
@@ -220,4 +220,106 @@
 
 **Condições posteriores:** O áudio é enviado.
 
+### UC: Enviar Imagem
+**Descrição:** Este caso de uso permite ao usuário enviar uma imagem.
 
+**Ator principal:** Usuário
+
+**Pré Condições:** Existir um chat, conexão com internet e ter bateria no dispositivo.
+
+**Fluxo Principal:** Este caso de uso se inicia quando o usuário utiliza o símbolo de um clip.
+> - **1.** - O usuário entra na galeria.
+> - **2.** - O usuário escolhe a foto.
+> - **3.** - O usuário pode editar a foto..
+> - **4.** - O usuário envia a foto.
+> - **5.** - O caso de uso é encerrado.
+
+**Fluxo Alternativo:**
+##### [FA] O usuário seleciona a câmera:
+> - **1.** - O usuário tira uma foto[FE].
+> - **2.** - O usuário pode editar a foto..
+> - **3.** - O usuário envia a foto.
+> - **4.** - O caso de uso é encerrado.
+**Fluxo de Exceção:** 
+
+##### FE - A foto tirada não agradou o usuário.
+> - **1.** - O usuário volta para a câmera, a foto é excluída e uma nova foto é tirada.
+> - **2.** - O caso de uso é encerrado.
+
+**Condições posteriores:** A foto é enviada.
+
+### UC: Compartilhar contato
+**Descrição:** Este caso de uso permite ao usuário compartilhar um contato.
+
+**Ator principal:** Usuário
+
+**Pré Condições:**  Existir um chat, existir um contato, conexão com internet e ter bateria no dispositivo.
+
+**Fluxo Principal:**  Este caso de uso se inicia quando o usuário utiliza o símbolo de um clip e em seguida a imagem de um contato.
+
+> - **1.** - Uma lista com os contatos é aberta.
+> - **2.** -O usuário escolhe o contato.
+> - **3.** - O contato é enviado.
+> - **4.** - O caso de uso é encerrado.
+
+**Condições posteriores:** O contato é enviado.
+
+### UC: Enviar música
+**Descrição:** Este caso de uso permite ao usuário enviar uma música.
+
+**Ator principal:** Usuário
+
+**Pré Condições:**  Existir um chat, existir uma música, conexão com internet e ter bateria no dispositivo.
+
+**Fluxo Principal:**  Este caso de uso se inicia quando o usuário utiliza o símbolo de um clip e em seguida de um fone de ouvido.
+
+> - **1.** - É carregado uma lista com arquivos de áudio.
+> - **2.** - O usuário escolhe o arquivo de áudio.
+> - **3.** - O usuário envia o áudio.
+> - **4.** - O caso de uso é encerrado.
+
+**Condições posteriores:** O contato é enviado.
+
+### UC: Enviar Video
+**Descrição:** Este caso de uso permite ao usuário enviar um video.
+
+**Ator principal:** Usuário
+
+**Pré Condições:** Existir um chat, conexão com internet e ter bateria no dispositivo.
+
+**Fluxo Principal:** Este caso de uso se inicia quando o usuário utiliza o símbolo de um clip.
+> - **1.** - O usuário entra na galeria.
+> - **2.** - O usuário escolhe o video.
+> - **3.** - O usuário pode editar o video..
+> - **4.** - O usuário envia o video.
+> - **5.** - O caso de uso é encerrado.
+
+**Fluxo Alternativo:**
+##### [FA] O usuário seleciona a câmera:
+> - **1.** - O usuário grava um video[FE].
+> - **2.** - O usuário pode editar o video.
+> - **3.** - O usuário envia o video.
+> - **4.** - O caso de uso é encerrado.
+
+**Fluxo de Exceção:** 
+
+##### FE - O video gravado não agradou o usuário.
+> - **1.** - O usuário volta para a câmera, o video é excluída e um novo video é gravado.
+> - **2.** - O caso de uso é encerrado.
+
+**Condições posteriores:** O vídeo é enviado.
+
+### UC: Enviar arquivo
+**Descrição:** Este caso de uso permite ao usuário enviar um arquivo.
+
+**Ator principal:** Usuário
+
+**Pré Condições:** Existir um chat, existir um arquivo, conexão com internet e ter bateria no dispositivo.
+
+**Fluxo Principal:** Este caso de uso se inicia quando o usuário utiliza o símbolo de um clip e em seguida a opção de enviar um arquivo.
+> - **1.** - É carregado uma lista de arquivos recentes.
+> - **2.** - O usuário escolhe o arquivo.
+> - **3.** - O usuário envia o arquivo.
+> - **4.** - O caso de uso é encerrado.
+
+**Condições posteriores:** O arquivo é enviado.
