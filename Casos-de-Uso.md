@@ -109,6 +109,7 @@
 
 
 ### UC: Abrir chat
+
 **Descrição:** Este caso de uso permite o usuário acessar acessar um chat privado ou de grupo.
 
 **Ator principal:** Usuário
@@ -139,6 +140,7 @@
 **Condições posteriores:** Condições posteriores: O usuário pode enviar e ler mensagens.
 
 ### UC: Enviar mensagem de texto
+
 **Descrição:** Este caso de uso permite o usuário enviar uma mensagem de texto em um chat.
 
 **Ator principal:** Usuário
@@ -171,6 +173,7 @@
 **Condições posteriores:** Condições posteriores: A mensagem é enviada.
 
 ### UC: Enviar localização
+
 **Descrição:** Este caso de uso permite ao usuário enviar uma localização.
 
 **Ator principal:** Usuário
@@ -199,6 +202,7 @@
 **Condições posteriores:** A localização é enviada.
 
 ### UC: Enviar audio
+
 **Descrição:** Este caso de uso permite ao usuário enviar uma mensagem de voz.
 
 **Ator principal:** Usuário
@@ -221,6 +225,7 @@
 **Condições posteriores:** O áudio é enviado.
 
 ### UC: Enviar Imagem
+
 **Descrição:** Este caso de uso permite ao usuário enviar uma imagem.
 
 **Ator principal:** Usuário
@@ -249,6 +254,7 @@
 **Condições posteriores:** A foto é enviada.
 
 ### UC: Compartilhar contato
+
 **Descrição:** Este caso de uso permite ao usuário compartilhar um contato.
 
 **Ator principal:** Usuário
@@ -265,6 +271,7 @@
 **Condições posteriores:** O contato é enviado.
 
 ### UC: Enviar música
+
 **Descrição:** Este caso de uso permite ao usuário enviar uma música.
 
 **Ator principal:** Usuário
@@ -281,6 +288,7 @@
 **Condições posteriores:** O contato é enviado.
 
 ### UC: Enviar Video
+
 **Descrição:** Este caso de uso permite ao usuário enviar um video.
 
 **Ator principal:** Usuário
@@ -290,7 +298,7 @@
 **Fluxo Principal:** Este caso de uso se inicia quando o usuário utiliza o símbolo de um clip.
 > - **1.** - O usuário entra na galeria.
 > - **2.** - O usuário escolhe o video.
-> - **3.** - O usuário pode editar o video..
+> - **3.** - O usuário pode editar o video.
 > - **4.** - O usuário envia o video.
 > - **5.** - O caso de uso é encerrado.
 
@@ -326,7 +334,7 @@
 
 ### UC: Stickers e emoticons
 
-**Descrição:** Este caso de uso permite ao usuário enviar um sticker ou emoticon..
+**Descrição:** Este caso de uso permite ao usuário enviar um sticker ou emoticon.
 
 **Ator principal:** Usuário
 
@@ -348,3 +356,23 @@
 > - **4.** - O caso de uso é encerrado.
 
 **Condições posteriores:** O sticker ou emoticon é enviado.
+
+### UC: Visualizar mensagens
+
+**Descrição:** Este caso de uso permite ao usuário visualizar o histórico de mensagem de um chat.
+
+**Ator principal:** Usuário
+
+**Pré Condições:** Existir um chat, conexão com internet e ter bateria no dispositivo.
+
+**Fluxo Principal:** Este caso de uso se inicia quando o usuário abre um chat.
+.
+> - **1.** - O historico de mensagens é carregado.
+> - **2.** - O caso de uso é encerrado.
+
+**Fluxo Alternativo:**
+##### [FA] Não existe um histórico:
+> - **1.** - Aparece uma mensagem informando que não existe mensagens naquele chat.
+> - **2.** - O caso de uso é encerrado.
+
+**Condições posteriores:** O historico pode ser lido.
