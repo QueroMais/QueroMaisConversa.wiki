@@ -5,6 +5,7 @@
 |13/05/18|Primeira versão do SD e SR da API|Cleber, Hiroshi|
 |14/05/18|Primeira versão do SD e SR do Chat|Felipe|
 |16/05/18|Primeira versão do SD e SR da API|Cleber, Hiroshi|
+|05/06/18|Introdução|Mateus Nóbrega|
 
 ## Introdução
 O i*(iStar) é uma framework de modelagem de Engenharia de Requisitos orientada à *goals* e *softgoals*.
