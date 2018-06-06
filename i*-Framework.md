@@ -3,7 +3,9 @@
 |Data|Descrição|Autor|
 |-|-|-|
 |13/05/18|Primeira versão do SD e SR da API|Cleber, Hiroshi|
+|14/05/18|Primeira versão do SD e SR do Chat|Felipe|
 |16/05/18|Primeira versão do SD e SR da API|Cleber, Hiroshi|
+
 
 ## Strategic Dependency
 _______________________
