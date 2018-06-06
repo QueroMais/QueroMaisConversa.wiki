@@ -323,3 +323,28 @@
 > - **4.** - O caso de uso é encerrado.
 
 **Condições posteriores:** O arquivo é enviado.
+
+### UC: Stickers e emoticons
+
+**Descrição:** Este caso de uso permite ao usuário enviar um sticker ou emoticon..
+
+**Ator principal:** Usuário
+
+**Pré Condições:** Existir um chat, conexão com internet e ter bateria no dispositivo.
+
+**Fluxo Principal:** Este caso de uso se inicia quando o usuário utiliza o símbolo de um emoticon.
+.
+> - **1.** - O usuário faz a opção de enviar um sticker ou um emoticon.
+> - **2.** -  É carregado uma lista com os strickers ou emoticons.
+> - **3.** - O usuário escolhe o sticker ou emoticon.
+> - **4.** - O usuário envia o sticker ou emoticon.
+> - **5.** - O caso de uso é encerrado.
+
+**Fluxo Alternativo:**
+##### [FA] O usuário adiciona texto junto com o emoticon:
+> - **1.** - O usuário escreve uma mensagem.
+> - **2.** - O usuário escolhe um emoticon.
+> - **3.** - O usuário envia a mensagem.
+> - **4.** - O caso de uso é encerrado.
+
+**Condições posteriores:** O sticker ou emoticon é enviado.
