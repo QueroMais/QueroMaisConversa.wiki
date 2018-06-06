@@ -227,7 +227,7 @@
 
 **Pré Condições:** Existir um chat, conexão com internet e ter bateria no dispositivo.
 
-**Fluxo Principal:** Este caso de uso se inicia quando o usuário utiliza o símbolo de um microfone.
+**Fluxo Principal:** Este caso de uso se inicia quando o usuário utiliza o símbolo de um clip.
 > - **1.** - O usuário entra na galeria.
 > - **2.** - O usuário escolhe a foto.
 > - **3.** - O usuário pode editar a foto..
@@ -237,10 +237,9 @@
 **Fluxo Alternativo:**
 ##### [FA] O usuário seleciona a câmera:
 > - **1.** - O usuário tira uma foto[FE].
-> - **2.** - O usuário escolhe a foto.
-> - **3.** - O usuário pode editar a foto..
-> - **4.** - O usuário envia a foto.
-> - **5.** - O caso de uso é encerrado.
+> - **2.** - O usuário pode editar a foto..
+> - **3.** - O usuário envia a foto.
+> - **4.** - O caso de uso é encerrado.
 **Fluxo de Exceção:** 
 
 ##### FE - A foto tirada não agradou o usuário.
@@ -281,4 +280,32 @@
 
 **Condições posteriores:** O contato é enviado.
 
+### UC: Enviar Video
+**Descrição:** Este caso de uso permite ao usuário enviar um video.
+
+**Ator principal:** Usuário
+
+**Pré Condições:** Existir um chat, conexão com internet e ter bateria no dispositivo.
+
+**Fluxo Principal:** Este caso de uso se inicia quando o usuário utiliza o símbolo de um clip.
+> - **1.** - O usuário entra na galeria.
+> - **2.** - O usuário escolhe o video.
+> - **3.** - O usuário pode editar o video..
+> - **4.** - O usuário envia o video.
+> - **5.** - O caso de uso é encerrado.
+
+**Fluxo Alternativo:**
+##### [FA] O usuário seleciona a câmera:
+> - **1.** - O usuário grava um video[FE].
+> - **2.** - O usuário pode editar o video.
+> - **3.** - O usuário envia o video.
+> - **4.** - O caso de uso é encerrado.
+
+**Fluxo de Exceção:** 
+
+##### FE - O video gravado não agradou o usuário.
+> - **1.** - O usuário volta para a câmera, o video é excluída e um novo video é gravado.
+> - **2.** - O caso de uso é encerrado.
+
+**Condições posteriores:** O vídeo é enviado.
 
