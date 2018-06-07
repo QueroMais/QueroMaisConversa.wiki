@@ -38,7 +38,7 @@
 
 + [[Especificação Suplementar | Especificação Suplementar]]
 
-+ [[Backlog | Backlog]]
++ [[Product Backlog | Backlog]]
 
 + [[NFR Framework | NFR Framework]]
 
