@@ -18,79 +18,79 @@ ___
 ___
 ## Backlog dos Módulos
 
-|ID||Eu, como|Gostaria de|
-|-|-|-|-|
-|1|Épico |Desenvolvedor |Implementar o módulo de Chat|
-|2|Épico |Desenvolvedor |Implementar o módulo de Segurança|
-|3|Épico |Desenvolvedor |Implementar o módulo de Perful e Privacidade|
-|4|Épico |Desenvolvedor |Implementar o módulo de Grupo|
-|5|Épico |Desenvolvedor |Implementar o módulo de Nuvem|
-|6|Épico |Desenvolvedor |Implementar o módulo de API|
+|ID||Eu, como|Gostaria de|Valor de Negócio
+|-|-|-|-|-|
+|1|Épico |Desenvolvedor |Implementar o módulo de Chat|Must have|
+|2|Épico |Desenvolvedor |Implementar o módulo de Segurança|Must Have|
+|3|Épico |Desenvolvedor |Implementar o módulo de Perful e Privacidade|Should have|
+|4|Épico |Desenvolvedor |Implementar o módulo de Grupo|Should have|
+|5|Épico |Desenvolvedor |Implementar o módulo de Nuvem|Could have|
+|6|Épico |Desenvolvedor |Implementar o módulo de API|Would have|
 
 ___
 ## Módulo de Chat
 
-|ID|Funcionalidade|Eu, como|Gostaria de|Para|Comentários|
-|-|-|-|-|-|-|
-|7|Funcional |Usuário |Gostaria de enviar e receber mensagens de texto|Comunicar com outros usuários| - |
-|8|Funcional |Usuário |Gostaria de fazer e receber chamadas de voz|Facilitar a comunicação principalmente quando estou ocupado| - |
-|9|Funcional |Usuário |Gostaria de poder de poder abrir um chat secreto com um contato|Criar um canal de comunicação seguro com um contato| - |
-|10|Funcional |Usuário |Gostaria de poder enviar arquivos de qualquer tipo de qualquer tipo de extensão|Facilitar a comunicação| - |
-|11|Funcional |Usuário |Gostaria de fazer e receber mensagens de video|Comunicar de uma maneira alternativa á comunicação de texto.| - |
-|12|Funcional |Usuário |Gostaria de poder referenciar mensagens anteriores ao enviar uma nova mensagem|Informar que a nova mensagem está relacionada á mensagem marcada| - |
-|13|Funcional |Usuário |Gostaria de defenir um papel de parede para um chat específico|Ter uma personalização diferente para cada chat.| - |
+|ID|Funcionalidade|Eu, como|Gostaria de|Para|Comentários|Valor de Negócio
+|-|-|-|-|-|-|-|
+|7|Funcional |Usuário |Gostaria de enviar e receber mensagens de texto|Comunicar com outros usuários| - |Must have|
+|8|Funcional |Usuário |Gostaria de fazer e receber chamadas de voz|Facilitar a comunicação principalmente quando estou ocupado| - |Should have|
+|9|Funcional |Usuário |Gostaria de poder de poder abrir um chat secreto com um contato|Criar um canal de comunicação seguro com um contato| - |Should have|
+|10|Funcional |Usuário |Gostaria de poder enviar arquivos de qualquer tipo de qualquer tipo de extensão|Facilitar a comunicação| - |Should have|
+|11|Funcional |Usuário |Gostaria de fazer e receber mensagens de video|Comunicar de uma maneira alternativa á comunicação de texto.| - |Could have|
+|12|Funcional |Usuário |Gostaria de poder referenciar mensagens anteriores ao enviar uma nova mensagem|Informar que a nova mensagem está relacionada á mensagem marcada| - |Would have|
+|13|Funcional |Usuário |Gostaria de defenir um papel de parede para um chat específico|Ter uma personalização diferente para cada chat.| - |Would have|
 
 ___
 ## Módulo de Segurança
 
-|ID|Funcionalidade|Eu, como|Gostaria de|Para|Comentários|
-|-|-|-|-|-|-|
-|14|Funcional |Usuário |poder optar por usar criptográfia ponta a ponta|ter mais segurança em minhas conversas| - |
-|15|Funcional |Usuário |poder definir uma senha de bloqueio|não ter minha privacidade invadida| - |
-|16|Funcional |Usuário |contar com verificação em duas etapas ao logar em um novo aparelho|ter mais segurança em meus logins| - |
-|17|Funcional |Usuário |verificar sessões ativas da minha conta|ter um controle maior sobre minhas contas| - |
-|18|Funcional |Usuário |mandar mensagens que se autodestroem|fins de segurança| - |
-|19|Funcional |Usuário |poder desabilitar pré-visualização de links |fins de segurança| - |
-|20|Funcional |Usuário |definir um prazo de autodestruição da minha conta por inatividade|fins de segurança| - |
+|ID|Funcionalidade|Eu, como|Gostaria de|Para|Comentários|Valor de Negócio
+|-|-|-|-|-|-|-|
+|14|Funcional |Usuário |poder optar por usar criptográfia ponta a ponta|ter mais segurança em minhas conversas| - |Must have|
+|15|Funcional |Usuário |poder definir uma senha de bloqueio|não ter minha privacidade invadida| - |Must have|
+|16|Funcional |Usuário |contar com verificação em duas etapas ao logar em um novo aparelho|ter mais segurança em meus logins| - |Must have|
+|17|Funcional |Usuário |verificar sessões ativas da minha conta|ter um controle maior sobre minhas contas| - |Must have|
+|18|Funcional |Usuário |mandar mensagens que se autodestroem|fins de segurança| - |Could have|
+|19|Funcional |Usuário |poder desabilitar pré-visualização de links |fins de segurança| - |Would have|
+|20|Funcional |Usuário |definir um prazo de autodestruição da minha conta por inatividade|fins de segurança| - |Would have|
 
 ___
 ## Módulo de Perfil e Privacidade
 
-|ID|Funcionalidade|Eu, como|Gostaria de|Para|Comentários|
-|-|-|-|-|-|-|
-|21|Funcional |Usuário |ter um perfil personalizavél|poder dar a minha cara ao meu perfil| - |
-|22|Funcional |Usuário |restringir o acesso a informações do meu perfil|fins de privacidade| - |
-|23|Funcional |Usuário |bloquear outros usuários| | - |
-|24|Funcional |Usuário |ter um username único|manter minha identidade| - |
-|25|Funcional |Usuário |poder ativar e desativar notificações|decidir quando desejo ser notificado| - |
+|ID|Funcionalidade|Eu, como|Gostaria de|Para|Comentários|Valor de Negócio
+|-|-|-|-|-|-|-|
+|21|Funcional |Usuário |ter um perfil personalizavél|poder dar a minha cara ao meu perfil| - |Must have|
+|22|Funcional |Usuário |restringir o acesso a informações do meu perfil|fins de privacidade| - |Must have|
+|23|Funcional |Usuário |bloquear outros usuários| | - |Must have|
+|24|Funcional |Usuário |ter um username único|manter minha identidade| - |Should have|
+|25|Funcional |Usuário |poder ativar e desativar notificações|decidir quando desejo ser notificado| - |Could have|
 
 ___
 ## Módulo de Grupos
 
-|ID|Funcionalidade|Eu, como|Gostaria de|Para|Comentários|
-|-|-|-|-|-|-|
-|26|Funcional |Usuário |criar grupos|conseguir me comunicar com várias pessoas simutaneamente| - |
-|27|Funcional |Usuário |criar um super grupo|conseguir me comunicar com várias pessoas simutaneamente e organizar melhor recados ao grupo todo| - |
-|28|Funcional |Usuário |criar um canal de comunicação|poder me comunicar com várias pessoas sem o canal estar poluido com outras mensagens| - |
-|29|Funcional |Usuário |fazer convite por link|facilitar o convite de pessoas para o grupo| - |
-|30|Funcional |Usuário |enviar arquivos de qualquer tipo de extensão|para facilitar a transação de vários arquivos que podem aparecer em diversos contextos diferentes| - |
-|31|Funcional |Usuário |fixar uma mensagem|destacar essa mensagem para todos os membros do grupo| - |
-|32|Funcional |Usuário |definir um papel de parede para cada grupo|pra ter uma identidade associada a cada grupo| - |
+|ID|Funcionalidade|Eu, como|Gostaria de|Para|Comentários|Valor de Negócio
+|-|-|-|-|-|-|-|
+|26|Funcional |Usuário |criar grupos|conseguir me comunicar com várias pessoas simutaneamente| - |Must have|
+|27|Funcional |Usuário |criar um super grupo|conseguir me comunicar com várias pessoas simutaneamente e organizar melhor recados ao grupo todo| - |Should have|
+|28|Funcional |Usuário |criar um canal de comunicação|poder me comunicar com várias pessoas sem o canal estar poluido com outras mensagens| - |Should have|
+|29|Funcional |Usuário |fazer convite por link|facilitar o convite de pessoas para o grupo| - |Should have|
+|30|Funcional |Usuário |enviar arquivos de qualquer tipo de extensão|para facilitar a transação de vários arquivos que podem aparecer em diversos contextos diferentes| - |Should have|
+|31|Funcional |Usuário |fixar uma mensagem|destacar essa mensagem para todos os membros do grupo| - |Should have|
+|32|Funcional |Usuário |definir um papel de parede para cada grupo|pra ter uma identidade associada a cada grupo| - |Would have|
 
 ___
 ## Módulos de Nuvem
 
-|ID|Funcionalidade|Eu, como|Gostaria de|Para|Comentários|
-|-|-|-|-|-|-|
-|33|Funcional |Usuário |armazenar conversas e informações na nuvem|manter meu historico de conversas sicronizado com meus dispositivos| - |
-|34|Funcional |Usuário |utilizar a nuvem do app para salvar links, textos, arquivos e imagens.|poder acessar posteriormente em qualquer dispositivo que eu logue com minha conta telegram| - |
-|35|Funcional |Usuário |gostaria de ter um sistema de busca| localizar rapidamente um link, texto, arquivo ou imagem salvo em nuvem.| - |
+|ID|Funcionalidade|Eu, como|Gostaria de|Para|Comentários|Valor de Negócio
+|-|-|-|-|-|-|-|
+|33|Funcional |Usuário |armazenar conversas e informações na nuvem|manter meu historico de conversas sicronizado com meus dispositivos| - |Must have|
+|34|Funcional |Usuário |utilizar a nuvem do app para salvar links, textos, arquivos e imagens.|poder acessar posteriormente em qualquer dispositivo que eu logue com minha conta telegram| - |Could have|
+|35|Funcional |Usuário |gostaria de ter um sistema de busca| localizar rapidamente um link, texto, arquivo ou imagem salvo em nuvem.| - |Could have|
 
 ___
 ## Módulos de API
 
-|ID|Funcionalidade|Eu, como|Gostaria de|Para|Comentários|
-|-|-|-|-|-|-|
-|36|Funcional |Usuário |Integrar os meus bots com diferentes serviços|Integrar mais funcionalidades ao meu bot| - |
-|37|Funcional |Usuário |Implementar uma API|Poder desenvolver bots para o app| - |
-|38|Funcional |Usuário |Customizar meu cliente|Usá-lo numa cor diferente| - |
+|ID|Funcionalidade|Eu, como|Gostaria de|Para|Comentários|Valor de Negócio
+|-|-|-|-|-|-|-|
+|36|Funcional |Usuário |Integrar os meus bots com diferentes serviços|Integrar mais funcionalidades ao meu bot| - |Must have|
+|37|Funcional |Usuário |Implementar uma API|Poder desenvolver bots para o app| - |Should have|
+|38|Funcional |Usuário |Customizar meu cliente|Usá-lo numa cor diferente| - |Could have|
