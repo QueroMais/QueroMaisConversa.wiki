@@ -5,6 +5,7 @@
 |13/05/18|Primeira versão do SD e SR da API|Cleber, Hiroshi, Mateus|
 |14/05/18|Primeira versão do SD e SR do Chat|Felipe|
 |16/05/18|Primeira versão do SD e SR da API|Cleber, Hiroshi, Mateus|
+[16/05/18|Primeira versão do SD de grupo, SR administrador, SR usuário do grupo|Lucas Siqueira
 |05/06/18|Introdução|Mateus Nóbrega|
 
 ## Introdução
