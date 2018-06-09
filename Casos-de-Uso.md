@@ -331,6 +331,7 @@
 > - **2.** - O usuário pode editar a foto..
 > - **3.** - O usuário envia a foto.
 > - **4.** - O caso de uso é encerrado.
+
 **Fluxo de Exceção:** 
 
 ##### FE - A foto tirada não agradou o usuário.
