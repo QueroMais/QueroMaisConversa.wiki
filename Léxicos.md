@@ -11,8 +11,8 @@
 
 1. [Abrir chat secreto](#abrir-um-chat-secreto)
 2. [Administrador](#administrador)
-3. [Área de Trabalho](#área-de-trabalho)
-4. [Áudio](#áudio)
+3. [Área de Trabalho](#desktop)
+4. [Áudio](#audio)
 5. [Autodestruir](#autodestruir)
 6. [Bio](#bio)
 7. [Bot](#bot)
@@ -54,6 +54,8 @@
 43. [Visto x minutos atrás](#visto-x-minutos-atrás)
 44. [Web app](#web-app)
 
+<br></br>
+
 ## Léxicos
 
 #### Abrir um chat secreto
@@ -74,7 +76,7 @@
 |**Impacto(s):**|O administrador pode adicionar novos membros ao [grupo](#grupo).<br></br>O administrador pode excluir membros de um [grupo](#grupo).<br></br>O administrador pode banir membros de um [grupo](#grupo).|
 |**Sinônimos:**|gerente do [grupo](#grupo)|
 
-#### Área de Trabalho
+#### <a name="desktop">Área de Trabalho</a>
 
 |**Nome:**|área de trabalho|
 |:-------:|:---------------------|
@@ -83,7 +85,7 @@
 |**Impacto(s):**|O [usuário](#usuário) ativa as [notificações](#notificacao) no [Telegram](#telegram) para aparecerem na área de trabalho.<br></br>O [usuário](#usuário) acessa o [Telegram](#telegram) pelo ícone da área de trabalho.|
 |**Sinônimos:**|desktop|
 
-#### Áudio
+#### <a name="audio">Áudio</a>
 
 |**Nome:**|áudio|
 |:-------:|:---------------------|
@@ -452,12 +454,3 @@
 |**Classificação:**|objeto|
 |**Impacto(s):**|O [usuário](#usuário) utiliza o web app para usar o aplicativo em seu computador. O web app é utilizado em qualquer dispositivo que tenha um navegador web.|
 |**Sinônimos:**|aplicativo web|
-
-#### Template
-
-|**Nome:**||
-|:-------:|:---------------------|
-|**Noção:**||
-|**Classificação:**||
-|**Impacto(s):**||
-|**Sinônimos:**||
