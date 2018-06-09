@@ -59,6 +59,8 @@
 
 **Descrição:** Este caso de uso permite o usuário o acesso aos contatos existentes no seu celular pelo aplicativo do telegram.
 
+**Ator principal:** Usuário
+
 **Pré condições:** Existir contatos na memória do celular
 
 **Fluxo Principal:** Este caso de uso se inicia quando o usuário utiliza a opção “contatos” no menu.
@@ -86,6 +88,10 @@
 
 **Descrição:** Este caso de uso permite ao usuário visualizar uma lista com o histórico de chamadas realizadas no aplicativo.
 
+**Ator principal:** Usuário
+
+**Pré Condições:** Conexão com a internet, existir um chat para ser aberto.
+
 **Fluxo Principal:** Este caso de uso se inicia quando o usuário utiliza a opção “chamadas” no menu.
 > - **1.** - Uma lista de chamadas é carregada.
 > - **2.** - O caso de uso é encerrado.
@@ -104,6 +110,25 @@
 **Fluxo de Exceção:**
 ##### FE03 - O usuário não possui chamadas pelo telegram.
 > - **1.** - A lista não existe.
+
+<br></br>
+
+### UC08 Acessar configurações
+
+**Descrição:** Este caso de uso permite ao usuário acessar as configurações do telegram.
+
+**Ator principal:** Usuário
+
+**Pré Condições:** Ter uma conta no telegram.
+
+**Fluxo Principal:** Este caso de uso se inicia quando o usuário utiliza o botão no canto superior esquerdo referente a uma lista de opções, e nessa lista escolhe o acesso as configurações.
+> - **1.** - Uma lista de opções de configurações é aberta.
+> - **2.** - O caso de uso é encerrado.
+
+**Fluxo alternativo:** Não há fluxo alterantivo
+
+**Fluxo de Exceção:** Não há fluxo de execeção
+
 
 ## Especificações de casos de uso abrir chat:
 
