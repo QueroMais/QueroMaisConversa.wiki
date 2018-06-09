@@ -10,6 +10,7 @@
 ![FTF2](img/ftf/ftf2.png)
 
 #### Chat
+![Chat](img/ftf/chat.png)
 
 #### Segurança
 
