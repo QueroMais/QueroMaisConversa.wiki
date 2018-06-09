@@ -3,6 +3,7 @@
 Data|Descrição|Autor
 -|-|-
 21/03/18|Versão Inicial|Mateus Nóbrega
+27/03/18|Adicionando modulo de perfil|Lucas Siqueira 
 
 <br></br>
 
