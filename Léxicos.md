@@ -7,6 +7,45 @@
 
 <br></br>
 
+## Sumário
+
+[1. Abrir chat secreto](#abrir-um-chat-secreto)
+
+[2. Administrador](#administrador)
+
+[3. Área de Trabalho](#area-de-trabalho)
+
+[4. Áudio](#audio)
+
+[5. Autodestruir](#autodestruir)
+
+[6. Bio](#bio)
+
+[7. Bot](#bot)
+
+[8. Cadastro](#cadastro)
+
+[9. Câmera](#camera)
+
+[10. Canal](#canal)
+[]()
+[]()
+[]()
+[]()
+[]()
+[]()
+[]()
+[]()
+[]()
+[]()
+[]()
+[]()
+[]()
+[]()
+[]()
+[]()
+[]()
+
 ## Léxicos
 
 #### Abrir um chat secreto
