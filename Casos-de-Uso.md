@@ -170,27 +170,27 @@
 > - **5.** - O caso de uso é encerrado.
 
 **Fluxo alternativo:**
-### [FA] O usuário deseja atualizar o número de telefone.
+###### [FA] O usuário deseja atualizar o número de telefone.
 > - **1.** - Uma tela de confirmação é aberta.
 > - **2.** - O confirma a alteração.[FE]
 > - **3.** - Todos os dados são movidos para o novo número.
 
-### [FA] O usuário deseja atualizar o nome de usuário.
+###### [FA] O usuário deseja atualizar o nome de usuário.
 > - **1.** - Uma caixa de texto é aberta para que o nome de usuário seja editado.
 > - **2.** - O usuário confirma a alteração.[FE]
 
-### [FA] O usuário deseja atualizar sua bio.
+###### [FA] O usuário deseja atualizar sua bio.
 > - **1.** - Uma caixa de texto é aberta para que o nome de usuário seja editado.
 > - **2.** - O usuário confirma a alteração.
 
 **Fluxo de Exceção:**
 
-### [FE] O usuário cancela a alteração de número.
+###### [FE] O usuário cancela a alteração de número.
 > - **1.** - O cancela a alteração.
 > - **2.** - O dado não é alterado.
 > - **3.** - O caso de uso é encerrado.
 
-### [FE] O usuário escolhe um nome de usuário invalido.
+###### [FE] O usuário escolhe um nome de usuário invalido.
 > - **1.** - A alteração não pode ser concluida.
 > - **2.** - O dado não é alterado.
 
@@ -228,12 +228,12 @@
 > - **4.** - O caso de uso é encerrado.
 
 **Fluxo alternativo:**
-### [FA] O usuário deseja gerenciar stickers.
+###### [FA] O usuário deseja gerenciar stickers.
 > - **1.** - Uma tela de configuração de stickers.
 > - **2.** - O usuário gerencia os stickers.
 > - **3.** - O caso de uso é encerrado.
 
-### [FA] O usuário deseja gerenciar o tamanho do texto.
+##### [FA] O usuário deseja gerenciar o tamanho do texto.
 > - **1.** - Uma lista com tamanhos é aberta.
 > - **2.** - O usuário escolhe o tamanho desejado entre 12 e 30.
 > - **3.** - O tamanho é alterado.
