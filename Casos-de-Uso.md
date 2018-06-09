@@ -4,7 +4,7 @@
 |-|-|-|
 |17/04/18|Criação do documento |Cleber Júnior|
 |18/04/18|Desenvolvimento do documento | Cleber Júnior, Lucas Siqueira, Lucas Pereira|
-
+|09/06/18|Adicionando UC08, UC09, UC10, UC11 á especificação de casos de uso do diagrama geral|Lucas Siqueira
 <br></br>
 
 ## Diagramas
