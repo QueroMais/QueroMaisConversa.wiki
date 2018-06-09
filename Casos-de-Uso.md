@@ -113,7 +113,7 @@
 
 <br></br>
 
-## UC04: Convidar amigos
+### UC04: Convidar amigos
 
 **Descrição:** Este caso de uso permite ao usuário convidar um contato do seu celular para utilizar o telegram.
 
