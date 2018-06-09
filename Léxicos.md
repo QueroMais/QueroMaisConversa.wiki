@@ -71,7 +71,7 @@
 |:-------:|:---------------------|
 |**Noção:**|É responsável por gerenciar pessoas de [grupos](#grupo) e canais.|
 |**Classificação:**|sujeito|
-|**Impacto(s):**|O administrador pode adicionar novos membros ao [grupo](#grupo).<br>O administrador pode excluir membros de um [grupo](#grupo).<br>O administrador pode banir membros de um [grupo](#grupo). |
+|**Impacto(s):**|O administrador pode adicionar novos membros ao [grupo](#grupo).<br></br>O administrador pode excluir membros de um [grupo](#grupo).<br></br>O administrador pode banir membros de um [grupo](#grupo).|
 |**Sinônimos:**|gerente do [grupo](#grupo)|
 
 #### Área de Trabalho
@@ -80,7 +80,7 @@
 |:-------:|:---------------------|
 |**Noção:**|É o ambiente que permite o [usuário](#usuário) ter acesso fácil a todos os elementos que fazem parte do sistema operativo.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O [usuário](#usuário) ativa as [notificações](#notificacao) no [Telegram](#telegram) para aparecerem na área de trabalho.<br>O [usuário](#usuário) acessa o [Telegram](#telegram) pelo ícone da área de trabalho.|
+|**Impacto(s):**|O [usuário](#usuário) ativa as [notificações](#notificacao) no [Telegram](#telegram) para aparecerem na área de trabalho.<br></br>O [usuário](#usuário) acessa o [Telegram](#telegram) pelo ícone da área de trabalho.|
 |**Sinônimos:**|desktop|
 
 #### Áudio
@@ -107,7 +107,7 @@
 |:-------:|:---------------------|
 |**Noção:**|Faz parte do [perfil](#perfil) do [usuário](#usuário) do [Telegram](#telegram), são algumas linhas sobre o [usuário](#usuário) que qualquer um que abra o [perfil](#perfil) pode ver.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O [usuário](#usuário) coloca em sua bio uma frase para que os outros vejam.<br>A bio é utilizada para um [usuário](#usuário) conhecer melhor o outro.|
+|**Impacto(s):**|O [usuário](#usuário) coloca em sua bio uma frase para que os outros vejam.<br></br>A bio é utilizada para um [usuário](#usuário) conhecer melhor o outro.|
 |**Sinônimos:**|descrição do [usuário](#usuário)|
 
 #### Bot
@@ -125,7 +125,7 @@
 |:-------:|:---------------------|
 |**Noção:**|São informações de cadastro acerca do [usuário](#usuário).|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O cadastro do número é feito automaticamente quando uma conta é criada.<br>O cadastro é feito quando o [usuário](#usuário) utiliza o [Telegram](#telegram) pela primeira vez.|
+|**Impacto(s):**|O cadastro do número é feito automaticamente quando uma conta é criada.<br></br>O cadastro é feito quando o [usuário](#usuário) utiliza o [Telegram](#telegram) pela primeira vez.|
 |**Sinônimos:**|registro|
 
 #### Câmera
@@ -134,7 +134,7 @@
 |:-------:|:---------------------|
 |**Noção:**|No [Telegram](#telegram) é uma opção acessada diretamente no [chat](#chat) ou no [perfil](#perfil), utilizada para tirar fotos ou gravar videos para usá-los em seguida.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O [usuário](#usuário) utiliza a câmera para registrar um momento único e envia-lo em um [grupo](#grupo).<br>O [usuário](#usuário) utiliza a câmera para tirar uma nova foto e usa-la de [perfil](#perfil).|
+|**Impacto(s):**|O [usuário](#usuário) utiliza a câmera para registrar um momento único e envia-lo em um [grupo](#grupo).<br></br>O [usuário](#usuário) utiliza a câmera para tirar uma nova foto e usa-la de [perfil](#perfil).|
 |**Sinônimos:**||
 
 #### Canal
@@ -151,7 +151,7 @@
 |:-------:|:---|
 |**Noção:**|Comunicação a distância entre duas ou mais pessoas, utilizando dispositivos conectados à internet.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O chat é usado por duas pessoas muito distantes uma da outra conseguem se comunicar.<br>Uma empresa com uma filial na Argentina consegue conversar com sua filial na Ucrânia através de um chat.|
+|**Impacto(s):**|O chat é usado por duas pessoas muito distantes uma da outra conseguem se comunicar.<br></br>Uma empresa com uma filial na Argentina consegue conversar com sua filial na Ucrânia através de um chat.|
 |**Sinônimos:**|bate-papo|
 
 #### Compartilhar contato
@@ -160,7 +160,7 @@
 |:-------:|:---------------------|
 |**Noção:**|É o ato de enviar um [contato](#contato) em um [chat](#chat).|
 |**Classificação:**|verbo|
-|**Impacto(s):**|Um [usuário](#usuário) compartilha [contatos](#contato) em um [grupo](#grupo) para que eles sejam adicionados pelo [administrador](#administrador).<br>Um [usuário](#usuário) compartilha um [contato](#contato) para ajudar outro [usuário](#usuário) a iniciar um chat com esse [contato](#contato).|
+|**Impacto(s):**|Um [usuário](#usuário) compartilha [contatos](#contato) em um [grupo](#grupo) para que eles sejam adicionados pelo [administrador](#administrador).<br></br>Um [usuário](#usuário) compartilha um [contato](#contato) para ajudar outro [usuário](#usuário) a iniciar um chat com esse [contato](#contato).|
 |**Sinônimos:**|compartilhar dados de [usuários](#usuário)|
 
 #### Contato
@@ -169,7 +169,7 @@
 |:-------:|:---------------------|
 |**Noção:**|É o conjunto de informações sobre um [usuário](#usuário): nome, numero, foto.|
 |**Classificação:**|ojbeto|
-|**Impacto(s):**|Um contato é selecionado para que um [chat](#chat) seja iniciado.<br>Um contato é adicionado á um [grupo](#grupo) por um [administrador](#administrador).|
+|**Impacto(s):**|Um contato é selecionado para que um [chat](#chat) seja iniciado.<br></br>Um contato é adicionado á um [grupo](#grupo) por um [administrador](#administrador).|
 |**Sinônimos:**||
 
 #### Emoji
@@ -205,7 +205,7 @@
 |:-------:|:---------------------|
 |**Noção:**|É a imagem que o [usuário](#usuário) escolhe para que seja vistas por outros quando acessam seu [perfil](#perfil).|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O [usuário](#usuário) utiliza a [câmera](#camera) para alterar sua foto de [perfil](#perfil).<br>O [usuário](#usuário) seleciona uma foto de [perfil](#perfil) ao realizar seu [cadastro](#cadastro) no [Telegram](#telegram).|
+|**Impacto(s):**|O [usuário](#usuário) utiliza a [câmera](#camera) para alterar sua foto de [perfil](#perfil).<br></br>O [usuário](#usuário) seleciona uma foto de [perfil](#perfil) ao realizar seu [cadastro](#cadastro) no [Telegram](#telegram).|
 |**Sinônimos:**|imagem de [perfil](#perfil)|
 
 #### Galeria
@@ -224,7 +224,7 @@
 |:-------:|:---------------------|
 |**Noção:**|É um formato de imagem para imagens fixas ou animadas.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|Um gif é usado para tornar uma conversa mais divertida.<br>O [usuário](#usuário) envia um gif para mostrar uma curta animação para outro [usuário](#usuário).|
+|**Impacto(s):**|Um gif é usado para tornar uma conversa mais divertida.<br></br>O [usuário](#usuário) envia um gif para mostrar uma curta animação para outro [usuário](#usuário).|
 |**Sinônimos:**|imagem animada|
 
 #### Grupo
@@ -251,7 +251,7 @@
 |:-------:|:---|
 |**Noção:**|Uma palavra, texto ou imagem que quando é clicada pelo [usuário](#usuário), o encaminha para outra página na internet.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|Um [administrador](#administrador) cria um link para que novas pessoas entrem em um [grupo](#grupo).<br>Um link é enviado no [chat](#chat) de [mensagens salvas](#mensagens-salvas) para ser acessado em outro dispositivo logado no [Telegram](#telegram).|
+|**Impacto(s):**|Um [administrador](#administrador) cria um link para que novas pessoas entrem em um [grupo](#grupo).<br></br>Um link é enviado no [chat](#chat) de [mensagens salvas](#mensagens-salvas) para ser acessado em outro dispositivo logado no [Telegram](#telegram).|
 |**Sinônimos:**||
 
 #### Lista negra
@@ -260,7 +260,7 @@
 |:-------:|:---------------------|
 |**Noção:**|É uma lista de [usuários](#usuário) banidos, eles não podem entrar novamente no [grupo](#grupo) por [link](#link) voltam apenas se adicionados diretamente por um [administrador](#administrador).|
 |**Classificação:**|objeto|
-|**Impacto(s):**|Um [usuário](#usuário) na lista negra não pode entrar no [grupo](#grupo) por um link.<br>Um [administrador](#administrador) pode banir um [usuário](#usuário) de um [grupo](#grupo) colocando ele na lista negra.|
+|**Impacto(s):**|Um [usuário](#usuário) na lista negra não pode entrar no [grupo](#grupo) por um link.<br></br>Um [administrador](#administrador) pode banir um [usuário](#usuário) de um [grupo](#grupo) colocando ele na lista negra.|
 |**Sinônimos:**|black list|
 
 #### Logar
@@ -269,7 +269,7 @@
 |:-------:|:-----|
 |**Noção:**|Ligar-se a um sistema atrás vez de identificação, geralmente utilizando login e senha, no [Telegram](#telegram) utiliza-se o número como login e a senha é enviada por mensagem de texto.|
 |**Classificação:**|verbo|
-|**Impacto(s):**|O [usuário](#usuário) precisa estar logado para utilizar o [Telegram](#telegram).<br> O [usuário](#usuário) para logar no [web app](#web-app) precisa da senha que é enviada para o numero de celular|
+|**Impacto(s):**|O [usuário](#usuário) precisa estar logado para utilizar o [Telegram](#telegram).<br></br> O [usuário](#usuário) para logar no [web app](#web-app) precisa da senha que é enviada para o numero de celular|
 |**Sinônimos:**||
 
 
@@ -279,7 +279,7 @@
 |:-------:|:---------------------|
 |**Noção:**|É um [chat](#chat) onde o [usuário](#usuário) pode enviar mensagens para ele mesmo, para acessa-las em qualquer um de seus dispositivos.|
 |**Classificação:**|objeto|
-|**Impacto(s):**|O [usuário](#usuário) envia um link para o [chat](#chat) de mensagens salvas para acessa-lo no computador posteriormente.<br>As mensagens salvas ajudam o [usuário](#usuário) a não perder mensagens importantes.|
+|**Impacto(s):**|O [usuário](#usuário) envia um link para o [chat](#chat) de mensagens salvas para acessa-lo no computador posteriormente.<br></br>As mensagens salvas ajudam o [usuário](#usuário) a não perder mensagens importantes.|
 |**Sinônimos:**||
 
 #### Nome de usuário
