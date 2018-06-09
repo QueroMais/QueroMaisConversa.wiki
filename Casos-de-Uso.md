@@ -125,9 +125,9 @@
 > - **1.** - Uma lista de opções de configurações é aberta.
 > - **2.** - O caso de uso é encerrado.
 
-**Fluxo alternativo:** Não há fluxo alterantivo
+**Fluxo alternativo:** Não há fluxo alternativo.
 
-**Fluxo de Exceção:** Não há fluxo de execeção
+**Fluxo de Exceção:** Não há fluxo de exceção.
 
 
 ## Especificações de casos de uso abrir chat:
