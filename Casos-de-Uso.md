@@ -117,7 +117,7 @@
 
 **Descrição:** Este caso de uso permite ao usuário convidar um contato do seu celular para utilizar o telegram.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
 **Pré Condições:** Conexão com a internet, estar utilizando a versão do telegram para celular e possuir contatos no celular.
 
