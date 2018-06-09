@@ -17,7 +17,7 @@
 6. [Bio](#bio)
 7. [Bot](#bot)
 8. [Cadastro](#cadastro)
-9. [Câmera](#camera)
+9. [Câmera](#câmera)
 10. [Canal](#canal)
 11. [Chat](#chat)
 12. [Compartilhar Contato](#compartilhar-contato)
@@ -50,8 +50,8 @@
 39. [Tema](#tema)
 40. [Timer](#timer)
 41. [Usuário](#usuário)
-42. [Verificação em duas etapas](#verificacao-em-duas-etapas)
-43. [Visto x minutos atrás](#visto-x-minutos-atras)
+42. [Verificação em duas etapas](#verificação-em-duas-etapas)
+43. [Visto x minutos atrás](#visto-x-minutos-atrás)
 44. [Web app](#web-app)
 
 ## Léxicos
