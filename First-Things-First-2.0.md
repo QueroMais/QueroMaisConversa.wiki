@@ -5,4 +5,6 @@
 
 ### Tabela de Priorização
 -----
+#### Principal
+
 ![FTF2](img/ftf/ftf2.png)
