@@ -190,6 +190,33 @@
 
 **Fluxo de Exceção:** Não há fluxo exceção.
 
+### UC11 Gerenciar configurações de mensagens
+
+**Descrição:** Este caso de uso permite ao usuário gerenciar configurações de mensagens.
+
+**Ator principal:** Usuário.
+
+**Pré Condições:** Ter uma conta no telegram.
+
+**Fluxo Principal:** Este caso de uso se inicia quando o usuário acessa a parte de mensagens em configurações.
+> - **1.** - Uma lista com as opções é aberta.
+> - **2.** - Na opção que o usuário deseja gerenciar ele pode ativar ou desativa-la.[FA],[FA].
+> - **3.** - A configuração é ativada/desativada.
+> - **4.** - O caso de uso é encerrado.
+
+**Fluxo alternativo:**
+### [FA] O usuário deseja gerenciar stickers.
+> - **1.** - Uma tela de configuração de stickers.
+> - **2.** - O usuário gerencia os stickers.
+> - **3.** - O caso de uso é encerrado.
+
+### [FA] O usuário deseja gerenciar o tamanho do texto.
+> - **1.** - Uma lista com tamanhos é aberta.
+> - **2.** - O usuário escolhe o tamanho desejado entre 12 e 30.
+> - **3.** - O tamanho é alterado.
+> - **4.** - O caso de uso é encerrado.
+
+**Fluxo de Exceção:** Não há fluxo exceção.
 
 ## Especificações de casos de uso abrir chat:
 
