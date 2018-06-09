@@ -198,14 +198,14 @@
 
 **Descrição:** Este caso de uso permite o usuário acessar acessar um chat privado ou de grupo.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
 **Pré Condições:** Conexão com a internet, existir um chat para ser aberto.
 
 **Fluxo Principal:**  Este caso de uso inicia quando o usuário abre um chat no histórico de conversas.
-> - **1.** - 1- O usuário seleciona o chat no histórico.[FE]
+> - **1.** - O usuário seleciona o chat no histórico.[FE]
 > - **2.** - O chat é aberto.
-> - **3.** -  O caso de uso é encerrado. 
+> - **3.** - O caso de uso é encerrado. 
 
 **Fluxo Alternativo:** 
   
@@ -213,7 +213,7 @@
 > - **1.** - O usuário abre a lista de contatos.[FE].
 > - **2.** - O usuário seleciona o contato.
 > - **3.** - O chat é aberto.
-> - **4.** -  O caso de uso é encerrado.
+> - **4.** - O caso de uso é encerrado.
 
 **Fluxo de Exceção:** 
 
@@ -229,7 +229,7 @@
 
 **Descrição:** Este caso de uso permite o usuário enviar uma mensagem de texto em um chat.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
 **Pré Condições:** Existir um chat, Conexão com internet e ter bateria no dispositivo.
 
@@ -262,7 +262,7 @@
 
 **Descrição:** Este caso de uso permite ao usuário enviar uma localização.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
 **Pré Condições:** Existir um chat, Conexão com internet e ter bateria no dispositivo.
 
@@ -291,7 +291,7 @@
 
 **Descrição:** Este caso de uso permite ao usuário enviar uma mensagem de voz.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
 **Pré Condições:** Existir um chat, existir um microfone , conexão com internet e ter bateria no dispositivo.
 
@@ -314,7 +314,7 @@
 
 **Descrição:** Este caso de uso permite ao usuário enviar uma imagem.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
 **Pré Condições:** Existir um chat, conexão com internet e ter bateria no dispositivo.
 
@@ -343,7 +343,7 @@
 
 **Descrição:** Este caso de uso permite ao usuário compartilhar um contato.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
 **Pré Condições:**  Existir um chat, existir um contato, conexão com internet e ter bateria no dispositivo.
 
@@ -360,7 +360,7 @@
 
 **Descrição:** Este caso de uso permite ao usuário enviar uma música.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
 **Pré Condições:**  Existir um chat, existir uma música, conexão com internet e ter bateria no dispositivo.
 
@@ -377,7 +377,7 @@
 
 **Descrição:** Este caso de uso permite ao usuário enviar um video.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
 **Pré Condições:** Existir um chat, conexão com internet e ter bateria no dispositivo.
 
@@ -406,7 +406,7 @@
 ### UC: Enviar arquivo
 **Descrição:** Este caso de uso permite ao usuário enviar um arquivo.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
 **Pré Condições:** Existir um chat, existir um arquivo, conexão com internet e ter bateria no dispositivo.
 
@@ -422,14 +422,14 @@
 
 **Descrição:** Este caso de uso permite ao usuário enviar um sticker ou emoticon.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
 **Pré Condições:** Existir um chat, conexão com internet e ter bateria no dispositivo.
 
 **Fluxo Principal:** Este caso de uso se inicia quando o usuário utiliza o símbolo de um emoticon.
 .
 > - **1.** - O usuário faz a opção de enviar um sticker ou um emoticon.
-> - **2.** -  É carregado uma lista com os strickers ou emoticons.
+> - **2.** - É carregado uma lista com os strickers ou emoticons.
 > - **3.** - O usuário escolhe o sticker ou emoticon.
 > - **4.** - O usuário envia o sticker ou emoticon.
 > - **5.** - O caso de uso é encerrado.
@@ -447,7 +447,7 @@
 
 **Descrição:** Este caso de uso permite ao usuário visualizar o histórico de mensagem de um chat.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
 **Pré Condições:** Existir um chat, conexão com internet e ter bateria no dispositivo.
 
