@@ -13,8 +13,10 @@
 ![Chat](img/ftf/chat.png)
 
 #### Segurança
+![Segurança](img/ftf/seguranca.png)
 
 #### Perfil e Privacidade
+![Perfil e Privacidade](img/ftf/perfil_e_privacidade.png)
 
 #### Grupos
 
