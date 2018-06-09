@@ -117,7 +117,7 @@
 
 **Descrição:** Este caso de uso permite ao usuário acessar as configurações do telegram.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
 **Pré Condições:** Ter uma conta no telegram.
 
@@ -135,7 +135,7 @@
 
 **Descrição:** Este caso de uso permite ao usuário gerenciar configurações de perfil.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
 **Pré Condições:** Ter uma conta no telegram.
 
@@ -170,6 +170,26 @@
 ### [FE] O usuário escolhe um nome de usuário invalido.
 > - **1.** - A alteração não pode ser concluida.
 > - **2.** - O dado não é alterado.
+
+### UC10 Gerenciar configurações gerais
+
+**Descrição:** Este caso de uso permite ao usuário gerenciar configurações gerais.
+
+**Ator principal:** Usuário.
+
+**Pré Condições:** Ter uma conta no telegram.
+
+**Fluxo Principal:** Este caso de uso se inicia quando o usuário acessa configurações.
+> - **1.** - Uma lista com os tipos de configurações é aberta.
+> - **2.** - O usuário seleciona a configuração que deseja gerenciar.
+> - **3.** - É aberto uma tela especifica para cada tipo de configuração.
+> - **4.** - A configuração é gerenciada.
+> - **5.** - O caso de uso é encerrado.
+
+**Fluxo alternativo:** Não há fluxo alternativo.
+
+**Fluxo de Exceção:** Não há fluxo exceção.
+
 
 ## Especificações de casos de uso abrir chat:
 
