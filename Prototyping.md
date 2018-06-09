@@ -5,6 +5,21 @@
 |28/03/18|Confecção do protótipo|Cleber, Hiroshi|
 |08/06/18|Adicionando o protótipo à Wiki|Cleber|
 ___
+## Introdução
+
+Para o desenvolvimento do protótipo utilizamos os artefatos anteriores para levantar as funcionalidades demonstradas no protótipo. Também foi utizada a opinião dos usuários do Telegram postadas no 'reddit' para levantar funcionalidades.
+
+#### Funcionalidades encontradas:
+
+| Proposta | Sugerido por | Pesquisado por | Status | Link |
+|----------|--------------|----------------|--------|------|
+| Exportar mensagens | CurlyHairedKid | Hiroshi | Protótipo feito | https://www.reddit.com/r/ideasfortelegram/comments/3slqlj/message_exportbackup/ |
+| Seção diferente para canal e grupo | Auken | Cleber | Protótipo feito | https://www.reddit.com/r/ideasfortelegram/comments/80cms7/different_sections_for_chats_and_channels/ |
+| Marcar mensagem como não lida | raisondecalcul | Hiroshi | Protótipo feito | https://www.reddit.com/r/ideasfortelegram/comments/55x0fk/mark_as_unread_feature/ |
+| Votar no administrador do grupo | Cleber | Cleber | Protótipo feito | |
+| Definir papel de parede | trakmiro/dKatsuro | Hiroshi | Protótipo feito | https://www.reddit.com/r/ideasfortelegram/comments/6lmv9z/allow_different_chat_backgrounds_for_each/ |
+| Organizar stickers | Guilherme/Felipe | | Em andamento | |
+
 ## protótipo
 ____________
 ### Tela inicial do aplicativo
