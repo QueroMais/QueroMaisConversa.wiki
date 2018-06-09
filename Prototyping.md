@@ -7,7 +7,7 @@
 ___
 ## Introdução
 
-Para o desenvolvimento do protótipo utilizamos os artefatos anteriores para levantar as funcionalidades demonstradas no protótipo. Também foi utizada a opinião dos usuários do Telegram postadas no 'reddit' para levantar funcionalidades.
+Para o desenvolvimento do protótipo utilizamos os artefatos anteriores para levantar as funcionalidades demonstradas. Também foi utizada a opinião dos usuários do Telegram postadas no 'reddit' para levantar funcionalidades.
 
 #### Funcionalidades encontradas:
 
