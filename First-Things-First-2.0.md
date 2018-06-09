@@ -8,3 +8,15 @@
 #### Principal
 
 ![FTF2](img/ftf/ftf2.png)
+
+#### Chat
+
+#### Segurança
+
+#### Perfil e Privacidade
+
+#### Grupos
+
+#### Nuvem
+
+#### API
