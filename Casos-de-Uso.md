@@ -37,16 +37,16 @@
 > - **4.** - É carregado o histórico de conversas do usuário.
 > - **5.** - O caso de uso é encerrado.  
 
-**Fluxo Alternativo:** 
-  
+**Fluxo Alternativo:**
+
 ##### [FA01] O usuário não possui conta no telegram:
 > - **1.** - O usuário se identifica com seu número de celular.
 > - **2.** - Uma mensagem é enviada para esse número.
 > - **3.** - O usuário escreve o conteúdo da mensagem que é validada pelo sistema.[FE01].
 > - **4.** - É solicitado a criação do perfil do usuário
-> - **5.** - O caso de uso é encerrado	
+> - **5.** - O caso de uso é encerrado
 
-**Fluxo de Exceção:** 
+**Fluxo de Exceção:**
 
 ##### FE01 - A mensagem está incorreta.
 > - **1.** - O sistema exibe uma mensagem de erro.
@@ -113,6 +113,29 @@
 
 <br></br>
 
+## UC04: Convidar amigos
+
+**Descrição:** Este caso de uso permite ao usuário convidar um contato do seu celular para utilizar o telegram.
+
+**Ator principal:** Usuário
+
+**Pré Condições:** Conexão com a internet, estar utilizando a versão do telegram para celular e possuir contatos no celular.
+
+**Fluxo Principal:** Este fluxo se inicia quando o usuário utiliza o botão no canto superior esquerdo referente a uma lista de opções, e nessa lista seleciona a opção 'Convidar Amigos'.
+> - **1.** - Uma lista com todos os contatos do usuário que não possuem cadastro no telegram.[FA05]
+> - **2.** - O usuário seleciona os contatos que ele deseja convidar e confirma.
+> - **3.** - O usuário é redirecionado o aplicativo de mensagem padrão do seu celular.
+> - **4.** - O caso de uso é encerrado.
+
+**Fluxo alternativo:**
+##### [FA05] O usuário compartilha em suas redes sociais:
+> - **1.** - O usuário seleciona a opção 'Compartilhar Telegram...'
+> - **2.** - O usuário seleciona a rede social e é redirecionado para ela.
+> - **3.** - O caso de uso é encerrado
+
+**Fluxo de Exceção:** Não há fluxo de exceção.
+
+
 ### UC08 Acessar configurações
 
 **Descrição:** Este caso de uso permite ao usuário acessar as configurações do telegram.
@@ -142,19 +165,19 @@
 **Pré Condições:** Conexão com a internet, existir um chat para ser aberto.
 
 **Fluxo Principal:**  Este caso de uso inicia quando o usuário abre um chat no histórico de conversas.
-> - **1.** - 1- O usuário seleciona o chat no histórico.[FE]
+> - **1.** - O usuário seleciona o chat no histórico.[FE]
 > - **2.** - O chat é aberto.
-> - **3.** -  O caso de uso é encerrado. 
+> - **3.** -  O caso de uso é encerrado.
 
-**Fluxo Alternativo:** 
-  
+**Fluxo Alternativo:**
+
 ##### [FA] O usuário abre um chat pela lista de contatos:
 > - **1.** - O usuário abre a lista de contatos.[FE].
 > - **2.** - O usuário seleciona o contato.
 > - **3.** - O chat é aberto.
 > - **4.** -  O caso de uso é encerrado.
 
-**Fluxo de Exceção:** 
+**Fluxo de Exceção:**
 
 ##### FE - O usuário não possui um contato.
 > - **1.** - O sistema abre uma lista vazia.
@@ -180,8 +203,8 @@
 > - **5.** - O usuário envia o texto.
 > - **6.** - O caso de uso é encerrado.
 
-**Fluxo Alternativo:** 
-  
+**Fluxo Alternativo:**
+
 ##### [FA] O usuário envia uma mensagem copiada:
 > - **1.** - O usuário clica na caixa de texto.
 > - **2.** - O usuário pressiona a caixa de texto.
@@ -190,7 +213,7 @@
 > - **5.** - O usuário envia o texto.
 > - **6.** - O caso de uso é encerrado.
 
-**Fluxo de Exceção:** 
+**Fluxo de Exceção:**
 
 ##### FE - O usuário não possui mensagens copiadas.
 > - **1.** -  A área de transferência está vazia.
@@ -211,15 +234,15 @@
 > - **3.** - O usuário envia a localização.
 > - **4.** -  O caso de uso é encerrado.
 
-**Fluxo Alternativo:** 
-  
+**Fluxo Alternativo:**
+
 ##### [FA] O usuário envia a localização em tempo real:
 > - **1.** - O usuário aperta o botão da localização.
 > - **2.** - A localização atual é carregada[FE]
 > - **3.** - O usuário envia a localização em tempo real.
 > - **4.** - O caso de uso é encerrado.
 
-**Fluxo de Exceção:** 
+**Fluxo de Exceção:**
 
 ##### FE - O dispositivo não possui acesso aos mapas..
 > - **1.** -  O mapa não é carregado.
@@ -241,7 +264,7 @@
 > - **4.** - O áudio é enviado.
 > - **5.** - O caso de uso é encerrado.
 
-**Fluxo de Exceção:** 
+**Fluxo de Exceção:**
 
 ##### FE - O usuário cancela o áudio.
 > - **1.** -  O usuário arrasta o microfone para á esquerda.
@@ -270,7 +293,7 @@
 > - **2.** - O usuário pode editar a foto..
 > - **3.** - O usuário envia a foto.
 > - **4.** - O caso de uso é encerrado.
-**Fluxo de Exceção:** 
+**Fluxo de Exceção:**
 
 ##### FE - A foto tirada não agradou o usuário.
 > - **1.** - O usuário volta para a câmera, a foto é excluída e uma nova foto é tirada.
@@ -334,7 +357,7 @@
 > - **3.** - O usuário envia o video.
 > - **4.** - O caso de uso é encerrado.
 
-**Fluxo de Exceção:** 
+**Fluxo de Exceção:**
 
 ##### FE - O video gravado não agradou o usuário.
 > - **1.** - O usuário volta para a câmera, o video é excluída e um novo video é gravado.
