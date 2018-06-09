@@ -26,7 +26,7 @@
 
 **Descrição:** Este caso de uso permite o usuário acessar sua conta através de um login.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
 **Pré Condições:** Conexão com a internet.
 
@@ -59,9 +59,9 @@
 
 **Descrição:** Este caso de uso permite o usuário o acesso aos contatos existentes no seu celular pelo aplicativo do telegram.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
-**Pré condições:** Existir contatos na memória do celular
+**Pré condições:** Existir contatos na memória do celular.
 
 **Fluxo Principal:** Este caso de uso se inicia quando o usuário utiliza a opção “contatos” no menu.
 
@@ -88,7 +88,7 @@
 
 **Descrição:** Este caso de uso permite ao usuário visualizar uma lista com o histórico de chamadas realizadas no aplicativo.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
 **Pré Condições:** Conexão com a internet, existir um chat para ser aberto.
 
@@ -140,7 +140,7 @@
 
 **Descrição:** Este caso de uso permite ao usuário acessar as configurações do telegram.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
 **Pré Condições:** Ter uma conta no telegram.
 
@@ -152,6 +152,67 @@
 
 **Fluxo de Exceção:** Não há fluxo de exceção.
 
+<br></br>
+
+### UC09 Gerenciar configurações de perfil
+
+**Descrição:** Este caso de uso permite ao usuário gerenciar configurações de perfil.
+
+**Ator principal:** Usuário.
+
+**Pré Condições:** Ter uma conta no telegram.
+
+**Fluxo Principal:** Este caso de uso se inicia quando o usuário acessa as configurações de info.
+> - **1.** - Uma lista com as infos é aberta.
+> - **2.** - O usuário seleciona o dado que deseja gerenciar.
+> - **3.** - É aberto uma tela especifica para cada tipo de dado.[FA],[FA],[FA]
+> - **4.** - O dado é alterado.
+> - **5.** - O caso de uso é encerrado.
+
+**Fluxo alternativo:**
+### [FA] O usuário deseja atualizar o número de telefone.
+> - **1.** - Uma tela de confirmação é aberta.
+> - **2.** - O confirma a alteração.[FE]
+> - **3.** - Todos os dados são movidos para o novo número.
+
+### [FA] O usuário deseja atualizar o nome de usuário.
+> - **1.** - Uma caixa de texto é aberta para que o nome de usuário seja editado.
+> - **2.** - O usuário confirma a alteração.[FE]
+
+### [FA] O usuário deseja atualizar sua bio.
+> - **1.** - Uma caixa de texto é aberta para que o nome de usuário seja editado.
+> - **2.** - O usuário confirma a alteração.
+
+**Fluxo de Exceção:**
+
+### [FE] O usuário cancela a alteração de número.
+> - **1.** - O cancela a alteração.
+> - **2.** - O dado não é alterado.
+> - **3.** - O caso de uso é encerrado.
+
+### [FE] O usuário escolhe um nome de usuário invalido.
+> - **1.** - A alteração não pode ser concluida.
+> - **2.** - O dado não é alterado.
+
+### UC10 Gerenciar configurações gerais
+
+**Descrição:** Este caso de uso permite ao usuário gerenciar configurações gerais.
+
+**Ator principal:** Usuário.
+
+**Pré Condições:** Ter uma conta no telegram.
+
+**Fluxo Principal:** Este caso de uso se inicia quando o usuário acessa configurações.
+> - **1.** - Uma lista com os tipos de configurações é aberta.
+> - **2.** - O usuário seleciona a configuração que deseja gerenciar.
+> - **3.** - É aberto uma tela especifica para cada tipo de configuração.
+> - **4.** - A configuração é gerenciada.
+> - **5.** - O caso de uso é encerrado.
+
+**Fluxo alternativo:** Não há fluxo alternativo.
+
+**Fluxo de Exceção:** Não há fluxo exceção.
+
 
 ## Especificações de casos de uso abrir chat:
 
@@ -160,7 +221,7 @@
 
 **Descrição:** Este caso de uso permite o usuário acessar acessar um chat privado ou de grupo.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
 **Pré Condições:** Conexão com a internet, existir um chat para ser aberto.
 
@@ -175,7 +236,7 @@
 > - **1.** - O usuário abre a lista de contatos.[FE].
 > - **2.** - O usuário seleciona o contato.
 > - **3.** - O chat é aberto.
-> - **4.** -  O caso de uso é encerrado.
+> - **4.** - O caso de uso é encerrado.
 
 **Fluxo de Exceção:**
 
@@ -191,7 +252,7 @@
 
 **Descrição:** Este caso de uso permite o usuário enviar uma mensagem de texto em um chat.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
 **Pré Condições:** Existir um chat, Conexão com internet e ter bateria no dispositivo.
 
@@ -224,7 +285,7 @@
 
 **Descrição:** Este caso de uso permite ao usuário enviar uma localização.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
 **Pré Condições:** Existir um chat, Conexão com internet e ter bateria no dispositivo.
 
@@ -253,7 +314,7 @@
 
 **Descrição:** Este caso de uso permite ao usuário enviar uma mensagem de voz.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
 **Pré Condições:** Existir um chat, existir um microfone , conexão com internet e ter bateria no dispositivo.
 
@@ -276,7 +337,7 @@
 
 **Descrição:** Este caso de uso permite ao usuário enviar uma imagem.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
 **Pré Condições:** Existir um chat, conexão com internet e ter bateria no dispositivo.
 
@@ -293,6 +354,7 @@
 > - **2.** - O usuário pode editar a foto..
 > - **3.** - O usuário envia a foto.
 > - **4.** - O caso de uso é encerrado.
+
 **Fluxo de Exceção:**
 
 ##### FE - A foto tirada não agradou o usuário.
@@ -305,7 +367,7 @@
 
 **Descrição:** Este caso de uso permite ao usuário compartilhar um contato.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
 **Pré Condições:**  Existir um chat, existir um contato, conexão com internet e ter bateria no dispositivo.
 
@@ -322,7 +384,7 @@
 
 **Descrição:** Este caso de uso permite ao usuário enviar uma música.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
 **Pré Condições:**  Existir um chat, existir uma música, conexão com internet e ter bateria no dispositivo.
 
@@ -339,7 +401,7 @@
 
 **Descrição:** Este caso de uso permite ao usuário enviar um video.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
 **Pré Condições:** Existir um chat, conexão com internet e ter bateria no dispositivo.
 
@@ -368,7 +430,7 @@
 ### UC: Enviar arquivo
 **Descrição:** Este caso de uso permite ao usuário enviar um arquivo.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
 **Pré Condições:** Existir um chat, existir um arquivo, conexão com internet e ter bateria no dispositivo.
 
@@ -384,14 +446,14 @@
 
 **Descrição:** Este caso de uso permite ao usuário enviar um sticker ou emoticon.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
 **Pré Condições:** Existir um chat, conexão com internet e ter bateria no dispositivo.
 
 **Fluxo Principal:** Este caso de uso se inicia quando o usuário utiliza o símbolo de um emoticon.
 .
 > - **1.** - O usuário faz a opção de enviar um sticker ou um emoticon.
-> - **2.** -  É carregado uma lista com os strickers ou emoticons.
+> - **2.** - É carregado uma lista com os strickers ou emoticons.
 > - **3.** - O usuário escolhe o sticker ou emoticon.
 > - **4.** - O usuário envia o sticker ou emoticon.
 > - **5.** - O caso de uso é encerrado.
@@ -409,7 +471,7 @@
 
 **Descrição:** Este caso de uso permite ao usuário visualizar o histórico de mensagem de um chat.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
 **Pré Condições:** Existir um chat, conexão com internet e ter bateria no dispositivo.
 
