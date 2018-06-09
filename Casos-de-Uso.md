@@ -26,7 +26,7 @@
 
 **Descrição:** Este caso de uso permite o usuário acessar sua conta através de um login.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
 **Pré Condições:** Conexão com a internet.
 
@@ -43,8 +43,8 @@
 > - **1.** - O usuário se identifica com seu número de celular.
 > - **2.** - Uma mensagem é enviada para esse número.
 > - **3.** - O usuário escreve o conteúdo da mensagem que é validada pelo sistema.[FE01].
-> - **4.** - É solicitado a criação do perfil do usuário
-> - **5.** - O caso de uso é encerrado	
+> - **4.** - É solicitado a criação do perfil do usuário.
+> - **5.** - O caso de uso é encerrado.	
 
 **Fluxo de Exceção:** 
 
@@ -59,9 +59,9 @@
 
 **Descrição:** Este caso de uso permite o usuário o acesso aos contatos existentes no seu celular pelo aplicativo do telegram.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
-**Pré condições:** Existir contatos na memória do celular
+**Pré condições:** Existir contatos na memória do celular.
 
 **Fluxo Principal:** Este caso de uso se inicia quando o usuário utiliza a opção “contatos” no menu.
 
@@ -88,7 +88,7 @@
 
 **Descrição:** Este caso de uso permite ao usuário visualizar uma lista com o histórico de chamadas realizadas no aplicativo.
 
-**Ator principal:** Usuário
+**Ator principal:** Usuário.
 
 **Pré Condições:** Conexão com a internet, existir um chat para ser aberto.
 
@@ -129,6 +129,47 @@
 
 **Fluxo de Exceção:** Não há fluxo de exceção.
 
+<br></br>
+
+### UC09 Gerenciar configurações de perfil
+
+**Descrição:** Este caso de uso permite ao usuário gerenciar configurações de perfil.
+
+**Ator principal:** Usuário
+
+**Pré Condições:** Ter uma conta no telegram.
+
+**Fluxo Principal:** Este caso de uso se inicia quando o usuário acessa as configurações de info.
+> - **1.** - Uma lista com as infos é aberta.
+> - **2.** - O usuário seleciona o dado que deseja gerenciar.
+> - **3.** - É aberto uma tela especifica para cada tipo de dado.[FA],[FA],[FA]
+> - **4.** - O dado é alterado.
+> - **5.** - O caso de uso é encerrado.
+
+**Fluxo alternativo:**
+### [FA] O usuário deseja atualizar o número de telefone.
+> - **1.** - Uma tela de confirmação é aberta.
+> - **2.** - O confirma a alteração.[FE]
+> - **3.** - Todos os dados são movidos para o novo número.
+
+### [FA] O usuário deseja atualizar o nome de usuário.
+> - **1.** - Uma caixa de texto é aberta para que o nome de usuário seja editado.
+> - **2.** - O usuário confirma a alteração.[FE]
+
+### [FA] O usuário deseja atualizar sua bio.
+> - **1.** - Uma caixa de texto é aberta para que o nome de usuário seja editado.
+> - **2.** - O usuário confirma a alteração.
+
+**Fluxo de Exceção:** 
+
+### [FE] O usuário cancela a alteração de número.
+> - **1.** - O cancela a alteração.
+> - **2.** - O dado não é alterado.
+> - **3.** - O caso de uso é encerrado.
+
+### [FE] O usuário escolhe um nome de usuário invalido.
+> - **1.** - A alteração não pode ser concluida.
+> - **2.** - O dado não é alterado.
 
 ## Especificações de casos de uso abrir chat:
 
