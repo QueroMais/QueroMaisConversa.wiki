@@ -1,11 +1,13 @@
-### Histórico
+## Histórico
 
 |Data|Descrição|Autor|
 |-|-|-|
+|23/05/18|Confecção do checklist|Guilherme, Cleber, Mateus, Lucas Siqueira, Lucas Marcedo|
 |08/06/18|Adicionando o checklist à Wiki|Cleber|
 ___
 
 ## Checklist
+____________
 
 | ID | Descrição | Impacto |
 |----|-----------|---------|
@@ -22,53 +24,104 @@ ___
 | 11 | O cenário é de fácil compreensão | Baixo |
 
 ## Tabela de Inspeção
+_____________________
 
 ![Tabela de Inspeção](img/checklist/tabela_inspecao.png)
 
+## Inspeções de Casos de Uso
+____________________________
+### Abri chat secreto
+
 ![Abrir chat secreto](img/checklist/abrir_chat_secreto.png)
+
+### Adicionar à lista negra
 
 ![Adicionar à lista negra](img/checklist/adicionar_lista_negra.png)
 
+### Adicionar um bot
+
 ![Adicionar um Bot](img/checklist/adicionar_um_bot.png)
+
+### Apagar contato
 
 ![Apagar contato](img/checklist/apagar_contato.png)
 
-![Converar com contato](img/checklist/conversar_com_contato.png)
+### Conversar com contato
+
+![Convesar com contato](img/checklist/conversar_com_contato.png)
+
+### Convidar amigos
 
 ![Convidar amigos](img/checklist/convidar_amigos.png)
 
+### Convidar para o grupo via link
+
 ![Convidar via link](img/checklist/convidar_via_link.png)
+
+### Criar canal
 
 ![Criar canal](img/checklist/criar_canal.png)
 
+### Criar grupo
+
 ![Criar grupo](img/checklist/criar_grupo.png)
+
+### Criar supergrupo
 
 ![Criar supergrupo](img/checklist/criar_supergrupo.png)
 
+### Criar um bot
+
 ![Criar Bot](img/checklist/criar_um_bot.png)
+
+### Definir papel de parede
 
 ![Definir papel de parede](img/checklist/definir_papel_parede.png)
 
+### Enviar arquivo
+
 ![Enviar arquivo](img/checklist/enviar_arquivo.png)
+
+### Enviar audio
 
 ![Enviar audio](img/checklist/enviar_audio.png)
 
+### Enviar sticker
+
 ![Enviar sticker](img/checklist/enviar_sticker.png)
+
+### Fixar mensagem
 
 ![Fixar mensagem](img/checklist/fixar_mensagem.png)
 
+### Ligar para um contato
+
 ![Ligar para um contato](img/checklist/ligar_para_contato.png)
+
+### Limpar histórico de mensagens
 
 ![Limpar histórico de mensagens](img/checklist/limpar_historico_de_mensagens.png)
 
+### Notificações
+
 ![Notificações](img/checklist/notificacoes.png)
+
+### Realizar chamada de vídeo com um contato
 
 ![Realizar chamada de video](img/checklist/realizar_chamada_video.png)
 
+### Sair de grupo, supergrupo ou canal
+
 ![Sair de grupo, supergrupo, canal](img/checklist/sair_grupo_supergrupo_canal.png)
+
+### Selecionar timer de autodestruição de mensagens em um chat secreto
 
 ![Selecionar timer de autodestruição](img/checklist/selecionar_timer_autodestruicao.png)
 
+### Trocar foto de perfil
+
 ![Trocar foto do perfil](img/checklist/trocar_foto_perfil.png)
+
+### Validar ao logar em um novo aparelho
 
 ![Validar ao logar](img/checklist/validar_ao_logar.png)
