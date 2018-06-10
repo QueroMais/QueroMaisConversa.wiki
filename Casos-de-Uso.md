@@ -141,7 +141,7 @@
 
 **Fluxo de Exceção:** Não há fluxo de exceção.
 
-<br><br>
+<br></br>
 
 ### UC05: Utilizar armazenamento em nuvem
 
@@ -159,7 +159,7 @@
 
 **Fluxo de Exceção:** Não há fluxo de exceção.
 
-<br><br>
+<br></br>
 
 ### UC06: Visualizar chats
 
@@ -180,7 +180,7 @@
 
 **Fluxo de Exceção:** Não há fluxo de exceção.
 
-<br><br>
+<br></br>
 
 ### UC07: Acessar perguntas frequentes
 
@@ -199,7 +199,7 @@
 
 **Fluxo de Exceção:** Não há fluxo de exceção.
 
-<br><br>
+<br></br>
 
 ### UC08: Acessar configurações
 
@@ -259,6 +259,8 @@
 > - **1.** - A alteração não pode ser concluida.
 > - **2.** - O dado não é alterado.
 
+<br></br>
+
 ### UC10: Gerenciar configurações gerais
 
 **Descrição:** Este caso de uso permite ao usuário gerenciar configurações gerais.
@@ -277,6 +279,8 @@
 **Fluxo alternativo:** Não há fluxo alternativo.
 
 **Fluxo de Exceção:** Não há fluxo exceção.
+
+<br></br>
 
 ### UC11: Gerenciar configurações de mensagens
 
@@ -306,6 +310,7 @@
 
 **Fluxo de Exceção:** Não há fluxo exceção.
 
+<br></br>
 
 ### UC19 Gerenciar Chats
 
@@ -333,23 +338,6 @@
 **Fluxo de Exceção:** Não há fluxo exceção.
 
 <br><br>
-
-### UC21 Criar chat secreto
-
-**Descrição:** Esse caso de uso descreve o fluxo para criar um chat secreto
-
-**Ator principal:** Usuário.
-
-**Pré Condições:** Ter uma conta no telegram.
-
-**Fluxo Principal:** Este caso de uso se inicia quando o usuário está na tela inicial do telegram.
-> - **1.** - Seleciona opção de criar um chat secreto.
-> - **2.** - Seleciona a pessoa com quem deseja criar o chat.
-> - **3.** - O chat é criado
-> - **4.** - O caso de uso é encerrado.
-
-**Fluxo alternativo:** Não há fluxo alternativo
-**Fluxo de Exceção:** Não há fluxo exceção.
 
 ### UC20 Abrir chat
 
