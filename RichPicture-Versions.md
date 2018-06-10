@@ -2,7 +2,7 @@
 
 Um **Richpicture** é uma ferramenta eficaz para analisar problemas e expressar ideias. É um desenho de uma situação que ilustra os principais elementos e relacionamentos que precisam ser considerados na tentativa de intervir para criar alguma melhoria. Consiste em imagens, texto, símbolos e ícones, que são usados para ilustrar graficamente a situação.
 
-# Versões dos RichPictures
+## Versões dos RichPictures
 
 Versões dos RichPictures Gerais:
  + RichPictures Gerais:
