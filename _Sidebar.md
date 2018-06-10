@@ -1,7 +1,5 @@
 ![logo](img/telegram_logo.png)
 
- + [[Layout para Documentos|Layout]]
-
 #### **Pré-Rastreabilidade**
 
  + [[RichPictures|RichPicture-Versions]]
@@ -42,7 +40,7 @@
 
 + [[NFR Framework | NFR Framework]]
 
-+ [[i* Framework|i* Framework]]
++ [[i* Framework|i-Framework]]
 
 #### **Análise**
 
