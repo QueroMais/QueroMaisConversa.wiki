@@ -19,7 +19,8 @@ O House of Quality é um método utilizado utilizado para planejar  um novo prod
 <br>
 
 ### Gráfico de comparação dos competidores
-Com a HoQ contruída é possivel comparar o telegram com os seus principais competidores nos aspectos importantes para os clientes. Nesse gráfico podemos ter uma visão geral de como o Telegram.
+Com a HoQ contruída é possivel comparar o telegram com os seus principais competidores nos aspectos importantes para os clientes. Nesse gráfico podemos ter uma visão geral de como o Telegram compete nos pontos levantados pelo HoQ.
+<br>
 ![Grafico de comparação competidores](img/HoQ/graficoGeral.png)
 <br>
 <br>
