@@ -37,7 +37,7 @@
 * 2.24 [Validar ao logar em um novo aparelho](#validar)
 
 
-
+<br></br>
 
 ## Introdução
 
