@@ -244,6 +244,71 @@
 **Fluxo de Exceção:** Não há fluxo exceção.
 
 
+### UC19 Gerenciar Chats
+
+**Descrição:** Esse caso de uso permite o usuário gerenciar vários chats e conversas.
+
+**Ator principal:** Usuário.
+
+**Pré Condições:** Ter uma conta no telegram.
+
+**Fluxo Principal:** Este caso de uso se inicia quando o usuário está na tela inicial do telegram.
+> - **1.** - Uma lista de chats é mostrada.
+> - **2.** - O usuário pode organizar o chat[FA],[FA].
+> - **3.** - O caso de uso é encerrado.
+
+**Fluxo alternativo:**
+###### [FA] O deseja criar um chat.
+> - **1.** - Seleciona o botão de opções.
+> - **2.** - Clica para iniciar o chat.
+
+##### [FA] O usuário deseja mutar o chat
+> - **1.** - O usuário seleciona o chat.
+> - **2.** - clica na opção de silenciar
+> - **3.** - Escolhe o período
+
+**Fluxo de Exceção:** Não há fluxo exceção.
+
+
+### UC21 Criar chat secreto
+
+**Descrição:** Esse caso de uso descreve o fluxo para criar um chat secreto
+
+**Ator principal:** Usuário.
+
+**Pré Condições:** Ter uma conta no telegram.
+
+**Fluxo Principal:** Este caso de uso se inicia quando o usuário está na tela inicial do telegram.
+> - **1.** - Seleciona opção de criar um chat secreto.
+> - **2.** - Seleciona a pessoa com quem deseja criar o chat.
+> - **3.** - O chat é criado
+> - **4.** - O caso de uso é encerrado.
+
+**Fluxo alternativo:** Não há fluxo alternativo
+**Fluxo de Exceção:** Não há fluxo exceção.
+
+### UC20 Abrir chat
+
+**Descrição:** Esse caso de uso descreve o fluxo para abrir um chat.
+
+**Ator principal:** Usuário.
+
+**Pré Condições:** Ter uma conta no telegram.
+
+**Fluxo Principal:** Este caso de uso se inicia quando o usuário está na tela inicial do telegram.
+> - **1.** - Clica na caixa de algum chat [FA].
+> - **2.** - O chat é aberto.
+> - **3.** - O caso de uso é encerrado.
+
+**Fluxo alternativo:**
+###### [FA] Clicar na notificação do chat.
+> - **1.** - A notificação aparece para o usuário.
+> - **2.** - Clica para abrir o chat.
+
+**Fluxo de Exceção:** Não há fluxo exceção.
+
+
+
 ### UC22: Criar Grupo
 
 **Descrição:** Este caso de uso permite ao usuário criar um grupo.
@@ -582,4 +647,3 @@
 > - **2.** - O caso de uso é encerrado.
 
 **Condições posteriores:** O histórico pode ser lido.
-
