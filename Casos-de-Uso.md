@@ -312,7 +312,7 @@
 
 <br></br>
 
-### UC19 Gerenciar Chats
+### UC19: Gerenciar Chats
 
 **Descrição:** Esse caso de uso permite o usuário gerenciar vários chats e conversas.
 
@@ -339,7 +339,7 @@
 
 <br><br>
 
-### UC20 Abrir chat
+### UC20: Abrir chat
 
 **Descrição:** Esse caso de uso descreve o fluxo para abrir um chat.
 
@@ -361,7 +361,7 @@
 
 <br></br>
 
-### UC21 Criar chat secreto
+### UC21: Criar chat secreto
 
 **Descrição:** Esse caso de uso descreve o fluxo para criar um chat secreto
 
@@ -452,10 +452,10 @@
 
 <br><br>
 
+
 ## Especificações de casos de uso abrir chat:
 
-
-### UC: Abrir chat
+### UC28: Abrir chat
 
 **Descrição:** Este caso de uso permite o usuário acessar acessar um chat privado ou de grupo.
 
@@ -486,7 +486,7 @@
 
 **Condições posteriores:** Condições posteriores: O usuário pode enviar e ler mensagens.
 
-### UC: Enviar mensagem de texto
+### UC29: Enviar mensagem de texto
 
 **Descrição:** Este caso de uso permite o usuário enviar uma mensagem de texto em um chat.
 
@@ -519,7 +519,7 @@
 
 **Condições posteriores:** Condições posteriores: A mensagem é enviada.
 
-### UC: Enviar localização
+### UC30: Enviar localização
 
 **Descrição:** Este caso de uso permite ao usuário enviar uma localização.
 
@@ -548,7 +548,7 @@
 
 **Condições posteriores:** A localização é enviada.
 
-### UC: Enviar audio
+### UC31: Enviar audio
 
 **Descrição:** Este caso de uso permite ao usuário enviar uma mensagem de voz.
 
@@ -571,7 +571,7 @@
 
 **Condições posteriores:** O áudio é enviado.
 
-### UC: Enviar Imagem
+### UC32: Enviar Imagem
 
 **Descrição:** Este caso de uso permite ao usuário enviar uma imagem.
 
@@ -601,7 +601,7 @@
 
 **Condições posteriores:** A foto é enviada.
 
-### UC: Compartilhar contato
+### UC33: Compartilhar contato
 
 **Descrição:** Este caso de uso permite ao usuário compartilhar um contato.
 
@@ -618,7 +618,7 @@
 
 **Condições posteriores:** O contato é enviado.
 
-### UC: Enviar música
+### UC34: Enviar música
 
 **Descrição:** Este caso de uso permite ao usuário enviar uma música.
 
@@ -635,7 +635,7 @@
 
 **Condições posteriores:** O contato é enviado.
 
-### UC: Enviar Video
+### UC35: Enviar Video
 
 **Descrição:** Este caso de uso permite ao usuário enviar um video.
 
@@ -665,7 +665,7 @@
 
 **Condições posteriores:** O vídeo é enviado.
 
-### UC: Enviar arquivo
+### UC36: Enviar arquivo
 **Descrição:** Este caso de uso permite ao usuário enviar um arquivo.
 
 **Ator principal:** Usuário.
@@ -680,7 +680,7 @@
 
 **Condições posteriores:** O arquivo é enviado.
 
-### UC: Stickers e emoticons
+### UC37: Stickers e emoticons
 
 **Descrição:** Este caso de uso permite ao usuário enviar um sticker ou emoticon.
 
@@ -705,7 +705,7 @@
 
 **Condições posteriores:** O sticker ou emoticon é enviado.
 
-### UC: Visualizar mensagens
+### UC38: Visualizar mensagens
 
 **Descrição:** Este caso de uso permite ao usuário visualizar o histórico de mensagem de um chat.
 
