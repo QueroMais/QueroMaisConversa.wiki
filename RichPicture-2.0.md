@@ -8,6 +8,6 @@ Data|Descrição|Autor
 04/04/18|Retirada dos RichPictures de Personas|Guilherme
  ___
 
-### Visão da aplicação
+### Visão geral da aplicação
 
 ![Version 2.0](img/richpicture_version/richpicture_2.0.jpg)
