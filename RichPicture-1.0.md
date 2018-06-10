@@ -13,4 +13,6 @@ ___
 
 ### Visão da aplicação
 
+Primeira versão feita por todos os membros do grupo com o intuito de mostrar uma visão geral da aplicação do telegram.
+
 ![Version 1.0](img/richpicture_version/richpicture_1.0.png)

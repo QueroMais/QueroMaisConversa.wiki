@@ -330,23 +330,7 @@
 
 **Fluxo de Exceção:** Não há fluxo exceção.
 
-
-### UC21 Criar chat secreto
-
-**Descrição:** Esse caso de uso descreve o fluxo para criar um chat secreto
-
-**Ator principal:** Usuário.
-
-**Pré Condições:** Ter uma conta no telegram.
-
-**Fluxo Principal:** Este caso de uso se inicia quando o usuário está na tela inicial do telegram.
-> - **1.** - Seleciona opção de criar um chat secreto.
-> - **2.** - Seleciona a pessoa com quem deseja criar o chat.
-> - **3.** - O chat é criado
-> - **4.** - O caso de uso é encerrado.
-
-**Fluxo alternativo:** Não há fluxo alternativo
-**Fluxo de Exceção:** Não há fluxo exceção.
+<br><br>
 
 ### UC20 Abrir chat
 
@@ -368,7 +352,22 @@
 
 **Fluxo de Exceção:** Não há fluxo exceção.
 
+### UC21 Criar chat secreto
 
+**Descrição:** Esse caso de uso descreve o fluxo para criar um chat secreto
+
+**Ator principal:** Usuário.
+
+**Pré Condições:** Ter uma conta no telegram.
+
+**Fluxo Principal:** Este caso de uso se inicia quando o usuário está na tela inicial do telegram.
+> - **1.** - Seleciona opção de criar um chat secreto.
+> - **2.** - Seleciona a pessoa com quem deseja criar o chat.
+> - **3.** - O chat é criado
+> - **4.** - O caso de uso é encerrado.
+
+**Fluxo alternativo:** Não há fluxo alternativo
+**Fluxo de Exceção:** Não há fluxo exceção.
 
 ### UC22: Criar Grupo
 
