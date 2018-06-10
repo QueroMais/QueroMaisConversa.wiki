@@ -9,4 +9,4 @@ ___
 
 RichPicture sobre o Chat Secreto do Telegram.
 
-![Chat Secreto](img/richpicture_version/richpicture_chat_secreto.png)
+![Chat Secreto](img/richpicture_version/richpicture_chat_privado.png)
