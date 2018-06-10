@@ -45,6 +45,7 @@
 #### **Análise**
 
 + [[Checklist | Checklist]]
++ [[Abordagem AD-HOC | ad-hoc]]
 
 #### **Pós-Rastreabilidade**
 
