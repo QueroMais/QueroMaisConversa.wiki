@@ -64,6 +64,8 @@ ___
  
  + [[04/05|Ponto-de-Controle-5]]
 
+ + [[11/05|Ponto-de-Controle-6]]
+
  + [[06/06|Ponto-de-Controle-final]]
 
 #### **Metodologia**
