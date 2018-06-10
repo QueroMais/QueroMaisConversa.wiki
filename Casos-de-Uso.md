@@ -6,6 +6,8 @@
 |18/04/18|Desenvolvimento do documento | Cleber Júnior, Lucas Siqueira, Lucas Pereira|
 |09/06/18|Adicionando UC08, UC09, UC10, UC11 á especificação de casos de uso do diagrama geral|Lucas Siqueira
 |09/06/18|Casos de uso UC22, UC23 e UC24 adicionados|Mateus Nóbrega|
+|09/06/18|Casos de uso UC04 adicionado|Cleber|
+|09/06/18|Casos de uso UC05, UC06 e UC07 adicionados|Cleber|
 
 <br></br>
 
@@ -131,14 +133,73 @@
 
 **Fluxo alternativo:**
 ##### [FA05] O usuário compartilha em suas redes sociais:
-> - **1.** - O usuário seleciona a opção 'Compartilhar Telegram...'
+> - **1.** - O usuário seleciona a opção 'Compartilhar Telegram...'.
 > - **2.** - O usuário seleciona a rede social e é redirecionado para ela.
-> - **3.** - O caso de uso é encerrado
+> - **3.** - O caso de uso é encerrado.
 
 **Fluxo de Exceção:** Não há fluxo de exceção.
 
+<br><br>
 
-### UC08 Acessar configurações
+### UC05: Utilizar armazenamento em nuvem
+
+**Descrição:** Este caso de uso permite ao usuário armazenar dados na nuvem.
+
+**Ator principal:** Usuário, sistema.
+
+**Pré Condições:** Conexão com a internet, estar logado em uma conta do telegram.
+
+**Fluxo Principal:** Este fluxo se inicia quando o usuário cria ou atualiza um dado ou envia um dado.
+> - **1.** - O sistema salva esse dado na nuvem do telegram.
+> - **2.** - O caso de uso é encerrado.
+
+**Fluxo alternativo:** Não há fluxo alternativo.
+
+**Fluxo de Exceção:** Não há fluxo de exceção.
+
+<br><br>
+
+### UC06: Visualizar chats
+
+**Descrição:** Este caso permite ao usuário visualizar seus chats abertos.
+
+**Ator principal:** Usuário.
+
+**Pré Condições:** Estar logado em uma conta do telegram.
+
+**Fluxo Principal:** Este caso se inicia quando o usuário abre o aplicativo do telegram.
+> - **1.** - Uma lista com todos os chats do usuário é aberta contendo o nome dos chats, uma foto de cada chat e a última mensagem enviada no chat.
+> - **2.** - O caso a de uso é encerrado.
+
+**Fluxo alternativo:**
+###### [FA06] Este caso de uso se inicia quando o usuário faz login no aplicativo do telegram.
+> - **1.** - Uma lista com todos os chats do usuário é aberta contendo o nome dos chats, uma foto de cada chat e a última mensagem enviada no chat.
+> - **2.** - O caso a de uso é encerrado.
+
+**Fluxo de Exceção:** Não há fluxo de exceção.
+
+<br><br>
+
+### UC07: Acessar perguntas frequentes
+
+**Descrição:** Este caso de uso permite ao usuário acessar as perguntas frequentes sobre o telegram.
+
+**Ator principal:** Usuário.
+
+**Pré Condições:** Conexão com a internet.
+
+**Fluxo Principal:** Este caso de uso se inicia quando o usuário uiliza o botão no canto superior esquerdo referente a uma lista de opções, e nessa lista seleciona a opção 'Perguntas Frequentes'.
+> - **1.** - Uma lista de perguntas frequentes é aberta.
+> - **2.** - O usuário seleciona uma pergunta e é redirecionado para a respectiva resposta.
+> - **3.** - O caso de uso é encerrado.
+
+**Fluxo alternativo:** Não há fluxo alternativo.
+
+**Fluxo de Exceção:** Não há fluxo de exceção.
+
+<br><br>
+
+### UC08: Acessar configurações
 
 **Descrição:** Este caso de uso permite ao usuário acessar as configurações do telegram.
 
@@ -156,7 +217,7 @@
 
 <br></br>
 
-### UC09 Gerenciar configurações de perfil
+### UC09: Gerenciar configurações de perfil
 
 **Descrição:** Este caso de uso permite ao usuário gerenciar configurações de perfil.
 
@@ -167,36 +228,36 @@
 **Fluxo Principal:** Este caso de uso se inicia quando o usuário acessa as configurações de info.
 > - **1.** - Uma lista com as infos é aberta.
 > - **2.** - O usuário seleciona o dado que deseja gerenciar.
-> - **3.** - É aberto uma tela especifica para cada tipo de dado.[FA],[FA],[FA]
+> - **3.** - É aberto uma tela especifica para cada tipo de dado.[FA07],[FA08],[FA09]
 > - **4.** - O dado é alterado.
 > - **5.** - O caso de uso é encerrado.
 
 **Fluxo alternativo:**
-###### [FA] O usuário deseja atualizar o número de telefone.
+###### [FA07] O usuário deseja atualizar o número de telefone.
 > - **1.** - Uma tela de confirmação é aberta.
-> - **2.** - O confirma a alteração.[FE]
+> - **2.** - O confirma a alteração.[FE04]
 > - **3.** - Todos os dados são movidos para o novo número.
 
-###### [FA] O usuário deseja atualizar o nome de usuário.
+###### [FA08] O usuário deseja atualizar o nome de usuário.
 > - **1.** - Uma caixa de texto é aberta para que o nome de usuário seja editado.
-> - **2.** - O usuário confirma a alteração.[FE]
+> - **2.** - O usuário confirma a alteração.[FE05]
 
-###### [FA] O usuário deseja atualizar sua bio.
+###### [FA09] O usuário deseja atualizar sua bio.
 > - **1.** - Uma caixa de texto é aberta para que o nome de usuário seja editado.
 > - **2.** - O usuário confirma a alteração.
 
 **Fluxo de Exceção:**
 
-###### [FE] O usuário cancela a alteração de número.
+###### [FE04] O usuário cancela a alteração de número.
 > - **1.** - O cancela a alteração.
 > - **2.** - O dado não é alterado.
 > - **3.** - O caso de uso é encerrado.
 
-###### [FE] O usuário escolhe um nome de usuário invalido.
+###### [FE05] O usuário escolhe um nome de usuário invalido.
 > - **1.** - A alteração não pode ser concluida.
 > - **2.** - O dado não é alterado.
 
-### UC10 Gerenciar configurações gerais
+### UC10: Gerenciar configurações gerais
 
 **Descrição:** Este caso de uso permite ao usuário gerenciar configurações gerais.
 
@@ -215,7 +276,7 @@
 
 **Fluxo de Exceção:** Não há fluxo exceção.
 
-### UC11 Gerenciar configurações de mensagens
+### UC11: Gerenciar configurações de mensagens
 
 **Descrição:** Este caso de uso permite ao usuário gerenciar configurações de mensagens.
 
@@ -225,17 +286,17 @@
 
 **Fluxo Principal:** Este caso de uso se inicia quando o usuário acessa a parte de mensagens em configurações.
 > - **1.** - Uma lista com as opções é aberta.
-> - **2.** - Na opção que o usuário deseja gerenciar ele pode ativar ou desativa-la.[FA],[FA].
+> - **2.** - Na opção que o usuário deseja gerenciar ele pode ativar ou desativa-la.[FA10],[FA11].
 > - **3.** - A configuração é ativada/desativada.
 > - **4.** - O caso de uso é encerrado.
 
 **Fluxo alternativo:**
-###### [FA] O usuário deseja gerenciar stickers.
+###### [FA10] O usuário deseja gerenciar stickers.
 > - **1.** - Uma tela de configuração de stickers.
 > - **2.** - O usuário gerencia os stickers.
 > - **3.** - O caso de uso é encerrado.
 
-##### [FA] O usuário deseja gerenciar o tamanho do texto.
+##### [FA11] O usuário deseja gerenciar o tamanho do texto.
 > - **1.** - Uma lista com tamanhos é aberta.
 > - **2.** - O usuário escolhe o tamanho desejado entre 12 e 30.
 > - **3.** - O tamanho é alterado.
@@ -582,4 +643,3 @@
 > - **2.** - O caso de uso é encerrado.
 
 **Condições posteriores:** O histórico pode ser lido.
-
