@@ -2,7 +2,7 @@
 
 Data|Descrição|Autor
 -|-|-
-18/03/18|Fez o RichPicture|Guilherme
+28/03/18|Fez o RichPicture|Guilherme
 04/04/18|Criação da página do RichPicture|Guilherme
 
 ___

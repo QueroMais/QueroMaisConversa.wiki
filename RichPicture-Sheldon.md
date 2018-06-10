@@ -2,6 +2,7 @@
 
 Data|Descrição|Autor
 -|-|-
+21/03/18|Confecção do RichPicture da Persona Sheldon|Lucas Hiroshi, Cleber
 04/04/18|Criação da página de Persona para o Sheldon|Guilherme
 
 ___
