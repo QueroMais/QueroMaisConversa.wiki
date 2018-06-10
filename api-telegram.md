@@ -7,6 +7,6 @@ Data|Descrição|Autor
 
 ___
 
-RichPicture sobre a api do Telegram.
+### RichPicture sobre a api do Telegram.
 
 ![Api telegram](img/richpicture_version/api_telegram.png)
