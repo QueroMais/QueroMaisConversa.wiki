@@ -8,6 +8,9 @@ Data|Descrição|Autor
 09/06/18|Adicionando Introdução|Hiroshi
 <br></br>
 
+### Introdução
+O House of Quality é um método utilizado utilizado para planejar  um novo produto e coletar informações do que os clientes querem e precisam de um produto. Sendo uma das ferramentas básicas do Quality Function Deployment (QFD) originado em 1972 na Mitsubishi em sua doca de Kobe[1].
+
 ### House of Quality
 
 ![House of Quality](img/HoQ/HoQ.png)
@@ -15,12 +18,8 @@ Data|Descrição|Autor
 <br>
 <br>
 
-### Introdução
-O House of Quality é um método utilizado utilizado para planejar  um novo produto e coletar informações do que os clientes querem e precisam de um produto. Sendo uma das ferramentas básicas do Quality Function Deployment (QFD) originado em 1972 na Mitsubishi em sua doca de Kobe[1].
-
-
 ### Gráfico de comparação dos competidores
-
+Com a HoQ contruída é possivel comparar o telegram com os seus principais competidores nos aspectos importantes para os clientes. Nesse grafico podemos ter uma visão geral.
 ![Grafico de comparação competidores](img/HoQ/graficoGeral.png)
 <br>
 <br>
