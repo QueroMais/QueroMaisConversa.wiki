@@ -21,3 +21,4 @@ Versões dos RichPictures Gerais:
   + [[Chat Privado|RichPicture-Chat-Privado]]
   + [[Chat Secreto|RichPicture-Chat-Secreto]]
   + [[Novos Usuários|RichPicture-Novos-Usuarios]]
+  + [[Api do telegram|api-telegram]]
