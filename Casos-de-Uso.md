@@ -8,6 +8,8 @@
 |09/06/18|Casos de uso UC22, UC23 e UC24 adicionados|Mateus Nóbrega|
 |09/06/18|Casos de uso UC04 adicionado|Cleber|
 |09/06/18|Casos de uso UC05, UC06 e UC07 adicionados|Cleber|
+|10/06/18|Casos de uso UC19, UC20 e UC21 adicionados|Felipe Borges|
+
 
 <br></br>
 
