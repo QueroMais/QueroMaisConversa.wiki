@@ -6,6 +6,8 @@
 |09/04/18|Inserindo cenários|Cleber Júnior, Lucas Pereira|
 |11/04/18|Inserindo cenários|Cleber Júnior, Lucas Pereira|
 |23/05/18|Inserindo cenário adicionando o bot|Felipe Borges de Souza Chaves|
+|10/05/18|Sumário adicionado|Mateus Nóbrega|
+
 <br></br>
 
 ## Sumário
