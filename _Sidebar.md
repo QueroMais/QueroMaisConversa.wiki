@@ -1,7 +1,5 @@
 ![logo](img/telegram_logo.png)
 
- + [[Layout para Documentos|Layout]]
-
 #### **Pré-Rastreabilidade**
 
  + [[RichPictures|RichPicture-Versions]]
