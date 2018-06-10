@@ -42,7 +42,7 @@
 
 + [[NFR Framework | NFR Framework]]
 
-+ [[i* Framework|i* Framework]]
++ [[i* Framework|i-Framework]]
 
 #### **Análise**
 

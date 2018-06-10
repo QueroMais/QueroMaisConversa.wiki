@@ -5,6 +5,8 @@
 |17/04/18|Criação do documento |Cleber Júnior|
 |18/04/18|Desenvolvimento do documento | Cleber Júnior, Lucas Siqueira, Lucas Pereira|
 |09/06/18|Adicionando UC08, UC09, UC10, UC11 á especificação de casos de uso do diagrama geral|Lucas Siqueira
+|09/06/18|Casos de uso UC22, UC23 e UC24 adicionados|Mateus Nóbrega|
+
 <br></br>
 
 ## Diagramas
@@ -240,6 +242,73 @@
 > - **4.** - O caso de uso é encerrado.
 
 **Fluxo de Exceção:** Não há fluxo exceção.
+
+
+### UC22: Criar Grupo
+
+**Descrição:** Este caso de uso permite ao usuário criar um grupo.
+
+**Ator principal:** Usuário.
+
+**Pré Condições:** Uma conta no Telegram, conexão com a internet, ter bateria no dispositivo e um contato adicionado na aplicação.
+
+**Fluxo Principal:** Este caso de uso se inicia quando abre a aplicação.
+
+> - **1.** - O usuário escolhe a opção "Novo Grupo".
+> - **2.** - O usuário seleciona o contato.
+> - **3.** - O usuário escolhe o nome do grupo.
+> - **4.** - O usuário clica no botão de confirmar.
+> - **5.** - O caso de uso é encerrado.
+
+**Fluxo Alternativo:** Não há fluxo alternativo
+
+**Condições posteriores:** O grupo é criado.
+
+### UC23: Criar Canal
+
+**Descrição:** Este caso de uso permite ao usuário criar um canal.
+
+**Ator principal:** Usuário.
+
+**Pré Condições:** Uma conta no Telegrma, conexão com a internet e ter bateria no dispositivo.
+
+**Fluxo Principal:** Este caso de uso se inicia quando abre a aplicação.
+.
+> - **1.** - O usuário escolhe a opção "Criar Canal".
+> - **2.** - O usuário define o nome do canal.
+> - **3.** - O usuário define se o canal é público ou privado.
+> - **4.** - O usuário seleciona um contato.
+> - **5.** - O usuário clica na opção de confirmar.
+> - **6.** - O caso de uso é encerrado.
+
+**Fluxo Alternativo:**
+##### [FA] O usuário não seleciona um contato:
+> - **1.** - O canal é criado apenas com o usuário como único membro.
+##### [FA] O usuário seleciona a opção de canal público:
+> - **1.** - O usuário define um link de convite.
+> - **2.** - O caso de uso continua na etapa **4** do fluxo principal.
+
+**Condições posteriores:** O canal é criado.
+
+### UC24: Gerenciar Chat
+
+**Descrição:** Este caso de uso permite ao usuário gerenciar um chat.
+
+**Ator principal:** Usuário.
+
+**Pré Condições:** Uma conta no Telegram, conexão com a internet, ter bateria no dispositivo e ter algum chat aberto.
+
+**Fluxo Principal:** Este caso de uso se inicia quando o usuário abre um chat.
+> - **1.** - O usuário clica no botão de opções.
+> - **2.** - Uma lista com as funções do chat são abertas.
+> - **3.** - O usuário seleciona a função que deseja realizar.
+> - **4.** - É aberto uma tela especifica para cada tipo de opção.
+> - **5.** - A função é executada.
+> - **6.** - O caso de uso é encerrado.
+
+**Fluxo Alternativo:** Não há fluxo alternativo.
+
+**Condições posteriores:** O chat é gerenciado.
 
 ## Especificações de casos de uso abrir chat:
 
@@ -512,70 +581,5 @@
 > - **1.** - Aparece uma mensagem informando que não existe mensagens naquele chat.
 > - **2.** - O caso de uso é encerrado.
 
-**Condições posteriores:** O historico pode ser lido.
+**Condições posteriores:** O histórico pode ser lido.
 
-### UC22: Criar Grupo
-
-**Descrição:** Este caso de uso permite ao usuário criar um grupo
-
-**Ator principal:** Usuário.
-
-**Pré Condições:** Uma conta no Telegram, conexão com a internet, ter bateria no dispositivo e um contato adicionado na aplicação.
-
-**Fluxo Principal:** Este caso de uso se inicia quando abre a aplicação.
-.
-> - **1.** - O usuário escolhe a opção "Novo Grupo".
-> - **2.** - O usuário seleciona o contato.
-> - **3.** - O usuário escolhe o nome do grupo.
-> - **4.** - O usuário clica no botão de confirmar.
-> - **5.** - O caso de uso é encerrado.
-
-**Fluxo Alternativo:** Não há fluxo alternativo
-
-**Condições posteriores:** O grupo é criado.
-
-### UC23: Criar Canal
-
-**Descrição:** Este caso de uso permite ao usuário criar um canal
-
-**Ator principal:** Usuário.
-
-**Pré Condições:** Uma conta no Telegrma, conexão com a internet e ter bateria no dispositivo.
-
-**Fluxo Principal:** Este caso de uso se inicia quando abre a aplicação.
-.
-> - **1.** - O usuário escolhe a opção "Criar Canal".
-> - **2.** - O usuário define o nome do canal.
-> - **3.** - O usuário define se o canal é público ou privado.
-> - **4.** - O usuário seleciona um contato.
-> - **5.** - O usuário clica na opção de confirmar.
-> - **6.** - O caso de uso é encerrado.
-
-**Fluxo Alternativo:**
-##### [FA] O usuário não seleciona um contato:
-> - **1.** - O canal é criado apenas com o usuário como único membro.
-##### [FA] O usuário seleciona a opção de canal público:
-> - **1.** - O usuário define um link de convite.
-> - **2.** - O caso de uso continua na etapa **4**
-
-**Condições posteriores:** O canal é criado
-
-### UC24: Gerenciar Chat
-
-**Descrição:** Este caso de uso permite ao usuário gerenciar um chat
-
-**Ator principal:** Usuário.
-
-**Pré Condições:** Uma conta no Telegram, conexão com a internet, ter bateria no dispositivo e ter algum chat aberto.
-
-**Fluxo Principal:** Este caso de uso se inicia quando o usuário abre um chat.
-> - **1.** - O usuário clica no botão de opções.
-> - **2.** - Uma lista com as funções do chat são abertas.
-> - **3.** - O usuário seleciona a funcção que deseja realizar.
-> - **4.** - É aberto uma tela especifica para cada tipo de opção.
-> - **5.** - A função é executada.
-> - **6.** - O caso de uso é encerrado.
-
-**Fluxo Alternativo:** Não há fluxo alternativo.
-
-**Condições posteriores:** O chat é gerenciado.
