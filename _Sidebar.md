@@ -1,3 +1,5 @@
+![logo](img/telegram_logo.png)
+
 #### **Pré-Rastreabilidade**
 
  + [[RichPictures|RichPicture-Versions]]
