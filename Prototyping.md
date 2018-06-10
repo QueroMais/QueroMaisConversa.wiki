@@ -4,12 +4,28 @@
 |-|-|-|
 |28/03/18|Confecção do protótipo|Cleber, Hiroshi|
 |08/06/18|Adicionando o protótipo à Wiki|Cleber|
+|10/06/18|Sumário adicionado|Mateus Nóbrega|
+
+<br></br>
+
+## Sumário
+
+1. [Introdução](#introdução)
+2. [Funcionalidades Encontradas](#funcionalidades-encontradas)
+3. [Protótipo](#protótipo)
+* 3.1 [Tela inicial do aplicativo](#tela-inicial-do-aplicativo)
+* 3.2 [Definir papel de parede](#definir-papel-de-parede)
+* 3.3 [Marcar mensagem como não lida](#marcar-mensagem-como-não-lida)
+* 3.4 [Votar no administrador do grupo](#votar-no-administrador-do-grupo)
 ___
+<br></br>
+
 ## Introdução
 
 Para o desenvolvimento do protótipo utilizamos os artefatos anteriores para levantar as funcionalidades demonstradas. Também foi utizada a opinião dos usuários do Telegram postadas no 'reddit' para levantar funcionalidades.
 
-#### Funcionalidades encontradas:
+<br></br>
+## Funcionalidades Encontradas
 
 | Proposta | Sugerido por | Pesquisado por | Status | Link |
 |----------|--------------|----------------|--------|------|
@@ -20,8 +36,9 @@ Para o desenvolvimento do protótipo utilizamos os artefatos anteriores para lev
 | Definir papel de parede | trakmiro/dKatsuro | Hiroshi | Protótipo feito | https://www.reddit.com/r/ideasfortelegram/comments/6lmv9z/allow_different_chat_backgrounds_for_each/ |
 | Organizar stickers | Guilherme/Felipe | | Em andamento | |
 
-## protótipo
-____________
+<br></br>
+## Protótipo
+
 ### Tela inicial do aplicativo
 ![Tela inicial](img/prototipo/inicial.png)
 
