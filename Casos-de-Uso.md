@@ -359,6 +359,8 @@
 
 **Fluxo de Exceção:** Não há fluxo exceção.
 
+<br></br>
+
 ### UC21 Criar chat secreto
 
 **Descrição:** Esse caso de uso descreve o fluxo para criar um chat secreto
@@ -375,6 +377,8 @@
 
 **Fluxo alternativo:** Não há fluxo alternativo
 **Fluxo de Exceção:** Não há fluxo exceção.
+
+<br></br>
 
 ### UC22: Criar Grupo
 
@@ -395,6 +399,8 @@
 **Fluxo Alternativo:** Não há fluxo alternativo
 
 **Condições posteriores:** O grupo é criado.
+
+<br></br>
 
 ### UC23: Criar Canal
 
@@ -421,6 +427,8 @@
 > - **2.** - O caso de uso continua na etapa **4** do fluxo principal.
 
 **Condições posteriores:** O canal é criado.
+
+<br></br>
 
 ### UC24: Gerenciar Chat
 
