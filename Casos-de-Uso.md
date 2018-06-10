@@ -436,6 +436,8 @@
 
 **Condições posteriores:** O chat é gerenciado.
 
+<br><br>
+
 ## Especificações de casos de uso abrir chat:
 
 
