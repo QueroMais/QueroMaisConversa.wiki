@@ -4,7 +4,7 @@
 
 Data|Descrição|Autor
 -|-|-
-21/04/18|Feito o RichPicture da Persona Mr.Smith e Sheldon e a 2.0|Cleber e Hiroshi
+21/03/18|Feito o RichPicture da Persona Mr.Smith e Sheldon e a 2.0|Cleber e Hiroshi
 04/04/18|Retirada dos RichPictures de Personas|Guilherme
  ___
 
