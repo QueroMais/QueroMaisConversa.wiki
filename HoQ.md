@@ -5,7 +5,7 @@ Data|Descrição|Autor
 01/04/18|House of Quality|Hiroshi e Cleber
 02/04/18|Gráfico Geral Competidores|Hiroshi e Cleber
 02/04/18|Gráficos de Competidores do Telegram e de comparação com o Whatsapp|Hiroshi e Cleber
-
+09/06/18|Adicionando Introdução|Hiroshi
 <br></br>
 
 ### House of Quality
@@ -14,6 +14,10 @@ Data|Descrição|Autor
 <br>
 <br>
 <br>
+
+### Introdução
+O House of Quality é um método utilizado utilizado para planejar  um novo produto e coletar informações do que os clientes querem e precisam de um produto. Sendo uma das ferramentas básicas do Quality Function Deployment (QFD) originado em 1972 na Mitsubishi em sua doca de Kobe[1].
+
 
 ### Gráfico de comparação dos competidores
 
@@ -42,3 +46,8 @@ Data|Descrição|Autor
 <br>
 <br>
 <br>
+
+### Referências
+-----
+
+- [1] Tennant, Geoff (2001). SIX SIGMA: SPC and TQM in Manufacturing and Services. Gower Publishing, Ltd. p. 6. ISBN 0-566-08374-4.
