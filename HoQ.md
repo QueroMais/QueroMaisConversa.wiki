@@ -14,7 +14,7 @@ Data|Descrição|Autor
 2. [House of Quality](#2-house-of-quality)
 3. [Gráfico de comparação dos competidores](#3-gráfico-de-comparação-dos-competidores)
 4. [Gráfico de desempenho do Telegram](#4-gráfico-de-desempenho-do-telegram)
-5. [Gráfico Telegram vs WhatsApp](#5-gráfico-telegram-vs-whatsApp)
+5. [Gráfico Telegram vs WhatsApp](#5-gráfico-telegram-vs-whatsapp)
 6. [Referências](#6-referências)
 
 ### 1. Introdução
