@@ -1,9 +1,12 @@
 ## Bem vindos
 
-Bem vindos ao repositório do GitHub da disciplina Requisitos de Software turma A 2018/1.
+Bem vindos ao repositório do Grupo do Telegram da disciplina Requisitos de Software turma A 2018/1.
 
-## **Componentes do grupo**
+## O que é o Telegram?
+Telegram é um aplicativo de mensagens móveis e desktop baseado em nuvem com foco em segurança e velocidade.
 
+Para saber mais acesse o site do [Telegram[(https://telegram.org/)]]
+## **Componentes do Grupo do Rajesh (Telegram)**
 --|Nome | Github
 -|-|-
 <img src="https://avatars3.githubusercontent.com/u/13987085?s=460&v=4" width=50>| Felipe Borges de Souza Chaves | [@Bumbleblo](https://github.com/Bumbleblo)
