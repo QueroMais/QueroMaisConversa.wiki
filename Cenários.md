@@ -248,7 +248,8 @@ Os cenários têm como foco as atividades que as pessoas realizam nas organizaç
 |**Exceção:**||
 |**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona um [chat](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#chat).<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clina no menu.<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona a opção limpar histórico e confirma.|
 
-#### Notificações
+#### 2.19 
+Notificações
 
 |**Título:**|notificações|
 |:---------:|:-----------|
@@ -259,7 +260,7 @@ Os cenários têm como foco as atividades que as pessoas realizam nas organizaç
 |**Exceção:**|Não ter acesso à internet|
 |**Episódios:**|Entrar em um [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo), [canal](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#canal) ou [supergrupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#supergrupo).<br></br> Receber notificações de algum [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo), [canal](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#canal) ou [supergrupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#supergrupo).<br></br> **Restrição:** Para cada tipo de [chat](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#chat) existe um nível de [notificação](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#notifica%C3%A7%C3%A3o) diferente.|
 
-#### <a name="219-realizar-chamada">2.19 Realizar chamada de vídeo com um contato</a>
+#### <a name="220-realizar-chamada">2.20 Realizar chamada de vídeo com um contato</a>
 
 |**Título:**|realizar chamada de vídeo com um contato|
 |:---------:|:---------------------------------------|
@@ -270,7 +271,7 @@ Os cenários têm como foco as atividades que as pessoas realizam nas organizaç
 |**Exceção:**|A [internet cair](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#internet-cair) durante o procedimento.<br></br> A bateria do celular acabar durante o procedimento.|
 |**Episódios:**|Clica na área de [contatos](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato).<br></br> Seleciona o [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato) com que deseja realizar chamada de vídeo.<br></br> Clica na descrição ou menu de opções.<br></br> Clica no ícone para de iniciar chamada de vídeo com o [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato).|
 
-#### <a name="220-sair-de-chat">2.20 Sair de grupo, supergrupo ou canal</a>
+#### <a name="221-sair-de-chat">2.21 Sair de grupo, supergrupo ou canal</a>
 
 |**Título:**|sair de grupo, supergrupo ou canal|
 |:---------:|:---------------------------------|
@@ -281,7 +282,7 @@ Os cenários têm como foco as atividades que as pessoas realizam nas organizaç
 |**Exceção:**||
 |**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona algum [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo), [supergrupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#supergrupo) ou [canal](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#canal).<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica no menu de opções do [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo).<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona a opção sair do [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo).|
 
-#### <a name="221-selecionar-timer">2.21 Selecionar timer de autodestruição de mensagem em um chat secreto</a>
+#### <a name="222-selecionar-timer">2.22 Selecionar timer de autodestruição de mensagem em um chat secreto</a>
 
 |**Título:**|selecionar timer de autodestruição de mensagem em um chat secreto|
 |:---------:|:-----------------------------|
