@@ -5,7 +5,15 @@
 |05/06/18|Primeira versão do Forward From|Cleber, Felipe Borges, Guilherme, Mateus|
 |06/06/18|Inserindo novos elementos à tabela| Cleber|
 
+<br></br>
 ___
+
+## Introdução
+
+Nosso grupo preencheu a tabela do Backward From listando todos os requisitos da aplicação, e ligando os mesmos nos artefatos como NFR, I*, Histórias de Usuários, seus Casos de Uso e quando possível nos Léxicos e Cenários, quando ligados diretamente. Após preenchê-lo, conseguimos descobrir alguns detalhes que estavam faltando nos artefatos desenvolvidos.
+
+<br></br>
+
 
 ID | Requisitos | Cenários | Léxicos | Casos de Uso | História de Usuário | NFR | I*
 ---|------------|----------|---------|--------------|---------------------|-----|---
