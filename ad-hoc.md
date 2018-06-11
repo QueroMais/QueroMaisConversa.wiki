@@ -1,3 +1,7 @@
+|Data|Descrição|Autor|
+|-|-|-|
+|10/06|Criacao do documento| Felipe Borges
+
 ### Inspeção AD-HOC
 
 ___
