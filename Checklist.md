@@ -9,9 +9,9 @@ ___
 <br></br>
 ## Sumário
 
-1. [Introdução](#1-introdução)
-2. [Checklist](#2-checklist)
-3. [Tabela de Inspeção](#3-tabela-de-inspeção)
+[1. Introdução](#1-introdução)
+[2. Checklist](#2-checklist)
+[3. Tabela de Inspeção](#3-tabela-de-inspeção)
 * 4.1 [Abri chat secreto](#41-abri-chat-secreto)
 * 4.2 [Adicionar à lista negra](#42-adicionar-à-lista-negra)
 * 4.3 [Adicionar um bot](#43-adicionar-um-bot)
