@@ -29,6 +29,8 @@ A Pirâmide de Requisitos adaptada.
 
 ![Pirâmide de Requisitos adaptada](img/piramide_requisitos/piramide_requisitos.png)
 
+Retiramos os testes por não chegarmos na fase de implementação do projeto e não possuirmos os requisitos não funcionais.
+
 ### 3. Aplicando em nossos casos de uso
 
 Abaixo temos 2 exemplos de como a pirâmide pode ser usada com os Casos de Uso. 
