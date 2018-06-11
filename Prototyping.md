@@ -30,7 +30,7 @@ Para o desenvolvimento do protótipo utilizamos os artefatos anteriores para lev
 | Proposta | Sugerido por | Pesquisado por | Status | Link |
 |----------|--------------|----------------|--------|------|
 | Exportar mensagens | CurlyHairedKid | Hiroshi | Protótipo feito | https://www.reddit.com/r/ideasfortelegram/comments/3slqlj/message_exportbackup/ |
-| Seção diferente para canal e grupo | Auken | Cleber | Protótipo feito | https://www.reddit.com/r/ideasfortelegram/comments/80cms7/different_sections_for_chats_and_channels/ |
+| Seção diferente para canal e grupo | Auken | Cleber | Em andamento | https://www.reddit.com/r/ideasfortelegram/comments/80cms7/different_sections_for_chats_and_channels/ |
 | Marcar mensagem como não lida | raisondecalcul | Hiroshi | Protótipo feito | https://www.reddit.com/r/ideasfortelegram/comments/55x0fk/mark_as_unread_feature/ |
 | Votar no administrador do grupo | Cleber | Cleber | Protótipo feito | |
 | Definir papel de parede | trakmiro/dKatsuro | Hiroshi | Protótipo feito | https://www.reddit.com/r/ideasfortelegram/comments/6lmv9z/allow_different_chat_backgrounds_for_each/ |
@@ -39,21 +39,30 @@ Para o desenvolvimento do protótipo utilizamos os artefatos anteriores para lev
 <br></br>
 ## Protótipo
 
-### Visão Geral das teals
+### Visão Geral das telas
 ![Visão_geral](img/prototipo/prototipo-geral.PNG)
 
 
 ### Tela inicial do aplicativo
-![Tela inicial](img/prototipo/inicial.png)
+![Tela inicial](img/prototipo/drawable-ldpi/Home.png)
 
 ### Definir papel de parede
-![Definir papel de parede](img/prototipo/papel_de_parede1.png)
-![Definir papel de parede](img/prototipo/papel_de_parede2.png)
+![Definir papel de parede](img/prototipo/drawable-ldpi/Menu grupo.png)
+![Definir papel de parede](img/prototipo/drawable-ldpi/Mudar background.png)
+![Definir papel de parede](img/prototipo/drawable-ldpi/Albums.png)
+![Definir papel de parede](img/prototipo/drawable-ldpi/Grupo 1 Inicial.png)
 
 ### Marcar mensagem como não lida
-![Marcar como não lida](img/prototipo/marcar_nao_lida1.png)
-![Marcar como não lida](img/prototipo/marcar_nao_lida2.png)
+![Marcar mensagem como não lida](img/prototipo/drawable-ldpi/Grupo 1 Inicial – 1.png)
+![Marcar mensagem como não lida](img/prototipo/drawable-ldpi/Grupo 1 Inicial – 2.png)
 
 ### Votar no administrador do grupo
-![Votar Admin](img/prototipo/votar_admin1.png)
-![Votar Admin](img/prototipo/votar_admin2.png)
+
+![Votar no administrador do grupo](img/prototipo/drawable-ldpi/Grupo 1 Menu.png)
+![Votar no administrador do grupo](img/prototipo/drawable-ldpi/Grupo 1 Votar.png)
+
+### Exportar mensagens
+
+![Exportar mensagens](img/prototipo/drawable-ldpi/Menu grupo.png)
+![Exportar mensagens](img/prototipo/drawable-ldpi/Exportar.png)
+![Exportar mensagens](img/prototipo/drawable-ldpi/Exportar – 1.png)
