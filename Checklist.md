@@ -23,7 +23,7 @@ ___
 * 4.9 [Criar grupo](#49-criar-grupo)
 * 4.10 [Criar supergrupo](#410-criar-supergrupo)
 * 4.11 [Criar um bot](#411-criar-um-bot)
-* 4.12 [Definir papel de parede](#411-definir-papel-de-parede)
+* 4.12 [Definir papel de parede](#412-definir-papel-de-parede)
 * 4.13 [Enviar arquivo](#413-enviar-arquivo)
 * 4.14 [Enviar audio](#414-enviar-audio)
 * 4.15 [Enviar sticker](#415-enviar-sticker)
