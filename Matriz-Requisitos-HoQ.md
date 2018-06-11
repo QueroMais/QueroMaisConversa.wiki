@@ -11,7 +11,7 @@ origens até as entregas que os satisfazem. A utilização de uma matriz de rast
 cada requisito adiciona valor de negócio através da sua ligação aos objetivos de negócio e aos objetivos do
 projeto. Ela fornece um meio de rastreamento do início ao fim do ciclo de vida do projeto, ajudando a garantir
 que os requisitos aprovados na documentação sejam entregues no final do projeto. Finalmente, ela fornece
-uma estrutura de gerenciamento das mudanças do escopo do produto.[1].
+uma estrutura de gerenciamento das mudanças do escopo do produto[1].
 
 ### 2. Matriz de Requisitos da House Of Quality
 ___
