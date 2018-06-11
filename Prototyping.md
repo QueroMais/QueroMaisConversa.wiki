@@ -12,7 +12,7 @@
 
 ## Sumário
 
-1. [Introdução](#1.-introdução)
+1. [Introdução](#1.introdução)
 2. [Funcionalidades Encontradas](#funcionalidades-encontradas)
 3. [Protótipo](#protótipo)
 * 3.1 [Visão Geral das telas](#visao-geral-das-telas)
