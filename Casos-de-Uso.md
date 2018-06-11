@@ -10,7 +10,7 @@
 |09/06/18|Casos de uso UC05, UC06 e UC07 adicionados|Cleber|
 |10/06/18|Casos de uso UC19, UC20 e UC21 adicionados|Felipe Borges|
 |10/06/18|Casos de uso UC25, UC26 e UC27 adicionados|Guilherme|
-|09/06/18|Adicionando UC12, UC13 e UC14 á especificação de casos de uso do diagrama geral|Lucas Macêdo|
+|09/06/18|Adicionando UC12, UC13, UC14 e UC15 á especificação de casos de uso do diagrama geral|Lucas Macêdo|
 
 
 
@@ -386,6 +386,25 @@
 > - **2.** - O usuário vai direto ao passo 4 do fluxo principal.
 
 **Fluxo de Exceção:** Não há fluxo de exceção.
+
+<br></br>
+
+### UC15: Acessar política de privacidade 
+
+**Descrição:**  Este caso de uso permite ao usuário acessar a política de privacidade do telegram.
+
+**Ator principal:**  Usuário.
+
+**Pré Condições:**  Conexão com a internet.
+
+**Fluxo Principal:**  Este caso de uso se inicia quando o usuário utiliza o botão no canto superior esquerdo referente a uma lista de opções, e nessa lista seleciona a opção 'Política de Privacidade'.
+
+> -   **1.**  - Uma página textual com a política de privacidade do telegram é aberta.
+> -   **3.**  - O caso de uso é encerrado.
+
+**Fluxo alternativo:**  Não há fluxo alternativo.
+
+**Fluxo de Exceção:**  Não há fluxo de exceção.
 
 <br></br>
 
