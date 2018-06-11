@@ -7,10 +7,13 @@ Data|Descrição|Autor
 
 <br></br>
 
-### Introdução
+### 1. Introdução
 -----
 
 Após a aplicação das técnicas de elicitação, vários requisitos foram elicitados para definir por onde começar a desenvolver, com o intuito de entregar desde o começo, agregando valor ao cliente. Para isso, foi necessário priorizar esses requisitos.
+
+### 2. Metodologia
+-----
 
 Para realizar a priorização uma das técnicas escolhidas foi a First Things First, que consiste em priorizar os requisitos seguindo os seguintes passos:
 
@@ -30,7 +33,7 @@ Para realizar a priorização uma das técnicas escolhidas foi a First Things Fi
 
 - **Passo 8 -** Ordenar a lista de recursos por ordem decrescente de prioridade calculada. As características no topo da lista têm o melhor o equilíbrio entre valor, custo e risco, e, portanto, deve ter uma prioridade mais elevada execução. Os principais representantes dos clientes e desenvolvedores devem rever a planilha completa e concordar com os ratings e a sequência resultante.
 
-### Versões
+### 3. Versões
 ------
 
 **First Things First 1.0 -** Nossa [[primeira versão|First Things First 1.0]] do First Things First foi feita priorizando os requisitos da aplicação Telegram de forma geral.
@@ -38,7 +41,7 @@ Para realizar a priorização uma das técnicas escolhidas foi a First Things Fi
 
 **First Things First 2.0 -** Nossa [[segunda versão|First Things First 2.0]] do First Things First foi feita priorizando os requisitos de cada módulo definido no nosso [[MoSCoW 2.0|MoSCoW 2.0]].
 
-### Referências
+### 4. Referências
 -----
 
 - [1] SIMONE DINIZ JUNQUEIRO BARBOSA, BRUNO SANTANA DA SILVA, Interação Humano-Computador, 1ª Edição, Editora Campus, 2010.
