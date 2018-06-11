@@ -49,6 +49,7 @@
 * 2.25 [UC25: Gerenciar Grupo](#UC25)
 * 2.26 [UC26: Gerenciar Canal](#UC26)
 * 2.27 [UC27: Gerenciar Chat Secreto](#UC27)
+3. [Especificações de casos de uso abrir chat](#esp-abrir-chat)
 * 2.28 [UC28: Abrir Chat](#UC28)
 * 2.29 [UC29: Enviar mensagem de texto](#UC29)
 * 2.30 [UC30: Enviar localização](#UC30)
@@ -722,7 +723,7 @@
 <br><br>
 
 
-## Especificações de casos de uso abrir chat:
+## <a name="esp-abrir-chat">Especificações de casos de uso abrir chat</a>
 
 ### <a name="UC28">UC28: Abrir chat</a>
 
