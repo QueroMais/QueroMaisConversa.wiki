@@ -7,13 +7,25 @@ Data|Descrição|Autor
 
 <br></br>
 
-## Introdução
+## Sumário
+
+1. [Introdução](#intro)
+2. [Funcionalidades](#funcionalidades)
+* 2.1 [Privacidade/Segurança](#private)
+* 2.2 [Notificações](#notificacoes)
+* 2.3 [Grupos](#grupos)
+* 2.4 [Perfil](#perfil)
+* 2.5 [Outros/Geral](#outros)
+
+<br></br>
+
+## <a name="intro">1. Introdução</a>
 Esse documento foi criado no começo do projeto para o grupo ter noção de todas as funcionalidades que a aplicação oferece, para assim facilitar a criação de documentos e elicitação de requisitos.
 
 
-## Funcionalidades
+## 2. <a name="funcionalidades">Funcionalidades</a>
 
-**Privacidade/Segurança**
+#### <a name="private">2.1 Privacidade/Segurança</a>
 
 * Bloquear usuários
 * Restringir compartilhamento do “última vez visto”
@@ -22,11 +34,11 @@ Esse documento foi criado no começo do projeto para o grupo ter noção de toda
 * Auto-destrição da conta (dado um período definido de inatividade)
 * Mandar mensagens que se autodestroem após um periódo de tempo
 
-**Notificações**
+#### <a name="notificacoes">2.2 Notificações</a>
 
 * Possibilidade de desativar notificações (por 1h, 4h, 18h, 3 dias ou pra sempre) tanto para grupos quanto para contatos
 
-**Grupos**
+#### <a name="grupos">2.3 Grupos</a>
 
 * Criação de canais de comunicação
 * Criação de grupos de até 200 membros
@@ -35,14 +47,14 @@ Esse documento foi criado no começo do projeto para o grupo ter noção de toda
 * Definição de links curtos
 * Criação de bots através da API do Telegram
 
-**Perfil**
+#### <a name="perfil">2.4 Perfil</a>
 
 * Adicionar/editar nome  
 * Adicionar/alterar foto para que outros usuários visualizem
 * Adicionar/editar nome de usuário para identificação única
 * Adicionar/editar algumas linhas em que qualquer pessoa que abra o perfil possa ver
 
-**Outros/Geral**
+#### <a name="outros">2.5 Outros/Geral</a>
 
 * Baseado na nuvem, você pode acessar suas mensagens em outros dispositivos
 * Enviar qualquer tipo de arquivo
