@@ -2,11 +2,14 @@
 
 Data |Descrição | Autor
 -----|----------|------
-05/06/18 | Primeira versão da Matriz do Hoq | Hiroshi
+05/06/18 | Primeira versão da Matriz do HoQ | Hiroshi
+
+### Introdução
+
 
 ___
 
-Cód. | Cód. Assoc | Prioridade | Complexidade | Fase | Descrição | Tipo | Solicitante | Validador | Status | Data Criação Requisito | Comentários 
+Cód. | Cód. Assoc | Prioridade | Complexidade | Fase | Descrição | Tipo | Solicitante | Validador | Status | Data Criação Requisito | Comentários
 -----|------------|------------|--------------|------|-----------|------|-------------|-----------|--------|------------------------|------------
 1	| 1.1	| 5	| 10.0	| Inicial	| Gostaria de enviar e receber mendagens de texto.	| Funcional |	Usuário	| Grupo do Rajesh	| Concluído	| 29/03/18
 2	| 1.2	| 3	| 7.0	| Inicial	| Gostaria de fazer e receber chamadas de voz.	| Funcional |	Usuário	| Grupo do Rajesh	| Concluído	| 17/03/18
