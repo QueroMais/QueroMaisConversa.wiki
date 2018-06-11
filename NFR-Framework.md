@@ -12,25 +12,37 @@
 
 <br></br>
 
-## Introdução
+## Sumário
+1. [Introdução](#1-introdução)
+2. [NFR](#2-nfr)
+* 2.1 [NFR API](#21-nfr-api)
+* 2.2 [NFR Chat](#22-nfr-chat)
+* 2.3 [NFR Grupo](#23-nfr-grupo)
+* 2.4 [NFR Nuvem](#24-nfr-nuvem)
+* 2.5 [NFR Privacidade](#25-nfr-privacidade)
+
+<br></br>
+
+
+## 1. Introdução
 
 O *Non-Functional Requirements* ou NFR é uma framework de Engenharia de Requisitos orientada à requisitos não funcionais baseada no GORE (Goal-Oriented Requirements Engineering).
 
 Para realizar a modelagem, foi decidido separar em cinco diagramas, definidos pelos módulos da aplicação.
 
-## NFR
+## 2. NFR
 
-### NFR da API
+### 2.1 NFR API
 ![Api](img/nfr/api.jpg)
 
-### NFR Chat
+### 2.2 NFR Chat
 ![Chat](img/nfr/chat_nfr.jpg)
 
-### NFR Grupo
+### 2.3 NFR Grupo
 ![Grupo](img/nfr/NFR-GRUPO.jpg)
 
-### NFR Nuvem
+### 2.4 NFR Nuvem
 ![Nuvem](img/nfr/Nuvem-NFR.jpg)
 
-### NFR Privacidade
+### 2.5 NFR Privacidade
 ![Privacidade](img/nfr/privacidade.jpg)
