@@ -6,9 +6,9 @@ Para o processo de inspeção AD-HOC nós estabelecemos 2 aspectos que gostaría
 
 Primeiramente verificamos se estes dois aspectos estavam representados no _i*strela_ e no _NFRFramework_ e os recortes desses dois artefatos estão a seguir:
 
-![NFR](img/ad-hoc/recorte-i_strela.png)
+![NFR](img/ad_hoc/recorte_i_strela.png)
 
-![NFR](img/ad-hoc/recorte-nfr.png)
+![NFR](img/ad_hoc/recorte_nfr.png)
 
 Em seguida olhamos sistematicamente os artefatos anteriores para identificar falhas de rastreabilidade.
 
