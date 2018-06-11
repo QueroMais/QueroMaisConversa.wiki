@@ -44,9 +44,10 @@
 
 ## Introdução
 
-Trata-se de uma estratégia reconhecida para compreender as interações entre ambientes e sistemas. Assim como elicitar a parte comportamental do software, sua dinâmica e/ou seu fluxo.
+Trata-se de uma estratégia reconhecida para compreender as interações entre ambientes e sistemas. Assim como elicitar a parte comportamental do software, sua dinâmica e/ou seu fluxo. Segundo definição do dicionário Aurélio, o termo “cenário” significa: “Lugar onde ocorre algum fato, ou onde decorre a ação, ou parte da ação, de uma peça, romance, filme, etc”.
 
-Segundo definição do dicionário Aurélio, o termo “cenário” significa: “Lugar onde ocorre algum fato, ou onde decorre a ação, ou parte da ação, de uma peça, romance, filme, etc”.
+
+Os cenários têm como foco as atividades que as pessoas realizam nas organizações possibilitando uma perspectiva mais ampla dos problemas atuais onde o sistema será inserido, explicando porque ele é necessário. Eles proporcionam um desenvolvimento orientado a tarefas possibilitando maior usabilidade do sistema[1].
 
 ## Cenários
 
@@ -312,3 +313,6 @@ Segundo definição do dicionário Aurélio, o termo “cenário” significa: �
 |**Recursos:**|Aparelho com acesso à internet|
 |**Exceção:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) não possuir um número de telefone|
 |**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) abre o aplicativo na plataforma desejada.<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) insere o número do telefone.<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) insere o código recebido em um aparelho logado.<br></br> **Restrição:** Caso esteja logando em um celular o [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) receberá o código por [sms](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#sms).|
+
+### Referências
+[1]Pressman R. Engenharia de Software - 6a edição - McGraw-Hill Interamericana do Brasil.
