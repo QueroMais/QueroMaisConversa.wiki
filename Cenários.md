@@ -15,29 +15,29 @@
 1. [Introdução](#1-introdução)
 2. [Cenários](#2-cenários)
 * 2.1 [Abrir um chat secreto](#21-abrir-um-chat-secreto)
-* 2.2 [Adicionar à lista negra](#2-2-adicionar-à-lista-negra)
-* 2.3 [Adicionar um bot](#2-3-adicionar-um-bot)
-* 2.4 [Apagar contato](#2-4-apagar-contato)
-* 2.5 [Conversar com contato](#2-5-conversar-com-contato)
-* 2.6 [Conviar amigos](#2-6-convidar-amigos)
-* 2.7 [Convidar para o grupo via link](#2-7-convidar-para-o-grupo-via-link)
-* 2.8 [Criar supergrupo](#2-8-criar-supergrupo)
-* 2.9 [Criar canal](#2-9-criar-canal)
-* 2.10 [Criar grupo](#2-10-criar-grupo)
-* 2.11 [Criar um bot](#2-11-criar-um-bot)
-* 2.12 [Definir papel de parede](#2-12-definir-papel-de-parede)
-* 2.13 [Enviar arquivos](#2-13-enviar-arquivos)
-* 2.14 [Enviar áudio](#2-14-enviar-áudio)
-* 2.15 [Enviar sticker](#2-15-enviar-sticker)
-* 2.16 [Fixar mensagem](#2-16-fixar-mensagem)
-* 2.17 [Ligar para um contato](#2-17-ligar-para-um-contato)
-* 2.18 [Limpar histórico de mensagens](#2-18-limpar-historico)
-* 2.19 [Notificações](#2-19-notificações)
-* 2.20 [Realizar chamada de vídeo com um contato](#2-20-realizar-chamada)
-* 2.21 [Sair de grupo, supergrupo ou canal](#2-21-sair-de-chat)
-* 2.22 [Selecionar timer de autodestruição de mensagem em um chat secreto](##2-22-elecionar-timer)
-* 2.23 [Trocar foto de perfil](#2-23-trocar-foto-de-perfil)
-* 2.24 [Validar ao logar em um novo aparelho](#2-24-validar)
+* 2.2 [Adicionar à lista negra](#22-adicionar-à-lista-negra)
+* 2.3 [Adicionar um bot](#23-adicionar-um-bot)
+* 2.4 [Apagar contato](#24-apagar-contato)
+* 2.5 [Conversar com contato](#25-conversar-com-contato)
+* 2.6 [Conviar amigos](#26-convidar-amigos)
+* 2.7 [Convidar para o grupo via link](#27-convidar-para-o-grupo-via-link)
+* 2.8 [Criar supergrupo](#28-criar-supergrupo)
+* 2.9 [Criar canal](#29-criar-canal)
+* 2.10 [Criar grupo](#210-criar-grupo)
+* 2.11 [Criar um bot](#211-criar-um-bot)
+* 2.12 [Definir papel de parede](#212-definir-papel-de-parede)
+* 2.13 [Enviar arquivos](#213-enviar-arquivos)
+* 2.14 [Enviar áudio](#214-enviar-áudio)
+* 2.15 [Enviar sticker](#215-enviar-sticker)
+* 2.16 [Fixar mensagem](#216-fixar-mensagem)
+* 2.17 [Ligar para um contato](#217-ligar-para-um-contato)
+* 2.18 [Limpar histórico de mensagens](#218-limpar-historico)
+* 2.19 [Notificações](#219-notificações)
+* 2.20 [Realizar chamada de vídeo com um contato](#220-realizar-chamada)
+* 2.21 [Sair de grupo, supergrupo ou canal](#221-sair-de-chat)
+* 2.22 [Selecionar timer de autodestruição de mensagem em um chat secreto](#222-elecionar-timer)
+* 2.23 [Trocar foto de perfil](#223-trocar-foto-de-perfil)
+* 2.24 [Validar ao logar em um novo aparelho](#224-validar)
 
 
 <br></br>
@@ -62,7 +62,7 @@ Os cenários têm como foco as atividades que as pessoas realizam nas organizaç
 |**Exceção:**|A internet cair.<br/> O dispositivo desligar.|
 |**Episódios:**|Localizar o [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato) em sua lista de contatos.<br/>Acessar o [perfil](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#perfil) do [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato).<br/> Clicar na opção iniciar [chat](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#chat) secreto.<br/> Conversar com o [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato).|
 
-#### Adicionar à lista negra
+#### 2.2 Adicionar à lista negra
 
 |**Título:**|adicionar à lista negra|
 |:---------:|:----------------------|
@@ -73,7 +73,7 @@ Os cenários têm como foco as atividades que as pessoas realizam nas organizaç
 |**Exceção:**||
 |**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona o [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo), [supergrupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#supergrupo) ou [canal](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#canal).<br/> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) entra nas configurações do [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo).<br/> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica em [lista negra](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#lista-negra).<br/> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica em banir [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio).<br/> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona o [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) e confirma.|
 
-#### Adicionar um bot
+#### 2.3 Adicionar um bot
 
 |**Título:**|adicionar um bot|
 |:---------:|:---------------|
@@ -84,7 +84,7 @@ Os cenários têm como foco as atividades que as pessoas realizam nas organizaç
 |**Exceção:**|A [internet cair](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#internet-cair) durante o procedimento|
 |**Episódios:**|O [administrador](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#administrador) adiciona o [bot](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#bot) no [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo).<br></br> **Restrição:** Ele precisa saber o [username](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#nome-de-usu%C3%A1rio) do [bot](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#bot).<br></br> Após isso ele precisa [digitar](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#teclar) os comandos para configurar as atividades do [bot](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#bot).|
 
-#### Apagar contato
+#### 2.4 Apagar contato
 
 |**Título:**|apagar contato|
 |:---------:|:-------------|
@@ -95,7 +95,7 @@ Os cenários têm como foco as atividades que as pessoas realizam nas organizaç
 |**Exceção:**||
 |**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona o [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato).<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica no menu de opções.<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica em apagar e confirma.|
 
-#### Conversar com contato
+#### 2.5 Conversar com contato
 
 |**Título:**|conversar com contato|
 |:---------:|:--------------------|
@@ -106,7 +106,7 @@ Os cenários têm como foco as atividades que as pessoas realizam nas organizaç
 |**Exceção:**|A [internet cair](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#internet-cair) durante o envio da mensagem|
 |**Episódios:**|Um [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona outro e clica em seu ícone para iniciar a conversa.<br></br> O outro [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) recebe uma [notificação](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#notifica%C3%A7%C3%A3o) em seu telefone.<br></br> Cada [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) pode escrever mensagens um para o outro nessa conversa.|
 
-#### Convidar amigos
+#### 2.6 Convidar amigos
 
 |**Título:**|convidar amigos|
 |:---------:|:---------------|
@@ -117,7 +117,7 @@ Os cenários têm como foco as atividades que as pessoas realizam nas organizaç
 |**Exceção:**|A [internet cair](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#internet-cair) durante o processo|
 |**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica no menu lateral.<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona a opção convidar amigos.<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona os amigos que ele quer convidar e confirma.|
 
-#### Convidar para o grupo via link
+#### 2.7 Convidar para o grupo via link
 
 |**Título:**|convidar para o grupo via link|
 |:---------:|:-----------------------------|
@@ -128,7 +128,7 @@ Os cenários têm como foco as atividades que as pessoas realizam nas organizaç
 |**Exceção:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) convidado não possuir [cadastro](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#cadastro) no [Telegram](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#telegram)|
 |**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica no menu de opções do [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo).<br></br>O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona a opção adicionar membro.<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona a opção convidar para o [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo) via [link](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#link).<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) envia o [link](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#link) gerado para quem quiser convidar.|
 
-#### Criar supergrupo
+#### 2.8 Criar supergrupo
 
 |**Título:**|criar supergrupo|
 |:---------:|:-----------------|
@@ -139,7 +139,7 @@ Os cenários têm como foco as atividades que as pessoas realizam nas organizaç
 |**Exceção:**|Não ter nenhum [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato) para compor o [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo).<br></br> Tentar acrescentar mais que cem mil [usuários](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) ao [supergrupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#supergrupo).|
 |**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica em criar [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo).<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona os contatos para compor o [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo).<br></br> **Restrição:** Pode-se selecionar até 200 [usuários](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio).<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) confirma a opção de criar [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo).<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica no menu de opções do [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo).<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona a opção converter a [supergrupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#supergrupo).|
 
-#### Criar canal
+#### 2.9 Criar canal
 
 |**Título:**|criar canal|
 |:---------:|:----------|
@@ -150,7 +150,7 @@ Os cenários têm como foco as atividades que as pessoas realizam nas organizaç
 |**Exceção:**|Não ter nenhum [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato) para compor o [canal](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#canal)|
 |**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica em criar [canal](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#canal).<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona os contatos para compor o [canal](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#canal).<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) confirma a opção de criar [canal](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#canal).|
 
-#### Criar grupo
+#### 2.10 Criar grupo
 
 |**Título:**|criar grupo|
 |:---------:|:----------|
@@ -161,7 +161,7 @@ Os cenários têm como foco as atividades que as pessoas realizam nas organizaç
 |**Exceção:**|Não ter nenhum [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato) para compor o [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo)|
 |**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica em [criar grupos](https://github.com/QueroMais/QueroMaisConversa/wiki/Cen%C3%A1rios#criar-grupo).<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona os [contatos](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato) para compor o [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo).<br></br> **Restrição:** Pode-se selecionar até 200 membros.|
 
-#### Criar um bot
+#### 2.11 Criar um bot
 
 |**Título:**|Adicionando um bot ao telegram|
 |:---------:|:-----------------------------|
@@ -171,7 +171,7 @@ Os cenários têm como foco as atividades que as pessoas realizam nas organizaç
 |**Recursos:**|Desenvolver o código do bot <br></br> Registrar o bot no bot API <br></br> Disponibilizar para o usuário os serviços do bot|
 |**Exceção:**|O desenvolvedor deve registrar o bot no telegram API|
 
-#### Definir papel de parede
+#### 2.12 Definir papel de parede
 
 |**Título:**|definir papel de parede|
 |:---------:|:----------------------|
@@ -182,7 +182,7 @@ Os cenários têm como foco as atividades que as pessoas realizam nas organizaç
 |**Exceção:**|Não possuir uma imagem para definir|
 |**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona um [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo).<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica no menu de opções do [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo).<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica na opção definir [papel de parede](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#papel-de-parede).<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona a imagem de [papel de parede](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#papel-de-parede) e confirma.|
 
-#### Enviar arquivos
+#### 2.13 Enviar arquivos
 
 |**Título:**|enviar arquivos|
 |:---------:|:--------------|
@@ -193,7 +193,7 @@ Os cenários têm como foco as atividades que as pessoas realizam nas organizaç
 |**Exceção:**|A [internet cair](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#internet-cair) durante o envio do arquivo|
 |**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona o [chat](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#chat) que ele deseja enviar o arquivo.<br></br> **Restrição:** O [chat](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#chat) pode ser um [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo), [supergrupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#supergrupo), [canal](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#canal) ou um [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato).<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica na opção de enviar arquivo.<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona o tipo de arquivo desejado.<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona o arquivo.<br></br>O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica em enviar arquivo.|
 
-#### Enviar áudio 
+#### 2.14 Enviar áudio 
 
 |**Título:**|enviar áudio|
 |:---------:|:-----------|
@@ -204,7 +204,7 @@ Os cenários têm como foco as atividades que as pessoas realizam nas organizaç
 |**Exceção:**|A [internet cair](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#internet-cair) durante o envio da mensagem de voz|
 |**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona o [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo), [supergrupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#supergrupo), [canal](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#canal) ou [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato) que ele deseje enviar o [áudio](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#%C3%81udio).<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) pressiona o botão de enviar [áudio](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#%C3%81udio) e continua pressionando até finalizar a mensagem.<br></br> Ao soltar o botão de enviar [áudio](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#%C3%81udio) a mensagem será enviada automaticamente.|
 
-#### Enviar sticker
+#### 2.15 Enviar sticker
 
 |**Título:**|enviar sticker|
 |:---------:|:-------------|
@@ -215,7 +215,7 @@ Os cenários têm como foco as atividades que as pessoas realizam nas organizaç
 |**Exceção:**|A [internet cair](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#internet-cair) durante o envio do [sticker](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#sticker)|
 |**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona o [chat](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#chat) que ele deseje enviar o [sticker](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#sticker).<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica no ícone do [sticker](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#sticker).<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona um [sticker](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#sticker).|
 
-#### Fixar mensagem
+#### 2.16 Fixar mensagem
 
 |**Título:**|fixar mensagem|
 |:---------:|:---------------|
@@ -226,7 +226,7 @@ Os cenários têm como foco as atividades que as pessoas realizam nas organizaç
 |**Exceção:**|Não existirem mensagens enviadas antes|
 |**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona um [chat](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#chat).<br></br> **Restrição:** O [chat](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#chat) pode ser um [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo), [supergrupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#supergrupo), [canal](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#canal) ou um [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato).<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona uma mensagem que ele queira fixar.<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica em fixar mensagem.|
 
-#### Ligar para um contato
+#### 2.17 Ligar para um contato
 
 |**Título:**|ligar para um contato|
 |:---------:|:--------------------|
