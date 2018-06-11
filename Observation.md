@@ -7,7 +7,7 @@ Data|Descrição|Autor
 
 <br></br>
 
-## Introdução
+## 1. Introdução
 As observações fornecem uma maneira direta de se examinar indivíduos em seu ambiente e como eles
 desempenham o seu trabalho ou tarefas e executam processos. É particularmente útil para processos detalhados
 quando as pessoas que usam o produto têm dificuldade ou relutam em expressar os seus requisitos. A
@@ -16,7 +16,7 @@ externamente por um observador acompanhando um especialista de negócios na exec
 Também pode ser feita por um “observador participante” que de fato realiza um processo ou procedimento
 para experimentar como o mesmo é feito e descobrir requisitos ocultos[1].
 
-## Observação
+## 2. Observação
 
 **O usuário ao criar sua conta no Telegram**
 
