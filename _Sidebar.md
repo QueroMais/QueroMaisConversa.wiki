@@ -42,11 +42,14 @@
 
 + [[Primeira Sprint | First Sprint]]
 
++ [[Pirâmide de Requisitos|Piramide-Requisitos]]
+
+#### **Framework Modelagem**
+
 + [[NFR Framework | NFR Framework]]
 
 + [[i* Framework|i-Framework]]
 
-+ [[Pirâmide de Requisitos|Piramide-Requisitos]]
 
 #### **Análise**
 

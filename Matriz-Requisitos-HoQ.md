@@ -4,9 +4,10 @@ Data |Descrição | Autor
 -----|----------|------
 05/06/18 | Primeira versão da Matriz do HoQ | Hiroshi
 
-### Introdução
+### 1. Introdução
 
 
+### 2. Matriz de Requisitos da House Of Quality
 ___
 
 Cód. | Cód. Assoc | Prioridade | Complexidade | Fase | Descrição | Tipo | Solicitante | Validador | Status | Data Criação Requisito | Comentários

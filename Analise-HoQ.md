@@ -19,8 +19,8 @@ Fagan pode ser utilizado para validar os resultados de processos.
 <br>
 
 ![Analise HoQ v1](img/analise_hoq/Fagan-HoQv1.png)
-
 <br>
+Após a primeira iteração foi refatorado o documento para atender aos a checklist. 
 
 ![Analise HoQ v2](img/analise_hoq/Fagan-HoQv2.png)
 <br>
