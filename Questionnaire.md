@@ -9,6 +9,15 @@
 
 <br></br>
 
+## Sumário
+
+1. [Introdução](#1-introdução)
+2. [Perguntas](#2-perguntas)
+3. [Resultados](#3-resultados)
+4. [Referências](#4-referências)
+___
+<br></br>
+
 ## 1. Introdução
 
 O uso de questionários é uma das técnicas de coleta de dados mais frequentemente
