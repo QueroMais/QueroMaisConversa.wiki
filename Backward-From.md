@@ -8,7 +8,7 @@
 <br></br>
 ___
 
-## Introdução
+## 1. Introdução
 
 Nosso grupo preencheu a tabela do Backward From listando todos os requisitos da aplicação, e ligando os mesmos nos artefatos como NFR, I*, Histórias de Usuários, seus Casos de Uso e quando possível nos Léxicos e Cenários, quando ligados diretamente. Após preenchê-lo, conseguimos descobrir alguns detalhes que estavam faltando nos artefatos desenvolvidos.
 
