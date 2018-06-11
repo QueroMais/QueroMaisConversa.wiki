@@ -38,7 +38,7 @@
 
 + [[Product Backlog | Backlog]]
 
-+ [[Primeira Sprint | First Sprint.md]]
++ [[Primeira Sprint | First Sprint]]
 
 + [[NFR Framework | NFR Framework]]
 
