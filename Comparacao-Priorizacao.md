@@ -5,10 +5,10 @@ Data|Descrição|Autor
 09/06/18|Adicionando Introdução e tabela de comparação|Hiroshi
 <br></br>
 
-### Introdução
+### 1. Introdução
 Utilizando o House of Quality, MoSCoW e o First Things First é possível comparar quais funcionalidades as priorizações decidiram como aspectos mais importante.
 
-### Tabela de Comparação
+### 2. Tabela de Comparação
 Abaixo temos alguns dos mais importantes de cada tabela.
 
 ![Tabela de Comparacao](img/HoQ/tabelaComparacao.png)

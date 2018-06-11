@@ -7,6 +7,7 @@
 |11/04/18|Inserindo cenários|Cleber Júnior, Lucas Pereira|
 |23/05/18|Inserindo cenário adicionando o bot|Felipe Borges de Souza Chaves|
 |10/05/18|Sumário adicionado|Mateus Nóbrega|
+|10/05/18|Modificando Introdução|Hiroshi|
 
 <br></br>
 
@@ -45,6 +46,7 @@
 
 Trata-se de uma estratégia reconhecida para compreender as interações entre ambientes e sistemas. Assim como elicitar a parte comportamental do software, sua dinâmica e/ou seu fluxo.
 
+Segundo definição do dicionário Aurélio, o termo “cenário” significa: “Lugar onde ocorre algum fato, ou onde decorre a ação, ou parte da ação, de uma peça, romance, filme, etc”.
 
 ## Cenários
 

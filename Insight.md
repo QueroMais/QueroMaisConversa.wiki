@@ -3,11 +3,14 @@
 Data|Descrição|Autor
 -|-|-
 27/03/18|Desenvolvimento da Introspecção|Lucas Siqueira e Felipe Borges
+10/06/18|Adição de Introdução | Lucas Hiroshi
 
 <br></br>
 
-## Introspecção
+## 1. Introdução
+A técnica de introspecção se baseia em imaginar que tipo de sistema eu iria querer se eu estivesse executando esta tarefa, utilizando este equipamento, entre outros. Ou seja, imaginar que propriedades um sistema deveria possuir de forma a obter sucesso[1].
 
+## 2. Realizando a Introspecção
 
 1) A interface deve ser agradável e intuitiva
 2) Quero ter uma certa segurança que meus dados e conversas não serão usados para outros fins
@@ -33,6 +36,7 @@ Data|Descrição|Autor
 
 <br></br>
 
-**Referências**
+### 3. Referências
+[1]PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK® 5a. ed. EUA: Project Management Institute, 2013.
 
 _Telegram FAQ. Acessível em: https://telegram.org/faq/br_
