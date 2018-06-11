@@ -42,7 +42,24 @@
 * 2.18 [UC18: Adicionar Contato](#UC18)
 * 2.19 [UC19: Gerenciar Chats](#UC19)
 * 2.20 [UC20: Abrir Chat](#UC20)
-
+* 2.21 [UC21: Criar chat secreto](#UC21)
+* 2.22 [UC22: Criar Grupo](#UC22)
+* 2.23 [UC32: Criar Canal](#UC23)
+* 2.24 [UC24: Gerenciar Chat](#UC24)
+* 2.25 [UC25: Gerenciar Grupo](#UC25)
+* 2.26 [UC26: Gerenciar Canal](#UC26)
+* 2.27 [UC27: Gerenciar Chat Secreto](#UC27)
+* 2.28 [UC28: Abrir Chat](#UC28)
+* 2.29 [UC29: Enviar mensagem de texto](#UC29)
+* 2.30 [UC30: Enviar localização](#UC30)
+* 2.31 [UC31: Enviar áudio](#UC31)
+* 2.32 [UC32: Enviar Imagem](#UC32)
+* 2.33 [UC33: Compartilhar Contato](#UC33)
+* 2.34 [UC34: Enviar música](#UC34)
+* 2.35 [UC35: Enviar Vídeo](#UC35)
+* 2.36 [UC36: Enviar arquivo](#UC36)
+* 2.37 [UC37: Stickers e emoticons](#UC37)
+* 2.38 [UC38: Visualizar mensagens](#UC38)
 
 ## Diagramas
 
@@ -800,7 +817,7 @@
 
 **Condições posteriores:** A localização é enviada.
 
-### <a name="UC31">UC31: Enviar audio</a>
+### <a name="UC31">UC31: Enviar áudio</a>
 
 **Descrição:** Este caso de uso permite ao usuário enviar uma mensagem de voz.
 
