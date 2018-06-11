@@ -6,7 +6,16 @@ Data|Descrição|Autor
 02/04/18|Gráfico Geral Competidores|Hiroshi e Cleber
 02/04/18|Gráficos de Competidores do Telegram e de comparação com o Whatsapp|Hiroshi e Cleber
 09/06/18|Adicionando Introdução e retirada da tabela de comparação|Hiroshi
+
 <br></br>
+## Sumário
+
+1. [Introdução](#1-introdução)
+2. [House of Quality](#2-house-of-quality)
+3. [Gráfico de comparação dos competidores](#3-gráfico-de-comparação-dos-competidores)
+4. [Gráfico de desempenho do Telegram](#4-gráfico-de-desempenho-do-telegram)
+5. [Gráfico Telegram vs WhatsApp](#5-gráfico-telegram-vs-whatsapp)
+6. [Referências](#6-referências)
 
 ### 1. Introdução
 O House of Quality é um método utilizado utilizado para planejar  um novo produto e coletar informações do que os clientes querem e precisam de um produto. Sendo uma das ferramentas básicas do Quality Function Deployment (QFD) originado em 1972 na Mitsubishi em sua doca de Kobe[1].

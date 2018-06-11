@@ -12,8 +12,12 @@ Data|Descrição|Autor
 2. [Realizando a Introspecção](#2-realizando-a-introspecção)
 3. [Referências](#3-referências)
 
+<br></br>
+
 ## 1. Introdução
 A técnica de introspecção se baseia em imaginar que tipo de sistema eu iria querer se eu estivesse executando esta tarefa, utilizando este equipamento, entre outros. Ou seja, imaginar que propriedades um sistema deveria possuir de forma a obter sucesso[1].
+
+<br></br> 
 
 ## 2. Realizando a Introspecção
 

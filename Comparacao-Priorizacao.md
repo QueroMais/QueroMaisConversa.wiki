@@ -2,7 +2,8 @@
 
 Data|Descrição|Autor
 -|-|-
-09/06/18|Adicionando Introdução e tabela de comparação|Hiroshi
+09/06/18|Adicionando Introdução e tabela de comparação|Hiroshi|
+
 <br></br>
 
 ### 1. Introdução

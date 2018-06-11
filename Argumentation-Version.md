@@ -2,7 +2,7 @@
 ## Sumário
 
 1. [Introdução](#1-introdução)
-2. [Versões das Argumentações](#versões-das-argumentações)
+2. [Versões das Argumentações](#2-versões-das-argumentações)
 
 ### 1. Introdução
 
