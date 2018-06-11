@@ -3,7 +3,7 @@
 Data |Descrição | Autor
 -----|----------|------
 05/04/18 | Primeira versão dos Richpicture| Cléber
-10/06/18 | Adicionando Introdução | Cléber
+10/06/18 | Adicionando Introdução | Cléber e Hiroshi
 
 ## Introdução
 
@@ -29,3 +29,7 @@ Versões dos RichPictures Gerais:
    + [[Chat Secreto|RichPicture-Chat-Secreto]]
    + [[Novos Usuários|RichPicture-Novos-Usuarios]]
    + [[Api do telegram|api-telegram]]
+
+## Resultados
+
+Com os RichPictures temos uma visão geral desde sua concepção até os seus competidores do Telegram e entendemos melhor o seu funcionamento. 
