@@ -10,6 +10,7 @@
 |09/06/18|Casos de uso UC05, UC06 e UC07 adicionados|Cleber|
 |10/06/18|Casos de uso UC19, UC20 e UC21 adicionados|Felipe Borges|
 |10/06/18|Casos de uso UC25, UC26 e UC27 adicionados|Guilherme|
+|09/06/18|Adicionando UC12, UC13 e UC14 á especificação de casos de uso do diagrama geral|Lucas Macêdo|
 
 
 
@@ -311,6 +312,80 @@
 > - **4.** - O caso de uso é encerrado.
 
 **Fluxo de Exceção:** Não há fluxo exceção.
+
+<br></br>
+
+### UC12: Utilizar Suporte
+
+**Descrição:** Este caso de uso permite ao usuário utilizar o suporte do telegram.
+
+**Ator principal:** Usuário.
+
+**Pré Condições:** Conexão com a internet, estar utilizando a versão do telegram para celular.
+
+**Fluxo Principal:** Este fluxo se inicia quando o usuário utiliza o botão no canto superior esquerdo referente a uma lista de opções, e nessa lista seleciona a opção 'Suporte'.
+> - **1.** - Uma lista com as funções de suporte do telegram é exibida.
+> - **2.** - O caso de uso é encerrado.
+
+**Fluxo Alternativo:** Não há fluxo alternativo.
+
+**Fluxo de Exceção:** Não há fluxo de exceção.
+
+<br></br>
+
+### UC13: Vincular Conta
+
+**Descrição:** Este caso de uso permite ao usuário vincular uma nova conta ao telegram.
+
+**Ator principal:** Usuário.
+
+**Pré Condições:** Conexão com a internet, estar utilizando a versão do telegram para celular e não ter atingido o número máximo(3) de contas possíveis de se adicionar ao app para cell.
+
+**Fluxo Principal:** Este fluxo se inicia quando o usuário utiliza o botão no canto superior esquerdo referente a uma lista de opções, e toca na foto de perfil para expandir a lista de usuários ativos no app.
+> - **1.** - Uma lista com os usuários ativos do telegram no cell do usuário é exibida.
+> - **2.** - O usuário seleciona a opção "Adicionar nova conta".
+> - **3.** - Uma nova tela requerendo o número de telefone da conta a ser adicionada é carregada.
+> - **4.** - O usuário insere o número de telefone da conta a ser vinculada. [FA12]
+> - **5.** - O sistema envia um sms com um código de ativação para o número de telefone fornecido pelo usuário. [FE06] 
+> - **6.** - Uma nova tela requerendo o código de ativação da conta a ser adicionada é carregada.
+>  - **7.** - O usuário insere o código de ativação da conta.
+> - **8.** - O caso de uso é encerrado.
+
+
+**Fluxo alternativo:**
+###### [FA12] O usuário seleciona a opção sincronizar contatos.
+> - **1.** - A checkboox sincronizar contatos é marcada.
+> - **2.** - O usuário retorna ao passo 5 do fluxo principal.
+
+**Fluxo de Exceção:**
+
+###### [FE06] O usuário insere um número de telefone invalido.
+> - **1.** - O sistema verifica que o número passado pelo usuário é invalido.
+> - **2.** - O usuário é redirecionado novamente ao passo 3 do fluxo principal, para que insira um número válido.
+
+<br></br>
+
+### UC14: Fazer Pergunta 
+
+**Descrição:** Este caso de uso permite ao usuário fazer uma pergunta ao suporte do telegram.
+
+**Ator principal:** Usuário.
+
+**Pré Condições:** Conexão com a internet, estar utilizando a versão do telegram para celular.
+
+**Fluxo Principal:** Este fluxo se inicia quando o usuário seleciona a opção "Fazer uma pergunta", na lista de opções de 'Suporte'.
+> - **1.** - Um modal é aberto com a seguinte mensagem "Note que o suporte do telegram é feito por voluntários. Tentaremos responder o mais rápido possível, mas pode demorar um pouco. Por favor verifique a página de perguntas frequentes do Telegram: há dicas e respostas para a maioria das perguntas.", e as seguintes opções: "Ok" e "Perguntas frequentes".[FA13]
+> - **2.** - O usuário seleciona a opção "Ok".
+> - **3.** - Um chat com o suporte voluntário do telegram é aberto para que o usuário possa fazer sua pergunta.
+> - **4.** - O caso de uso é encerrado.
+
+**Fluxo Alternativo:**
+
+###### [FA13] O usuário seleciona a opção perguntas frequentes.
+> - **1.** - O sistema inicia o UC07.
+> - **2.** - O usuário vai direto ao passo 4 do fluxo principal.
+
+**Fluxo de Exceção:** Não há fluxo de exceção.
 
 <br></br>
 
