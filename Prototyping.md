@@ -13,15 +13,15 @@
 ## Sumário
 
 1. [Introdução](#1-introdução)
-2. [Funcionalidades Encontradas](#funcionalidades-encontradas)
-3. [Protótipo](#protótipo)
-* 3.1 [Visão Geral das telas](#visao-geral-das-telas)
-* 3.2 [Tela inicial do aplicativo](#tela-inicial-do-aplicativo)
-* 3.3 [Definir papel de parede](#definir-papel-de-parede)
-* 3.4 [Marcar mensagem como não lida](#marcar-mensagem-como-não-lida)
-* 3.5 [Votar no administrador do grupo](#votar-no-administrador-do-grupo)
-* 3.6 [Exportar mensagens](#exportar-mensagens)
-4. [Referências](#referencias)
+2. [Funcionalidades Encontradas](#-funcionalidades-encontradas)
+3. [Protótipo](#3-protótipo)
+* 3.1 [Visão Geral das telas](#31-visao-geral-das-telas)
+* 3.2 [Tela inicial do aplicativo](#32-tela-inicial-do-aplicativo)
+* 3.3 [Definir papel de parede](#33-definir-papel-de-parede)
+* 3.4 [Marcar mensagem como não lida](#34-marcar-mensagem-como-não-lida)
+* 3.5 [Votar no administrador do grupo](#35-votar-no-administrador-do-grupo)
+* 3.6 [Exportar mensagens](#36-exportar-mensagens)
+4. [Referências](#4-referencias)
 ___
 <br></br>
 
