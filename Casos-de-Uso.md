@@ -346,7 +346,7 @@
 > - **2.** - O usuário seleciona a opção "Adicionar nova conta".
 > - **3.** - Uma nova tela requerendo o número de telefone da conta a ser adicionada é carregada.
 > - **4.** - O usuário insere o número de telefone da conta a ser vinculada. [FA12]
-> - **5.** - O sistema envia um sms com um código de ativação para o número de telefone fornecido pelo usuário. [FE06] 
+> - **5.** - O sistema envia um sms com um código de ativação para o número de telefone fornecido pelo usuário. [FE06]
 > - **6.** - Uma nova tela requerendo o código de ativação da conta a ser adicionada é carregada.
 >  - **7.** - O usuário insere o código de ativação da conta.
 > - **8.** - O caso de uso é encerrado.
@@ -365,7 +365,7 @@
 
 <br></br>
 
-### UC14: Fazer Pergunta 
+### UC14: Fazer Pergunta
 
 **Descrição:** Este caso de uso permite ao usuário fazer uma pergunta ao suporte do telegram.
 
@@ -389,7 +389,7 @@
 
 <br></br>
 
-### UC15: Acessar política de privacidade 
+### UC15: Acessar política de privacidade
 
 **Descrição:**  Este caso de uso permite ao usuário acessar a política de privacidade do telegram.
 
@@ -418,15 +418,15 @@
 
 **Fluxo Principal:** Este caso de uso se inicia quando o usuário está na tela inicial do telegram.
 > - **1.** - Uma lista de chats é mostrada.
-> - **2.** - O usuário pode organizar o chat[FA],[FA].
+> - **2.** - O usuário pode organizar o chat[FA14],[FA15].
 > - **3.** - O caso de uso é encerrado.
 
 **Fluxo alternativo:**
-###### [FA] O deseja criar um chat.
+###### [FA14] O deseja criar um chat.
 > - **1.** - Seleciona o botão de opções.
 > - **2.** - Clica para iniciar o chat.
 
-##### [FA] O usuário deseja mutar o chat
+##### [FA15] O usuário deseja mutar o chat
 > - **1.** - O usuário seleciona o chat.
 > - **2.** - clica na opção de silenciar
 > - **3.** - Escolhe o período
@@ -444,12 +444,12 @@
 **Pré Condições:** Ter uma conta no telegram.
 
 **Fluxo Principal:** Este caso de uso se inicia quando o usuário está na tela inicial do telegram.
-> - **1.** - Clica na caixa de algum chat [FA].
+> - **1.** - Clica na caixa de algum chat [FA16].
 > - **2.** - O chat é aberto.
 > - **3.** - O caso de uso é encerrado.
 
 **Fluxo alternativo:**
-###### [FA] Clicar na notificação do chat.
+###### [FA16] Clicar na notificação do chat.
 > - **1.** - A notificação aparece para o usuário.
 > - **2.** - Clica para abrir o chat.
 
@@ -472,6 +472,7 @@
 > - **4.** - O caso de uso é encerrado.
 
 **Fluxo alternativo:** Não há fluxo alternativo
+
 **Fluxo de Exceção:** Não há fluxo exceção.
 
 <br></br>
@@ -516,11 +517,11 @@
 > - **6.** - O caso de uso é encerrado.
 
 **Fluxo Alternativo:**
-##### [FA] O usuário não seleciona um contato:
+##### [FA17] O usuário não seleciona um contato:
 > - **1.** - O canal é criado apenas com o usuário como único membro.
-##### [FA] O usuário seleciona a opção de canal público:
+##### [FA18] O usuário seleciona a opção de canal público:
 > - **1.** - O usuário define um link de convite.
-> - **2.** - O caso de uso continua na etapa **4** do fluxo principal.
+> - **2.** - O caso de uso continua na etapa do fluxo principal.
 
 **Condições posteriores:** O canal é criado.
 
@@ -623,23 +624,23 @@
 **Pré Condições:** Conexão com a internet, existir um chat para ser aberto.
 
 **Fluxo Principal:**  Este caso de uso inicia quando o usuário abre um chat no histórico de conversas.
-> - **1.** - O usuário seleciona o chat no histórico.[FE]
+> - **1.** - O usuário seleciona o chat no histórico.[FE08]
 > - **2.** - O chat é aberto.
 > - **3.** -  O caso de uso é encerrado.
 
 **Fluxo Alternativo:**
 
-##### [FA] O usuário abre um chat pela lista de contatos:
-> - **1.** - O usuário abre a lista de contatos.[FE].
+##### [FA19] O usuário abre um chat pela lista de contatos:
+> - **1.** - O usuário abre a lista de contatos.[FE07].
 > - **2.** - O usuário seleciona o contato.
 > - **3.** - O chat é aberto.
 > - **4.** - O caso de uso é encerrado.
 
 **Fluxo de Exceção:**
 
-##### FE - O usuário não possui um contato.
+##### FE07 - O usuário não possui um contato.
 > - **1.** - O sistema abre uma lista vazia.
-##### FE - O usuário não possui um histórico de conversas.
+##### FE08 - O usuário não possui um histórico de conversas.
 > - **1.** - O sistema não carrega o histórico.
 > - **2.** - Para abrir um chat necessita acessar os contatos.
 
@@ -663,17 +664,17 @@
 
 **Fluxo Alternativo:**
 
-##### [FA] O usuário envia uma mensagem copiada:
+##### [FA20] O usuário envia uma mensagem copiada:
 > - **1.** - O usuário clica na caixa de texto.
 > - **2.** - O usuário pressiona a caixa de texto.
-> - **3.** - O usuário acessa sua área de transferência.[FE].
+> - **3.** - O usuário acessa sua área de transferência.[FE09].
 > - **4.** - O usuário escolhe um texto da área de transferência.
 > - **5.** - O usuário envia o texto.
 > - **6.** - O caso de uso é encerrado.
 
 **Fluxo de Exceção:**
 
-##### FE - O usuário não possui mensagens copiadas.
+##### FE09 - O usuário não possui mensagens copiadas.
 > - **1.** -  A área de transferência está vazia.
 
 **Condições posteriores:** Condições posteriores: A mensagem é enviada.
@@ -688,21 +689,21 @@
 
 **Fluxo Principal:**   Este caso de uso se inicia quando o usuário utiliza o símbolo de um clip e depois a opção de localização.
 > - **1.** - O usuário aperta o botão da localização.
-> - **2.** - A localização atual é carregada.[FE].
+> - **2.** - A localização atual é carregada.[FE10].
 > - **3.** - O usuário envia a localização.
 > - **4.** -  O caso de uso é encerrado.
 
 **Fluxo Alternativo:**
 
-##### [FA] O usuário envia a localização em tempo real:
+##### [FA21] O usuário envia a localização em tempo real:
 > - **1.** - O usuário aperta o botão da localização.
-> - **2.** - A localização atual é carregada[FE]
+> - **2.** - A localização atual é carregada[FE10]
 > - **3.** - O usuário envia a localização em tempo real.
 > - **4.** - O caso de uso é encerrado.
 
 **Fluxo de Exceção:**
 
-##### FE - O dispositivo não possui acesso aos mapas..
+##### FE10 - O dispositivo não possui acesso aos mapas..
 > - **1.** -  O mapa não é carregado.
 
 **Condições posteriores:** A localização é enviada.
@@ -717,14 +718,14 @@
 
 **Fluxo Principal:** Este caso de uso se inicia quando o usuário utiliza o símbolo de um microfone.
 > - **1.** - O usuário pressiona o microfone.
-> - **2.** - O áudio começa a ser gravado.
+> - **2.** - O áudio começa a ser gravado.[FE11]
 > - **3.** - O usuário para de pressionar o microfone..
 > - **4.** - O áudio é enviado.
 > - **5.** - O caso de uso é encerrado.
 
 **Fluxo de Exceção:**
 
-##### FE - O usuário cancela o áudio.
+##### FE11 - O usuário cancela o áudio.
 > - **1.** -  O usuário arrasta o microfone para á esquerda.
 > - **2.** - O áudio é excluido.
 
@@ -746,15 +747,15 @@
 > - **5.** - O caso de uso é encerrado.
 
 **Fluxo Alternativo:**
-##### [FA] O usuário seleciona a câmera:
-> - **1.** - O usuário tira uma foto[FE].
+##### [FA22] O usuário seleciona a câmera:
+> - **1.** - O usuário tira uma foto[FE12].
 > - **2.** - O usuário pode editar a foto..
 > - **3.** - O usuário envia a foto.
 > - **4.** - O caso de uso é encerrado.
 
 **Fluxo de Exceção:**
 
-##### FE - A foto tirada não agradou o usuário.
+##### FE12 - A foto tirada não agradou o usuário.
 > - **1.** - O usuário volta para a câmera, a foto é excluída e uma nova foto é tirada.
 > - **2.** - O caso de uso é encerrado.
 
@@ -810,15 +811,15 @@
 > - **5.** - O caso de uso é encerrado.
 
 **Fluxo Alternativo:**
-##### [FA] O usuário seleciona a câmera:
-> - **1.** - O usuário grava um video[FE].
+##### [FA23] O usuário seleciona a câmera:
+> - **1.** - O usuário grava um video[FE13].
 > - **2.** - O usuário pode editar o video.
 > - **3.** - O usuário envia o video.
 > - **4.** - O caso de uso é encerrado.
 
 **Fluxo de Exceção:**
 
-##### FE - O video gravado não agradou o usuário.
+##### FE13 - O video gravado não agradou o usuário.
 > - **1.** - O usuário volta para a câmera, o video é excluída e um novo video é gravado.
 > - **2.** - O caso de uso é encerrado.
 
@@ -856,7 +857,7 @@
 > - **5.** - O caso de uso é encerrado.
 
 **Fluxo Alternativo:**
-##### [FA] O usuário adiciona texto junto com o emoticon:
+##### [FA24] O usuário adiciona texto junto com o emoticon:
 > - **1.** - O usuário escreve uma mensagem.
 > - **2.** - O usuário escolhe um emoticon.
 > - **3.** - O usuário envia a mensagem.
@@ -878,7 +879,7 @@
 > - **2.** - O caso de uso é encerrado.
 
 **Fluxo Alternativo:**
-##### [FA] Não existe um histórico:
+##### [FA25] Não existe um histórico:
 > - **1.** - Aparece uma mensagem informando que não existe mensagens naquele chat.
 > - **2.** - O caso de uso é encerrado.
 
