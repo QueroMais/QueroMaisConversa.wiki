@@ -7,6 +7,8 @@ Data|Descrição|Autor
 
 ___
 
-### RichPicture sobre a api do Telegram.
+### RichPicture sobre a API do Telegram.
+
+Esse RichPicture tem o objetivo de descrever as funcionalidades da API do Telegram.
 
 ![Api telegram](img/richpicture_version/api_telegram.png)
