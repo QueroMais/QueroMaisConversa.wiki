@@ -22,7 +22,7 @@ ___
 |-|-|-|-|-|
 |1|Épico |Desenvolvedor |Implementar o módulo de Chat|Must have|
 |2|Épico |Desenvolvedor |Implementar o módulo de Segurança|Must Have|
-|3|Épico |Desenvolvedor |Implementar o módulo de Perful e Privacidade|Should have|
+|3|Épico |Desenvolvedor |Implementar o módulo de Perful e Privacidade|Must have|
 |4|Épico |Desenvolvedor |Implementar o módulo de Grupo|Should have|
 |5|Épico |Desenvolvedor |Implementar o módulo de Nuvem|Could have|
 |6|Épico |Desenvolvedor |Implementar o módulo de API|Would have|
@@ -58,7 +58,7 @@ ___
 
 |ID|Funcionalidade|Eu, como|Gostaria de|Para|Comentários|Valor de Negócio
 |-|-|-|-|-|-|-|
-|21|Funcional |Usuário |ter um perfil personalizavél|poder dar a minha cara ao meu perfil| - |Must have|
+|21|Funcional |Usuário |ter um perfil personalizavél e único|poder dar a minha cara ao meu perfil| - |Must have|
 |22|Funcional |Usuário |restringir o acesso a informações do meu perfil|fins de privacidade| - |Must have|
 |23|Funcional |Usuário |bloquear outros usuários| | - |Must have|
 |24|Funcional |Usuário |ter um username único|manter minha identidade| - |Should have|
