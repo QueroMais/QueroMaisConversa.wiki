@@ -5,7 +5,7 @@ Data|Descrição|Autor
 
 ___
 
-### Persona Rajesh
+## Visão da persona Rajesh
 
 A _persona_ Rajesh é o focada no usuário da pessoa comum que só deseja se comunicar com amigos e outras pessoas.
 
