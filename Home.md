@@ -5,7 +5,7 @@ Bem vindos ao repositório do Grupo do Telegram da disciplina Requisitos de Soft
 ## O que é o Telegram?
 Telegram é um aplicativo de mensagens móveis e desktop baseado em nuvem com foco em segurança e velocidade.
 
-Para saber mais acesse o site do [Telegram[(https://telegram.org/)]]
+Para saber mais acesse o site do [Telegram(https://telegram.org/)]
 ## **Componentes do Grupo do Rajesh (Telegram)**
 --|Nome | Github
 -|-|-
