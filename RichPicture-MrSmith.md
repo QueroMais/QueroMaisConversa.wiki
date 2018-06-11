@@ -1,10 +1,10 @@
-## Visão do usuário Mr Smith
-
 Data|Descrição|Autor
 -|-|-
 21/03/18|Confecção do RichPicture da Persona Mr Smith|Lucas Hiroshi, Cleber
 04/04/18|Criação da página de Persona para o Mr Smith|Guilherme
 ___
+
+## Visão do usuário Mr Smith
 
 A _persona_ Mr. Smith é focada em usuários empresário para administrar times.
 
