@@ -93,6 +93,3 @@ cada mensagem possui um autor, conteúdo e tempo
 
 ![Documento](img/ontologia/Documento.jpg)
 
-### 6. Referências
-
-<!-- Citar : https://protege.stanford.edu/publications/ontology_development/ontology101.pdf -->
