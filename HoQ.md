@@ -43,6 +43,6 @@ Nesse gráfico é possível perceber que o Telegram é mais personalizável que 
 <br>
 <br>
 
-### Referências
+### 6. Referências
 -----
 - [1] Tennant, Geoff (2001). SIX SIGMA: SPC and TQM in Manufacturing and Services. Gower Publishing, Ltd. p. 6. ISBN 0-566-08374-4.
