@@ -24,6 +24,8 @@
 
  + [[House of Quality|HoQ]]
 
+ + [[Comparacao Priorizacao|Comparação entre Priorizações]]
+
 #### **Modelagem**
 
 + [[Cenários|Cenários]]
@@ -48,6 +50,7 @@
 
 + [[Checklist | Checklist]]
 + [[Abordagem AD-HOC | ad-hoc]]
++ [[Análise HoQ | Analise-HoQ]]
 
 #### **Pós-Rastreabilidade**
 
