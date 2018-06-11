@@ -29,6 +29,7 @@ ___
 |-|-|-|-|
 |1|Chat|Implementar Módulo Chat|Must have|
 |2|Segurança|Implementar Módulo de Segurança|Must have|
+|3|Perfil e Privacidade|Implementar Módulo de Perfil e Privacidade|Must have|
 
 ### __*User Stories* Priorizados__
 
@@ -37,3 +38,7 @@ ___
 |ID|Módulo|Eu, como|Gostaria de|Para|Comentários|Valor de Negócio
 |-|-|-|-|-|-|-|
 |7|Chat|Usuário |Gostaria de enviar e receber mensagens de texto|Comunicar com outros usuários| - |Must have|
+|14|Segurança|Usuário |poder optar por usar criptográfia ponta a ponta|ter mais segurança em minhas conversas| - |Must have|
+|15|Segurança|Usuário |poder definir uma senha de bloqueio|não ter minha privacidade invadida| - |Must have|
+|21|Perfil e Privacidade|Usuário |ter um perfil personalizavél e único|poder dar a minha cara ao meu perfil| - |Must have|
+|22|Perfil e Privacidade|Usuário |restringir o acesso a informações do meu perfil|fins de privacidade| - |Must have|
