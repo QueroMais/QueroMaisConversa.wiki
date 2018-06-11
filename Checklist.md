@@ -36,6 +36,17 @@ ___
 * 4.22 [Selecionar timer de autodestruição de mensagens em um chat secreto](#422-selecionar-timer-de-autodestruição-de-mensagens-em-um-chat-secreto)
 * 4.23 [Trocar foto de perfil](#423-trocar-foto-de-perfil)
 * 4.24 [Validar ao logar em um novo aparelho](#424-validar-ao-logar-em-um-novo-aparelho)
+5. [Referências](#5-referências)
+
+## 1. Introdução
+
+Uma lista de verificação é uma ferramenta estruturada, geralmente específica do componente, usada para
+verificar se um conjunto de etapas necessárias foi executado. Com base nos requisitos do projeto e nas
+práticas, as listas de verificação podem ser simples ou complexas. Muitas organizações têm listas de verificação
+padronizadas disponíveis para garantir a consistência em tarefas realizadas com frequência. Em algumas
+áreas de aplicação também existem listas de verificação disponibilizadas por associações profissionais ou
+fornecedores de serviços comerciais. As listas de verificação da qualidade devem incorporar os critérios de
+aceitação incluídos na linha de base do escopo[1].
 
 ## 2. Checklist
 ____________
@@ -156,3 +167,6 @@ ____________________________
 ### 4.24 Validar ao logar em um novo aparelho
 
 ![Validar ao logar](img/checklist/validar_ao_logar.png)
+
+### 5. Referências
+[1]PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK® 5a. ed. EUA: Project Management Institute, 2013.
