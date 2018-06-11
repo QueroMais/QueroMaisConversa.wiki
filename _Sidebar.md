@@ -49,12 +49,15 @@
 #### **Análise**
 
 + [[Checklist | Checklist]]
+
 + [[Abordagem AD-HOC | ad-hoc]]
+
 + [[Análise HoQ | Analise-HoQ]]
 
 #### **Pós-Rastreabilidade**
 
 + [[Backward From | Backward From]]
+
 + [[Matriz Requisitos HoQ | Matriz Requisitos HoQ]]
 
 ___
@@ -75,4 +78,5 @@ ___
  + [[06/06|Ponto-de-Controle-final]]
 
 #### **Metodologia**
+
  + [[Responsabilidades Scrum-Master|Scrum-Master]]

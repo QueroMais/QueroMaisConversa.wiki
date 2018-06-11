@@ -39,6 +39,10 @@ Para o desenvolvimento do protótipo utilizamos os artefatos anteriores para lev
 <br></br>
 ## Protótipo
 
+### Visão Geral das teals
+![Visão_geral](img/prototipo/prototipo-geral.PNG)
+
+
 ### Tela inicial do aplicativo
 ![Tela inicial](img/prototipo/inicial.png)
 
