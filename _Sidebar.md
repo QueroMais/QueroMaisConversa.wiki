@@ -46,6 +46,8 @@
 
 + [[i* Framework|i-Framework]]
 
++ [[Pirâmide de Requisitos|Piramide-Requisitos]]
+
 #### **Análise**
 
 + [[Checklist | Checklist]]
