@@ -12,46 +12,46 @@
 <br></br>
 
 ## Sumário
-1. [Introdução](#introdução)
-2. [Cenários](#cenários)
-* 2.1 [Abrir um chat secreto](#abrir-um-chat-secreto)
-* 2.2 [Adicionar à lista negra](#adicionar-à-lista-negra)
-* 2.3 [Adicionar um bot](#adicionar-um-bot)
-* 2.4 [Apagar contato](#apagar-contato)
-* 2.5 [Conversar com contato](#conversar-com-contato)
-* 2.6 [Conviar amigos](#convidar-amigos)
-* 2.7 [Convidar para o grupo via link](#convidar-para-o-grupo-via-link)
-* 2.8 [Criar supergrupo](#criar-supergrupo)
-* 2.9 [Criar canal](#criar-canal)
-* 2.10 [Criar grupo](#criar-grupo)
-* 2.11 [Criar um bot](#criar-um-bot)
-* 2.12 [Definir papel de parede](#definir-papel-de-parede)
-* 2.13 [Enviar arquivos](#enviar-arquivos)
-* 2.14 [Enviar áudio](#enviar-áudio)
-* 2.15 [Enviar sticker](#enviar-sticker)
-* 2.16 [Fixar mensagem](#fixar-mensagem)
-* 2.17 [Ligar para um contato](#ligar-para-um-contato)
-* 2.18 [Limpar histórico de mensagens](#limpar-historico)
-* 2.19 [Notificações](#notificações)
-* 2.20 [Realizar chamada de vídeo com um contato](#realizar-chamada)
-* 2.21 [Sair de grupo, supergrupo ou canal](#sair-de-chat)
-* 2.22 [Selecionar timer de autodestruição de mensagem em um chat secreto](#selecionar-timer)
-* 2.23 [Trocar foto de perfil](#trocar-foto-de-perfil)
-* 2.24 [Validar ao logar em um novo aparelho](#validar)
+1. [Introdução](#1-introdução)
+2. [Cenários](#2-cenários)
+* 2.1 [Abrir um chat secreto](#2-1-abrir-um-chat-secreto)
+* 2.2 [Adicionar à lista negra](#2-2-adicionar-à-lista-negra)
+* 2.3 [Adicionar um bot](#2-3-adicionar-um-bot)
+* 2.4 [Apagar contato](#2-4-apagar-contato)
+* 2.5 [Conversar com contato](#2-5-conversar-com-contato)
+* 2.6 [Conviar amigos](#2-6-convidar-amigos)
+* 2.7 [Convidar para o grupo via link](#2-7-convidar-para-o-grupo-via-link)
+* 2.8 [Criar supergrupo](#2-8-criar-supergrupo)
+* 2.9 [Criar canal](#2-9-criar-canal)
+* 2.10 [Criar grupo](#2-10-criar-grupo)
+* 2.11 [Criar um bot](#2-11-criar-um-bot)
+* 2.12 [Definir papel de parede](#2-12-definir-papel-de-parede)
+* 2.13 [Enviar arquivos](#2-13-enviar-arquivos)
+* 2.14 [Enviar áudio](#2-14-enviar-áudio)
+* 2.15 [Enviar sticker](#2-15-enviar-sticker)
+* 2.16 [Fixar mensagem](#2-16-fixar-mensagem)
+* 2.17 [Ligar para um contato](#2-17-ligar-para-um-contato)
+* 2.18 [Limpar histórico de mensagens](#2-18-limpar-historico)
+* 2.19 [Notificações](#2-19-notificações)
+* 2.20 [Realizar chamada de vídeo com um contato](#2-20-realizar-chamada)
+* 2.21 [Sair de grupo, supergrupo ou canal](#2-21-sair-de-chat)
+* 2.22 [Selecionar timer de autodestruição de mensagem em um chat secreto](##2-22-elecionar-timer)
+* 2.23 [Trocar foto de perfil](#2-23-trocar-foto-de-perfil)
+* 2.24 [Validar ao logar em um novo aparelho](#2-24-validar)
 
 
 <br></br>
 
-## Introdução
+## 1. Introdução
 
 Trata-se de uma estratégia reconhecida para compreender as interações entre ambientes e sistemas. Assim como elicitar a parte comportamental do software, sua dinâmica e/ou seu fluxo. Segundo definição do dicionário Aurélio, o termo “cenário” significa: “Lugar onde ocorre algum fato, ou onde decorre a ação, ou parte da ação, de uma peça, romance, filme, etc”.
 
 
 Os cenários têm como foco as atividades que as pessoas realizam nas organizações possibilitando uma perspectiva mais ampla dos problemas atuais onde o sistema será inserido, explicando porque ele é necessário. Eles proporcionam um desenvolvimento orientado a tarefas possibilitando maior usabilidade do sistema[1].
 
-## Cenários
+## 2. Cenários
 
-#### Abrir um chat secreto
+#### 2.1 Abrir um chat secreto
 
 |**Título:**|abrir um chat secreto|
 |:---------:|:--------------------|
