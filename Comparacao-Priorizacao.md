@@ -9,7 +9,7 @@ Data|Descrição|Autor
 Utilizando o House of Quality, MoSCoW e o First Things First é possível comparar quais funcionalidades as priorizações decidiram como aspectos mais importante.
 
 ### Tabela de Comparação
-Abaixo temos os 5 primeiros de cada tabela.
+Abaixo temos alguns dos mais importantes de cada tabela.
 
 ![Tabela de Comparacao](img/HoQ/tabelaComparacao.png)
 <br>
