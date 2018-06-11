@@ -5,18 +5,31 @@
 |25/04/18|Primeira versão do Backlog|Guilherme, Cleber, Lucas Hiroshi, Mateus, Lucas Siqueira, Lucas Marcedo|
 |05/06/18|Adicionando o Backlog à Wiki|Guilherme|
 
+<br></br>
 ___
 
-# Product Backlog
+## Sumário
+1. [Introdução](#1-introdução)
+2. [Backlog dos Módulos](#2-backlog-dos-módulos)
+* 2.1 [Módulo de Chat](#21-módulo-de-chat)
+* 2.2 [Módulo de Segurança](#22-módulo-de-segurança)
+* 2.3 [Módulo de Perfil e Privacidade](#23-módulo-de-perfil-e-privacidade)
+* 2.4 [Módulo de Grupos](#24-módulo-de-grupos)
+* 2.5 [Módulo de Nuvem](#25-módulo-de-nuvem)
+* 2.6 [Módulo de API](#26-módulo-de-api)
 
-## Introdução
+<br></br>
+
+## 1. Introdução
 
 <p align=justify>Backlog é a uma representação de uma lista de funcionalidades do sistemas, com uma breve descrição delas representadas pela <b>Voz do Usuário</b>, como por exemplo "Eu, como 'usuário' ", "Gostaria de 'escrever mensagens' ", "Para me 'comunicar com alguém' " .</p>
 
 <p align=justify>Foi decidido pelo grupo a divisão do Backlog em Módulos, que são Chat, Segurança, Perfil e Privacidade, Grupos, Nuvem e API.</p>
 
-___
-## Backlog dos Módulos
+<br></br>
+
+
+## 2. Backlog dos Módulos
 
 |ID||Eu, como|Gostaria de|Valor de Negócio
 |-|-|-|-|-|
@@ -28,7 +41,7 @@ ___
 |6|Épico |Desenvolvedor |Implementar o módulo de API|Would have|
 
 ___
-## Módulo de Chat
+### 2.1 Módulo de Chat
 
 |ID|Funcionalidade|Eu, como|Gostaria de|Para|Comentários|Valor de Negócio
 |-|-|-|-|-|-|-|
@@ -41,7 +54,7 @@ ___
 |13|Funcional |Usuário |Gostaria de defenir um papel de parede para um chat específico|Ter uma personalização diferente para cada chat.| - |Would have|
 
 ___
-## Módulo de Segurança
+### 2.2 Módulo de Segurança
 
 |ID|Funcionalidade|Eu, como|Gostaria de|Para|Comentários|Valor de Negócio
 |-|-|-|-|-|-|-|
@@ -54,7 +67,7 @@ ___
 |20|Funcional |Usuário |definir um prazo de autodestruição da minha conta por inatividade|fins de segurança| - |Would have|
 
 ___
-## Módulo de Perfil e Privacidade
+### 2.3 Módulo de Perfil e Privacidade
 
 |ID|Funcionalidade|Eu, como|Gostaria de|Para|Comentários|Valor de Negócio
 |-|-|-|-|-|-|-|
@@ -65,7 +78,7 @@ ___
 |25|Funcional |Usuário |poder ativar e desativar notificações|decidir quando desejo ser notificado| - |Could have|
 
 ___
-## Módulo de Grupos
+### 2.4 Módulo de Grupos
 
 |ID|Funcionalidade|Eu, como|Gostaria de|Para|Comentários|Valor de Negócio
 |-|-|-|-|-|-|-|
@@ -78,7 +91,7 @@ ___
 |32|Funcional |Usuário |definir um papel de parede para cada grupo|pra ter uma identidade associada a cada grupo| - |Would have|
 
 ___
-## Módulos de Nuvem
+### 2.5 Módulo de Nuvem
 
 |ID|Funcionalidade|Eu, como|Gostaria de|Para|Comentários|Valor de Negócio
 |-|-|-|-|-|-|-|
@@ -87,7 +100,7 @@ ___
 |35|Funcional |Usuário |gostaria de ter um sistema de busca| localizar rapidamente um link, texto, arquivo ou imagem salvo em nuvem.| - |Could have|
 
 ___
-## Módulos de API
+### 2.6 Módulo de API
 
 |ID|Funcionalidade|Eu, como|Gostaria de|Para|Comentários|Valor de Negócio
 |-|-|-|-|-|-|-|
