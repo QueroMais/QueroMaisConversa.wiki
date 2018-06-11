@@ -8,6 +8,22 @@
 
 <br></br>
 
+## Sumário
+
+1. [Introdução](#1-introdução)
+2. [Metodologia](#2-metodologia)
+3. [Termos escolhidos](#3-termos-escolhidos)
+4. [Visão geral](#4-visão-geral)
+* 4.1 [Todas as classes](#41-todas-as-classes)
+* 4.2 [Principais classes](#42-principais-classes)
+5. [Classes principais](#5-classes-principais)
+* 5.1 [Spacial things](#51-spacial-things)
+* 5.2 [Event](#52-event)
+* 5.3 [Timeline](#53-timeline)
+* 5.4 [Document](#54-document)
+___
+<br></br>
+
 ## Ontologia
 
 ### 1. Introdução
@@ -88,8 +104,7 @@ Cada Evento ocorre dentro de uma linha de tempo
 
 #### 5.4 Document
 
-Uma Conversa gera um Log que é um tipo de Documento sendo composta por mensagens 
+Uma Conversa gera um Log que é um tipo de Documento sendo composta por mensagens
 cada mensagem possui um autor, conteúdo e tempo
 
 ![Documento](img/ontologia/Documento.jpg)
-
