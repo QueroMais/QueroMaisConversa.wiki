@@ -9,6 +9,8 @@
 |09/06/18|Casos de uso UC04 adicionado|Cleber|
 |09/06/18|Casos de uso UC05, UC06 e UC07 adicionados|Cleber|
 |10/06/18|Casos de uso UC19, UC20 e UC21 adicionados|Felipe Borges|
+|10/06/18|Casos de uso UC25, UC26 e UC27 adicionados|Guilherme|
+
 
 
 <br></br>
@@ -449,6 +451,69 @@
 **Fluxo Alternativo:** Não há fluxo alternativo.
 
 **Condições posteriores:** O chat é gerenciado.
+
+
+### UC25: Gerenciar Grupo
+
+**Descrição:** Este caso de uso permite ao usuário gerenciar um grupo.
+
+**Ator principal:** Usuário.
+
+**Pré Condições:** Uma conta no Telegram, conexão com a internet, ter bateria no dispositivo e ter algum grupo criado.
+
+**Fluxo Principal:** Este caso de uso se inicia quando o usuário abre um grupo.
+> - **1.** - O usuário clica no botão de opções.
+> - **2.** - Uma lista com as funções do chat são abertas.
+> - **3.** - O usuário seleciona a função que deseja realizar.
+> - **4.** - É aberto uma tela especifica para cada tipo de opção.
+> - **5.** - A função é executada.
+> - **6.** - O caso de uso é encerrado.
+
+**Fluxo Alternativo:** Não há fluxo alternativo.
+
+**Condições posteriores:** O grupo é gerenciado.
+
+
+### UC26: Gerenciar Canal
+
+**Descrição:** Este caso de uso permite ao usuário gerenciar um canal.
+
+**Ator principal:** Usuário.
+
+**Pré Condições:** Uma conta no Telegram, conexão com a internet, ter bateria no dispositivo e ter algum canal criado.
+
+**Fluxo Principal:** Este caso de uso se inicia quando o usuário abre um canal.
+> - **1.** - O usuário clica no botão de opções.
+> - **2.** - Uma lista com as funções do chat são abertas.
+> - **3.** - O usuário seleciona a função que deseja realizar.
+> - **4.** - É aberto uma tela especifica para cada tipo de opção.
+> - **5.** - A função é executada.
+> - **6.** - O caso de uso é encerrado.
+
+**Fluxo Alternativo:** Não há fluxo alternativo.
+
+**Condições posteriores:** O canal é gerenciado.
+
+
+### UC27: Gerenciar Chat Secreto
+
+**Descrição:** Este caso de uso permite ao usuário gerenciar um chat secreto.
+
+**Ator principal:** Usuário.
+
+**Pré Condições:** Uma conta no Telegram, conexão com a internet, ter bateria no dispositivo e ter algum chat secreto aberto.
+
+**Fluxo Principal:** Este caso de uso se inicia quando o usuário abre um chat secreto.
+> - **1.** - O usuário clica no botão de opções.
+> - **2.** - Uma lista com as funções do chat são abertas.
+> - **3.** - O usuário seleciona a função que deseja realizar.
+> - **4.** - É aberto uma tela especifica para cada tipo de opção.
+> - **5.** - A função é executada.
+> - **6.** - O caso de uso é encerrado.
+
+**Fluxo Alternativo:** Não há fluxo alternativo.
+
+**Condições posteriores:** O chat secreto é gerenciado.
 
 <br><br>
 
