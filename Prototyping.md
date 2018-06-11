@@ -12,7 +12,7 @@
 
 ## Sumário
 
-1. [Introdução](#introdução)
+1. [Introdução](#1.-introdução)
 2. [Funcionalidades Encontradas](#funcionalidades-encontradas)
 3. [Protótipo](#protótipo)
 * 3.1 [Visão Geral das telas](#visao-geral-das-telas)
@@ -58,25 +58,25 @@ Para o desenvolvimento do protótipo utilizamos os artefatos anteriores para lev
 ![Tela inicial](img/prototipo/drawable-ldpi/Home.png)
 
 ### 3.3 Definir papel de parede
-![Definir papel de parede](img/prototipo/drawable-ldpi/Menu grupo.png)
-![Definir papel de parede](img/prototipo/drawable-ldpi/Mudar background.png)
+![Definir papel de parede](img/prototipo/drawable-ldpi/Menugrupo.png)
+![Definir papel de parede](img/prototipo/drawable-ldpi/Mudarbackground.png)
 ![Definir papel de parede](img/prototipo/drawable-ldpi/Albums.png)
-![Definir papel de parede](img/prototipo/drawable-ldpi/Grupo 1 Inicial.png)
+![Definir papel de parede](img/prototipo/drawable-ldpi/Grupo1Inicial.png)
 
 ### 3.4 Marcar mensagem como não lida
-![Marcar mensagem como não lida](img/prototipo/drawable-ldpi/Grupo 1 Inicial – 1.png)
-![Marcar mensagem como não lida](img/prototipo/drawable-ldpi/Grupo 1 Inicial – 2.png)
+![Marcar mensagem como não lida](img/prototipo/drawable-ldpi/Grupo1Inicial1.png)
+![Marcar mensagem como não lida](img/prototipo/drawable-ldpi/Grupo1Inicial2.png)
 
 ### 3.5 Votar no administrador do grupo
 
-![Votar no administrador do grupo](img/prototipo/drawable-ldpi/Grupo 1 Menu.png)
-![Votar no administrador do grupo](img/prototipo/drawable-ldpi/Grupo 1 Votar.png)
+![Votar no administrador do grupo](img/prototipo/drawable-ldpi/Grupo1Menu.png)
+![Votar no administrador do grupo](img/prototipo/drawable-ldpi/Grupo1Votar.png)
 
 ### 3.6 Exportar mensagens
 
-![Exportar mensagens](img/prototipo/drawable-ldpi/Menu grupo.png)
+![Exportar mensagens](img/prototipo/drawable-ldpi/Menugrupo.png)
 ![Exportar mensagens](img/prototipo/drawable-ldpi/Exportar.png)
-![Exportar mensagens](img/prototipo/drawable-ldpi/Exportar – 1.png)
+![Exportar mensagens](img/prototipo/drawable-ldpi/Exportar1.png)
 
 ### 4. Referências
 [1]PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK® 5a. ed. EUA: Project Management Institute, 2013.
