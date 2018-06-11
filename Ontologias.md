@@ -3,14 +3,15 @@
 |Data|Descrição|Autor|
 |-|-|-|
 |17/04/18|Criação do documento |Guilherme|
+|20/04/18|Atualização da Classes do documento |Hiroshi|
 
 <br></br>
 
-## Ontologias
+## Ontologia
 
 ### 1. Introdução
 
-A ontologia tem inicio do grego que significa "onto" (ser) e "logos" (estudo), o estudo do ser. Ela tem como origem aristotélica "categorias" e que foi utilizado como classificação das coisas.
+A palavra ontologia tem inicio do grego que significa "onto" (ser) e "logos" (estudo), o estudo do ser. Ela tem como origem aristotélica "categorias" e que foi utilizado como classificação das coisas.
 
 Uschold e Grüninger (1996) afirmam que ontologia é o termo utilizado para se referir ao entendimento compartilhado de um determinado domínio de interesse, que pode ser utilizado como uma estrutura unificada para solucionar vários tipos de problemas, dentre eles, os relacionados ao compartilhamento do conhecimento e interoperabilidade.
 
@@ -54,16 +55,28 @@ Alguns dos termos escolhidos são:
  - Canal
 
 
-### 4. Classes principais
+### 4. Visão Geral
 
-#### 4.1 Spacial Things
+#### 4.1 Todas as Classes
+![Metodologia 101](img/ontologia/geral.jpg)
 
-#### 4.2 Event
+#### 4.2 Principais Classes
+![Metodologia 101](img/ontologia/geral1.jpg)
 
-#### 4.3 Timeline
+### 5. Classes principais
 
-#### 4.4 Document
+#### 5.1 Spacial Things
+![Coisa_Existe](img/ontologia/Coisa_Existe.jpg)
 
-### 5. Referências
+#### 5.2 Event
+![Evento](img/ontologia/Evento.jpg)
+
+#### 5.3 Timeline
+![Linha_Tempo](img/ontologia/Linha_Tempo.jpg)
+
+#### 5.4 Document
+![Documento](img/ontologia/Documento.jpg)
+
+### 6. Referências
 
 <!-- Citar : https://protege.stanford.edu/publications/ontology_development/ontology101.pdf -->
