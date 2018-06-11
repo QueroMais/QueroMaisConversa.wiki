@@ -248,8 +248,7 @@ Os cenários têm como foco as atividades que as pessoas realizam nas organizaç
 |**Exceção:**||
 |**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona um [chat](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#chat).<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clina no menu.<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona a opção limpar histórico e confirma.|
 
-#### 2.19 
-Notificações
+#### 2.19 Notificações
 
 |**Título:**|notificações|
 |:---------:|:-----------|
