@@ -20,12 +20,18 @@
 ___
 <br></br>
 
-## Introdução
+## 1. Introdução
+Construir um protótipo é um método para se obter respostas iniciais sobre os requisitos através de um
+modelo funcional do produto esperado, antes de efetivamente construí-lo. Já que um protótipo é tangível,
+ele permite que as partes interessadas façam experiências com um modelo do seu produto final ao invés
+de somente discutirem representações abstratas dos seus requisitos. Os protótipos suportam o conceito
+de elaboração progressiva em ciclos iterativos de criação de modelos em tamanho natural, experiências
+de usuários, geração de opiniões e revisão do protótipo[1]. 
 
 Para o desenvolvimento do protótipo utilizamos os artefatos anteriores para levantar as funcionalidades demonstradas. Também foi utizada a opinião dos usuários do Telegram postadas no 'reddit' para levantar funcionalidades.
 
 <br></br>
-## Funcionalidades Encontradas
+## 2. Funcionalidades Encontradas
 
 | Proposta | Sugerido por | Pesquisado por | Status | Link |
 |----------|--------------|----------------|--------|------|
@@ -37,23 +43,27 @@ Para o desenvolvimento do protótipo utilizamos os artefatos anteriores para lev
 | Organizar stickers | Guilherme/Felipe | | Em andamento | |
 
 <br></br>
-## Protótipo
+## 3. Protótipo
 
-### Visão Geral das teals
+### 3.1 Visão Geral das telas
 ![Visão_geral](img/prototipo/prototipo-geral.PNG)
 
 
-### Tela inicial do aplicativo
+### 3.2 Tela inicial do aplicativo
 ![Tela inicial](img/prototipo/inicial.png)
 
-### Definir papel de parede
+### 3.3 Definir papel de parede
 ![Definir papel de parede](img/prototipo/papel_de_parede1.png)
 ![Definir papel de parede](img/prototipo/papel_de_parede2.png)
 
-### Marcar mensagem como não lida
+### 3.4 Marcar mensagem como não lida
 ![Marcar como não lida](img/prototipo/marcar_nao_lida1.png)
 ![Marcar como não lida](img/prototipo/marcar_nao_lida2.png)
 
-### Votar no administrador do grupo
+### 3.5 Votar no administrador do grupo
 ![Votar Admin](img/prototipo/votar_admin1.png)
 ![Votar Admin](img/prototipo/votar_admin2.png)
+
+### 3. Referências
+[1]PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK® 5a. ed. EUA: Project Management Institute, 2013.
+
