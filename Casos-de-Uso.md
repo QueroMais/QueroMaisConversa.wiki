@@ -15,6 +15,15 @@
 
 <br></br>
 
+
+## Sumário
+
+1. [Diagramas](#diagramas)
+* 1.1 [Diagrama Geral](#diagrama-geral)
+* 1.2 [Diagrama Abrir Chat](#diagrama-abrir-chat)
+2. [Especificações dos Casos de Uso do Diagrama Geral](#esp-geral)
+* 2.1 [UC01: Fazer login](#UC01)
+
 ## Diagramas
 
 ### Diagrama Geral
@@ -27,7 +36,7 @@
 
 <br></br>
 
-## Especificações de casos de uso do diagrama geral:
+## <a name="esp-geral">Especificações dos Casos de Uso do Diagrama geral</a>
 
 
 ### <a name="UC01">UC01: Fazer login</a>
