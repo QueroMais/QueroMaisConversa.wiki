@@ -10,7 +10,7 @@
 |09/06/18|Casos de uso UC05, UC06 e UC07 adicionados|Cleber|
 |10/06/18|Casos de uso UC19, UC20 e UC21 adicionados|Felipe Borges|
 |10/06/18|Casos de uso UC25, UC26 e UC27 adicionados|Guilherme|
-|09/06/18|Adicionando UC12, UC13, UC14 e UC15 á especificação de casos de uso do diagrama geral|Lucas Macêdo|
+|10/06/18|Adicionando UC12, UC13, UC14 e UC15 á especificação de casos de uso do diagrama geral|Lucas Pereira|
 
 
 
