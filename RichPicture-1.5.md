@@ -1,5 +1,3 @@
-## RichPicture 1.5
-
 ### Histórico
 
 Data|Descrição|Autor
