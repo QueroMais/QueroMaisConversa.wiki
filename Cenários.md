@@ -35,7 +35,7 @@
 * 2.19 [Notificações](#219-notificações)
 * 2.20 [Realizar chamada de vídeo com um contato](#220-realizar-chamada)
 * 2.21 [Sair de grupo, supergrupo ou canal](#221-sair-de-chat)
-* 2.22 [Selecionar timer de autodestruição de mensagem em um chat secreto](#222-elecionar-timer)
+* 2.22 [Selecionar timer de autodestruição de mensagem em um chat secreto](#222-selecionar-timer)
 * 2.23 [Trocar foto de perfil](#223-trocar-foto-de-perfil)
 * 2.24 [Validar ao logar em um novo aparelho](#224-validar)
 
