@@ -7,6 +7,10 @@ Data|Descrição|Autor
 
 <br></br>
 
+## Introdução
+Esse documento foi criado no começo do projeto para o grupo ter noção de todas as funcionalidades que a aplicação oferece, para assim facilitar a criação de documentos e elicitação de requisitos.
+
+
 ## Funcionalidades
 
 **Privacidade/Segurança**
