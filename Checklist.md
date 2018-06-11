@@ -6,7 +6,38 @@
 |08/06/18|Adicionando o checklist à Wiki|Cleber|
 ___
 
-## Checklist
+<br></br>
+## Sumário
+
+1. [Introdução](#1-introdução)
+2. [Checklist](#2-Checklist)
+3. [Tabela de Inspeção](#3-tabela-de-inspeção)
+* 4.1 Abri chat secreto(#41-abri-chat-secreto)
+* 4.2 Adicionar à lista negra
+* 4.3 Adicionar um bot
+* 4.4 Apagar contato
+* 4.5 Conversar com contato
+* 4.6 Convidar amigos
+* 4.7 Convidar para o grupo via link
+* 4.8 Criar canal
+* 4.9 Criar grupo
+* 4.10 Criar supergrupo
+* 4.11 Criar um bot
+* 4.12 Definir papel de parede
+* 4.13 Enviar arquivo
+* 4.14 Enviar audio
+* 4.15 Enviar sticker
+* 4.16 Fixar mensagem
+* 4.17 Ligar para um contato
+* 4.18 Limpar histórico de mensagens
+* 4.19 Notificações
+* 4.20 Realizar chamada de vídeo com um contato
+* 4.21 Sair de grupo, supergrupo ou canal
+* 4.22 Selecionar timer de autodestruição de mensagens em um chat secreto
+* 4.23 Trocar foto de perfil
+* 4.24 Validar ao logar em um novo aparelho
+
+## 2. Checklist
 ____________
 
 | ID | Descrição | Impacto |
@@ -23,105 +54,105 @@ ____________
 | 10 | O cenário leva em conta o ponto de vista do utilizador | Baixo |
 | 11 | O cenário é de fácil compreensão | Baixo |
 
-## Tabela de Inspeção
+## 3. Tabela de Inspeção
 _____________________
 
 ![Tabela de Inspeção](img/checklist/tabela_inspecao.png)
 
-## Inspeções de Casos de Uso
+## 4. Inspeções de Casos de Uso
 ____________________________
-### Abri chat secreto
+### 4.1 Abri chat secreto
 
 ![Abrir chat secreto](img/checklist/abrir_chat_secreto.png)
 
-### Adicionar à lista negra
+### 4.2 Adicionar à lista negra
 
 ![Adicionar à lista negra](img/checklist/adicionar_lista_negra.png)
 
-### Adicionar um bot
+### 4.3 Adicionar um bot
 
 ![Adicionar um Bot](img/checklist/adicionar_um_bot.png)
 
-### Apagar contato
+### 4.4 Apagar contato
 
 ![Apagar contato](img/checklist/apagar_contato.png)
 
-### Conversar com contato
+### 4.5 Conversar com contato
 
 ![Convesar com contato](img/checklist/conversar_com_contato.png)
 
-### Convidar amigos
+### 4.6 Convidar amigos
 
 ![Convidar amigos](img/checklist/convidar_amigos.png)
 
-### Convidar para o grupo via link
+### 4.7 Convidar para o grupo via link
 
 ![Convidar via link](img/checklist/convidar_via_link.png)
 
-### Criar canal
+### 4.8 Criar canal
 
 ![Criar canal](img/checklist/criar_canal.png)
 
-### Criar grupo
+### 4.9 Criar grupo
 
 ![Criar grupo](img/checklist/criar_grupo.png)
 
-### Criar supergrupo
+### 4.10 Criar supergrupo
 
 ![Criar supergrupo](img/checklist/criar_supergrupo.png)
 
-### Criar um bot
+### 4.11 Criar um bot
 
 ![Criar Bot](img/checklist/criar_um_bot.png)
 
-### Definir papel de parede
+### 4.12 Definir papel de parede
 
 ![Definir papel de parede](img/checklist/definir_papel_parede.png)
 
-### Enviar arquivo
+### 4.13 Enviar arquivo
 
 ![Enviar arquivo](img/checklist/enviar_arquivo.png)
 
-### Enviar audio
+### 4.14 Enviar audio
 
 ![Enviar audio](img/checklist/enviar_audio.png)
 
-### Enviar sticker
+### 4.15 Enviar sticker
 
 ![Enviar sticker](img/checklist/enviar_sticker.png)
 
-### Fixar mensagem
+### 4.16 Fixar mensagem
 
 ![Fixar mensagem](img/checklist/fixar_mensagem.png)
 
-### Ligar para um contato
+### 4.17 Ligar para um contato
 
 ![Ligar para um contato](img/checklist/ligar_para_contato.png)
 
-### Limpar histórico de mensagens
+### 4.18 Limpar histórico de mensagens
 
 ![Limpar histórico de mensagens](img/checklist/limpar_historico_de_mensagens.png)
 
-### Notificações
+### 4.19 Notificações
 
 ![Notificações](img/checklist/notificacoes.png)
 
-### Realizar chamada de vídeo com um contato
+### 4.20 Realizar chamada de vídeo com um contato
 
 ![Realizar chamada de video](img/checklist/realizar_chamada_video.png)
 
-### Sair de grupo, supergrupo ou canal
+### 4.21 Sair de grupo, supergrupo ou canal
 
 ![Sair de grupo, supergrupo, canal](img/checklist/sair_grupo_supergrupo_canal.png)
 
-### Selecionar timer de autodestruição de mensagens em um chat secreto
+### 4.22 Selecionar timer de autodestruição de mensagens em um chat secreto
 
 ![Selecionar timer de autodestruição](img/checklist/selecionar_timer_autodestruicao.png)
 
-### Trocar foto de perfil
+### 4.23 Trocar foto de perfil
 
 ![Trocar foto do perfil](img/checklist/trocar_foto_perfil.png)
 
-### Validar ao logar em um novo aparelho
+### 4.24 Validar ao logar em um novo aparelho
 
 ![Validar ao logar](img/checklist/validar_ao_logar.png)
