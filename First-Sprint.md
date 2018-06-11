@@ -11,9 +11,9 @@ ___
 
 ## **Introdução**
 
-<p align=justify>Na Métodologi Ágil as funcionalidades, ou como chamado <i>User Stories</i> (US), são partes do <i>Product Backlog</i> que é onde estão todas as US que serão implementadas durante as <i>Sprints</i>. As <i>Sprints</i> são periodos de tempo de duas à quatro semanas em que se pegam algumas US's do <i>Product Backlog</i> e são colocadas no <i>Backlog</i> da <i>Sprint</i> para serem feitos durante esse periodo de tempo chamado <i>Sprint</i>.</p>
+<p align=justify>Na Métodologi Ágil as funcionalidades, ou como chamadas <i>User Stories</i> (US), são partes do <i>Product Backlog</i> que é onde estão todas as US que serão implementadas durante as <i>Sprints</i>. As <i>Sprints</i> são periodos de tempo de duas à quatro semanas em que se pegam algumas US's do <i>Product Backlog</i> e são colocadas no <i>Backlog</i> da <i>Sprint</i> para serem feitos durante as <i>Sprint</i>.</p>
 
-<p align=justify>Durante as <i>Sprints</i> são feitas reuniões diárias, como mostrada na imagem abaixo, e antes de cada <i>Sprint</i> são feitas reuniões para se definir quais funcionalidades, <i>User Stories</i>,  serão feitos.</p>
+<p align=justify>Durante as <i>Sprints</i> são feitas reuniões diárias, como mostrada na imagem abaixo, e antes de cada <i>Sprint</i> são feitas reuniões para se definir quais funcionalidades, <i>User Stories</i>,  serão feitas.</p>
 
 ![Métodologia àgil](img/metodologia_agil/metodologia-agil.jpg)
 
