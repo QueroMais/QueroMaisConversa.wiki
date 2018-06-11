@@ -42,7 +42,7 @@
 
 <br></br>
 
-## Introdução
+## 1. Introdução
 
 Trata-se de uma estratégia reconhecida para compreender as interações entre ambientes e sistemas. Assim como elicitar a parte comportamental do software, sua dinâmica e/ou seu fluxo. Segundo definição do dicionário Aurélio, o termo “cenário” significa: “Lugar onde ocorre algum fato, ou onde decorre a ação, ou parte da ação, de uma peça, romance, filme, etc”.
 
