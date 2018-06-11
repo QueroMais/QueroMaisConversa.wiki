@@ -1,5 +1,3 @@
-## Api do telegram
-
 Data|Descrição|Autor
 -|-|-
 01/04/18|Fez o RichPicture|Felipe
