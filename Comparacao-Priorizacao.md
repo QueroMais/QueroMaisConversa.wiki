@@ -11,6 +11,7 @@ Utilizando o House of Quality, MoSCoW e o First Things First é possível compar
 ### Tabela de Comparação
 ![Tabela de Comparacao](img/HoQ/tabelaComparacao.png)
 <br>
- As tabelas possuem um
+ As tabelas priorizam as funcionalidades de forma parecida garantindo assim que a
+ priorização ocorreu da melhor forma nas tabelas.
 <br>
 <br>
