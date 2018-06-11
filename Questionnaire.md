@@ -4,6 +4,8 @@
 |-|-|-|
 |27/03/18|Confecção do questionário|Cleber Júnior|
 |02/04/18|Inserindo resultados|Cleber Júnior|
+|10/06/18|Modificando Introdução e Referências |Hiroshi|
+|11/06/18|Revisão |Hiroshi|
 
 <br></br>
 
