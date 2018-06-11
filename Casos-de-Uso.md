@@ -408,7 +408,71 @@
 **Fluxo Principal:**  Este caso de uso se inicia quando o usuário utiliza o botão no canto superior esquerdo referente a uma lista de opções, e nessa lista seleciona a opção 'Política de Privacidade'.
 
 > -   **1.**  - Uma página textual com a política de privacidade do telegram é aberta.
+> -   **2.**  - O caso de uso é encerrado.
+
+**Fluxo alternativo:**  Não há fluxo alternativo.
+
+**Fluxo de Exceção:**  Não há fluxo de exceção.
+
+<br></br>
+
+### UC16: Compartilhar Telegram
+
+**Descrição:** .
+
+**Ator principal:**  Usuário.
+
+**Pré Condições:**  Conexão com a internet.
+
+**Fluxo Principal:** O fluxo tem inicio quando o usuário acessa no menu lateral a opção de convidar amigos.
+
+> - **1.** - O usuário seleciona a opção 'Convidar amigos'
+> - **2.** - O usuário seleciona a opção 'Compartilhar Telegram...'.
+> - **3.** - O usuário seleciona a rede social e é redirecionado para ela.
+> - **4.** - O caso de uso é encerrado.
+
+**Fluxo alternativo:**  Não há fluxo alternativo.
+
+**Fluxo de Exceção:**  Não há fluxo de exceção.
+
+<br></br>
+
+### UC17: Realizar Chamada
+
+**Descrição:**  Este caso de uso permite ao usuário realizar uma chamada de voz.
+
+**Ator principal:**  Usuário.
+
+**Pré Condições:**  Conexão com a internet e possuir o contato na sua lista.
+
+**Fluxo Principal:**  O usuário seleciona um contato.
+
+> -   **1.**  - O usuário seleciona o ícone de chamada.
+> -   **2.**  - O  outro usuário recebe a notificação de ligação e atende a chamada.
 > -   **3.**  - O caso de uso é encerrado.
+
+**Fluxo alternativo:**
+
+##### [FA] O usuário decide cancelar a chamada
+> - **1.** - O usuário seleciona o ícone de cancelar chamada.
+> - **2.** - A chamada é encerrada
+**Fluxo de Exceção:**  Não há fluxo de exceção.
+
+<br></br>
+
+### UC18: Adicionar Contato
+
+**Descrição:**  Este caso de uso permite ao usuário adicionar contatos no Telegram.
+
+**Ator principal:**  Usuário.
+
+**Pré Condições:**  Conexão com a internet e conhecer o número do do seu contato.
+
+**Fluxo Principal:**  Este caso de uso tem inicio em UC02, após visualizar o usuário seleciona no ícone de  "Adicionar Contato".
+
+> - **1.**  - O usuário preenche os campos de "Primeiro Nome" e o  campo de "Sobrenome" é opcional seleciona um país e digita o número do contato.
+> - **2.**  - E seleciona o ícone de adicionar.
+> - **3.** - O caso de uso é encerrado.
 
 **Fluxo alternativo:**  Não há fluxo alternativo.
 
