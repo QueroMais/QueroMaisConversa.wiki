@@ -14,7 +14,7 @@
 ## Sumário
 1. [Introdução](#1-introdução)
 2. [Cenários](#2-cenários)
-* 2.1 [Abrir um chat secreto](#2-1-abrir-um-chat-secreto)
+* 2.1 [Abrir um chat secreto](#21-abrir-um-chat-secreto)
 * 2.2 [Adicionar à lista negra](#2-2-adicionar-à-lista-negra)
 * 2.3 [Adicionar um bot](#2-3-adicionar-um-bot)
 * 2.4 [Apagar contato](#2-4-apagar-contato)
