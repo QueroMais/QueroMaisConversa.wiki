@@ -13,6 +13,8 @@ Data|Descrição|Autor
 2. [Observação](#2-observação)
 3. [Referências](#3-referências)
 
+<br></br>
+
 ## 1. Introdução
 As observações fornecem uma maneira direta de se examinar indivíduos em seu ambiente e como eles
 desempenham o seu trabalho ou tarefas e executam processos. É particularmente útil para processos detalhados
