@@ -23,6 +23,26 @@
 * 1.2 [Diagrama Abrir Chat](#diagrama-abrir-chat)
 2. [Especificações dos Casos de Uso do Diagrama Geral](#esp-geral)
 * 2.1 [UC01: Fazer login](#UC01)
+* 2.2 [UC02: Visualizar contatos](#UC02)
+* 2.3 [UC03: Visualizar chamadas recentes](#UC03)
+* 2.4 [UC04: Convidar amigos](#UC04)
+* 2.5 [UC05: Utilizar armazenamento em nuvem](#UC05)
+* 2.6 [UC06: Visualizar chats](#UC06)
+* 2.7 [UC07: Acessar perguntas frequentes](#UC07)
+* 2.8 [UC08: Acessar configurações](#UC08)
+* 2.9 [UC09: Gerenciar configurações de perfil](#UC09)
+* 2.10 [UC10: Gerenciar configurações gerais](#UC10)
+* 2.11 [UC11: Gerenciar configurações de mensagens](#UC11)
+* 2.12 [UC12: Utilizar Suporte](#UC12)
+* 2.13 [UC13: Vincular Conta](#UC13)
+* 2.14 [UC14: Fazer Pergunta](#UC14)
+* 2.15 [UC15: Acessar política de privacidade](#UC15)
+* 2.16 [UC16: Compartilhar Telegram](#UC16)
+* 2.17 [UC17: Realizar Chamada](#UC17)
+* 2.18 [UC18: Adicionar Contato](#UC18)
+* 2.19 [UC19: Gerenciar Chats](#UC19)
+* 2.20 [UC20: Abrir Chat](#UC20)
+
 
 ## Diagramas
 
@@ -416,7 +436,7 @@
 
 <br></br>
 
-### UC16: Compartilhar Telegram
+### <a name="UC16">UC16: Compartilhar Telegram</a>
 
 **Descrição:** .
 
@@ -437,7 +457,7 @@
 
 <br></br>
 
-### UC17: Realizar Chamada
+### <a name="UC17">UC17: Realizar Chamada</a>
 
 **Descrição:**  Este caso de uso permite ao usuário realizar uma chamada de voz.
 
@@ -460,7 +480,7 @@
 
 <br></br>
 
-### UC18: Adicionar Contato
+### <a name="UC18">UC18: Adicionar Contato</a>
 
 **Descrição:**  Este caso de uso permite ao usuário adicionar contatos no Telegram.
 
