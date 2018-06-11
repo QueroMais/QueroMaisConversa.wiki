@@ -13,7 +13,6 @@
 |10/06/18|Adicionando UC12, UC13, UC14 e UC15 á especificação de casos de uso do diagrama geral|Lucas Pereira|
 
 
-
 <br></br>
 
 ## Diagramas
@@ -31,7 +30,7 @@
 ## Especificações de casos de uso do diagrama geral:
 
 
-### UC01: Fazer login
+### <a name="UC01">UC01: Fazer login</a>
 
 **Descrição:** Este caso de uso permite o usuário acessar sua conta através de um login.
 
@@ -64,7 +63,7 @@
 
 <br></br>
 
-### UC02: Visualizar contatos
+### <a name="UC02">UC02: Visualizar contatos</a>
 
 **Descrição:** Este caso de uso permite o usuário o acesso aos contatos existentes no seu celular pelo aplicativo do telegram.
 
@@ -93,7 +92,7 @@
 
 <br></br>
 
-### UC03: Visualizar chamadas recentes
+### <a name="UC03">UC03: Visualizar chamadas recentes</a>
 
 **Descrição:** Este caso de uso permite ao usuário visualizar uma lista com o histórico de chamadas realizadas no aplicativo.
 
@@ -122,7 +121,7 @@
 
 <br></br>
 
-### UC04: Convidar amigos
+### <a name="UC04">UC04: Convidar amigos</a>
 
 **Descrição:** Este caso de uso permite ao usuário convidar um contato do seu celular para utilizar o telegram.
 
@@ -146,7 +145,7 @@
 
 <br></br>
 
-### UC05: Utilizar armazenamento em nuvem
+### <a name="UC05">UC05: Utilizar armazenamento em nuvem</a>
 
 **Descrição:** Este caso de uso permite ao usuário armazenar dados na nuvem.
 
@@ -164,7 +163,7 @@
 
 <br></br>
 
-### UC06: Visualizar chats
+### <a name="UC06">UC06: Visualizar chats</a>
 
 **Descrição:** Este caso permite ao usuário visualizar seus chats abertos.
 
@@ -185,7 +184,7 @@
 
 <br></br>
 
-### UC07: Acessar perguntas frequentes
+### <a name="UC07">UC07: Acessar perguntas frequentes</a>
 
 **Descrição:** Este caso de uso permite ao usuário acessar as perguntas frequentes sobre o telegram.
 
@@ -204,7 +203,7 @@
 
 <br></br>
 
-### UC08: Acessar configurações
+### <a name="UC08">UC08: Acessar configurações</a>
 
 **Descrição:** Este caso de uso permite ao usuário acessar as configurações do telegram.
 
@@ -222,7 +221,7 @@
 
 <br></br>
 
-### UC09: Gerenciar configurações de perfil
+### <a name="UC09">UC09: Gerenciar configurações de perfil</a>
 
 **Descrição:** Este caso de uso permite ao usuário gerenciar configurações de perfil.
 
@@ -264,7 +263,7 @@
 
 <br></br>
 
-### UC10: Gerenciar configurações gerais
+### <a name="UC10">UC10: Gerenciar configurações gerais</a>
 
 **Descrição:** Este caso de uso permite ao usuário gerenciar configurações gerais.
 
@@ -285,7 +284,7 @@
 
 <br></br>
 
-### UC11: Gerenciar configurações de mensagens
+### <a name="UC11">UC11: Gerenciar configurações de mensagens</a>
 
 **Descrição:** Este caso de uso permite ao usuário gerenciar configurações de mensagens.
 
@@ -315,7 +314,7 @@
 
 <br></br>
 
-### UC12: Utilizar Suporte
+### <a name="UC12">UC12: Utilizar Suporte</a>
 
 **Descrição:** Este caso de uso permite ao usuário utilizar o suporte do telegram.
 
@@ -333,7 +332,7 @@
 
 <br></br>
 
-### UC13: Vincular Conta
+### <a name="UC13">UC13: Vincular Conta</a>
 
 **Descrição:** Este caso de uso permite ao usuário vincular uma nova conta ao telegram.
 
@@ -365,7 +364,7 @@
 
 <br></br>
 
-### UC14: Fazer Pergunta
+### <a name="UC14">UC14: Fazer Pergunta</a>
 
 **Descrição:** Este caso de uso permite ao usuário fazer uma pergunta ao suporte do telegram.
 
@@ -389,7 +388,7 @@
 
 <br></br>
 
-### UC15: Acessar política de privacidade
+### <a name="UC15">UC15: Acessar política de privacidade</a>
 
 **Descrição:**  Este caso de uso permite ao usuário acessar a política de privacidade do telegram.
 
@@ -408,7 +407,7 @@
 
 <br></br>
 
-### UC19: Gerenciar Chats
+### <a name="UC19">UC19: Gerenciar Chats</a>
 
 **Descrição:** Esse caso de uso permite o usuário gerenciar vários chats e conversas.
 
@@ -435,7 +434,7 @@
 
 <br><br>
 
-### UC20: Abrir chat
+### <a name="UC20">UC20: Abrir chat</a>
 
 **Descrição:** Esse caso de uso descreve o fluxo para abrir um chat.
 
@@ -457,7 +456,7 @@
 
 <br></br>
 
-### UC21: Criar chat secreto
+### <a name="UC21">UC21: Criar chat secreto</a>
 
 **Descrição:** Esse caso de uso descreve o fluxo para criar um chat secreto
 
@@ -477,7 +476,7 @@
 
 <br></br>
 
-### UC22: Criar Grupo
+### <a name="UC22">UC22: Criar Grupo</a>
 
 **Descrição:** Este caso de uso permite ao usuário criar um grupo.
 
@@ -499,7 +498,7 @@
 
 <br></br>
 
-### UC23: Criar Canal
+### <a name="UC23">UC23: Criar Canal</a>
 
 **Descrição:** Este caso de uso permite ao usuário criar um canal.
 
@@ -527,7 +526,7 @@
 
 <br></br>
 
-### UC24: Gerenciar Chat
+### <a name="UC24">UC24: Gerenciar Chat</a>
 
 **Descrição:** Este caso de uso permite ao usuário gerenciar um chat.
 
@@ -548,7 +547,7 @@
 **Condições posteriores:** O chat é gerenciado.
 
 
-### UC25: Gerenciar Grupo
+### <a name="UC25">UC25: Gerenciar Grupo</a>
 
 **Descrição:** Este caso de uso permite ao usuário gerenciar um grupo.
 
@@ -569,7 +568,7 @@
 **Condições posteriores:** O grupo é gerenciado.
 
 
-### UC26: Gerenciar Canal
+### <a name="UC26">UC26: Gerenciar Canal</a>
 
 **Descrição:** Este caso de uso permite ao usuário gerenciar um canal.
 
@@ -590,7 +589,7 @@
 **Condições posteriores:** O canal é gerenciado.
 
 
-### UC27: Gerenciar Chat Secreto
+### <a name="UC27">UC27: Gerenciar Chat Secreto</a>
 
 **Descrição:** Este caso de uso permite ao usuário gerenciar um chat secreto.
 
@@ -615,7 +614,7 @@
 
 ## Especificações de casos de uso abrir chat:
 
-### UC28: Abrir chat
+### <a name="UC28">UC28: Abrir chat</a>
 
 **Descrição:** Este caso de uso permite o usuário acessar acessar um chat privado ou de grupo.
 
@@ -646,7 +645,7 @@
 
 **Condições posteriores:** Condições posteriores: O usuário pode enviar e ler mensagens.
 
-### UC29: Enviar mensagem de texto
+### <a name="UC29">UC29: Enviar mensagem de texto</a>
 
 **Descrição:** Este caso de uso permite o usuário enviar uma mensagem de texto em um chat.
 
@@ -679,7 +678,7 @@
 
 **Condições posteriores:** Condições posteriores: A mensagem é enviada.
 
-### UC30: Enviar localização
+### <a name="UC30">UC30: Enviar localização</a>
 
 **Descrição:** Este caso de uso permite ao usuário enviar uma localização.
 
@@ -708,7 +707,7 @@
 
 **Condições posteriores:** A localização é enviada.
 
-### UC31: Enviar audio
+### <a name="UC31">UC31: Enviar audio</a>
 
 **Descrição:** Este caso de uso permite ao usuário enviar uma mensagem de voz.
 
@@ -731,7 +730,7 @@
 
 **Condições posteriores:** O áudio é enviado.
 
-### UC32: Enviar Imagem
+### <a name="UC32">UC32: Enviar Imagem</a>
 
 **Descrição:** Este caso de uso permite ao usuário enviar uma imagem.
 
@@ -761,7 +760,7 @@
 
 **Condições posteriores:** A foto é enviada.
 
-### UC33: Compartilhar contato
+### <a name="UC33">UC33: Compartilhar contato</a>
 
 **Descrição:** Este caso de uso permite ao usuário compartilhar um contato.
 
@@ -778,7 +777,7 @@
 
 **Condições posteriores:** O contato é enviado.
 
-### UC34: Enviar música
+### <a name="UC34">UC34: Enviar música</a>
 
 **Descrição:** Este caso de uso permite ao usuário enviar uma música.
 
@@ -795,7 +794,7 @@
 
 **Condições posteriores:** O contato é enviado.
 
-### UC35: Enviar Video
+### <a name="UC35">UC35: Enviar Video</a>
 
 **Descrição:** Este caso de uso permite ao usuário enviar um video.
 
@@ -825,7 +824,7 @@
 
 **Condições posteriores:** O vídeo é enviado.
 
-### UC36: Enviar arquivo
+### <a name="UC36">UC36: Enviar arquivo</a>
 **Descrição:** Este caso de uso permite ao usuário enviar um arquivo.
 
 **Ator principal:** Usuário.
@@ -840,7 +839,7 @@
 
 **Condições posteriores:** O arquivo é enviado.
 
-### UC37: Stickers e emoticons
+### <a name="UC37">UC37: Stickers e emoticons</a>
 
 **Descrição:** Este caso de uso permite ao usuário enviar um sticker ou emoticon.
 
@@ -865,7 +864,7 @@
 
 **Condições posteriores:** O sticker ou emoticon é enviado.
 
-### UC38: Visualizar mensagens
+### <a name="UC38">UC38: Visualizar mensagens</a>
 
 **Descrição:** Este caso de uso permite ao usuário visualizar o histórico de mensagem de um chat.
 
