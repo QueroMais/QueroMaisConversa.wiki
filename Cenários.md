@@ -12,7 +12,7 @@
 <br></br>
 
 ## Sumário
-1. [1. Introdução](#introdução)
+1. [Introdução](#introdução)
 2. [Cenários](#cenários)
 * 2.1 [Abrir um chat secreto](#abrir-um-chat-secreto)
 * 2.2 [Adicionar à lista negra](#adicionar-à-lista-negra)
@@ -42,7 +42,7 @@
 
 <br></br>
 
-## 1. Introdução
+## Introdução
 
 Trata-se de uma estratégia reconhecida para compreender as interações entre ambientes e sistemas. Assim como elicitar a parte comportamental do software, sua dinâmica e/ou seu fluxo. Segundo definição do dicionário Aurélio, o termo “cenário” significa: “Lugar onde ocorre algum fato, ou onde decorre a ação, ou parte da ação, de uma peça, romance, filme, etc”.
 
