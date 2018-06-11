@@ -10,6 +10,6 @@ Data|Descrição|Autor
 
 ### Visão geral da aplicação
 
-Esta é a segunda versão do RichPictue geral com uma visão maior das funcionalidades do telegram. 
+Esta é a segunda versão do RichPictue geral com uma visão melhor das funcionalidades do telegram. 
 
 ![Version 2.0](img/richpicture_version/richpicture_2.0.jpg)
