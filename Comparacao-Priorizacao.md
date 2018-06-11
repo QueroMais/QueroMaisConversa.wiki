@@ -6,11 +6,11 @@ Data|Descrição|Autor
 <br></br>
 
 ### Introdução
+Utilizando o House of Quality, MoSCoW e o First Things First é possível comparar quais funcionalidades as priorizações decidiram como aspectos mais importante.
 
 ### Tabela de Comparação
-Após termos feito o FtF, Moscow e HoQ foi possível comparar quais pontos eles priorizavam entre si.
-<br>
 ![Tabela de Comparacao](img/HoQ/tabelaComparacao.png)
 <br>
+ As tabelas possuem um
 <br>
 <br>
