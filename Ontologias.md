@@ -4,6 +4,7 @@
 |-|-|-|
 |17/04/18|Criação do documento |Guilherme|
 |20/04/18|Atualização da Classes do documento |Hiroshi|
+|21/04/18|Novas Imagens das Classes | Hiroshi|
 
 <br></br>
 
@@ -66,15 +67,30 @@ Alguns dos termos escolhidos são:
 ### 5. Classes principais
 
 #### 5.1 Spacial Things
+
+A Classe Spatial Thing define as condições de Existência de Pessoas, Eventos e Lugares
+
 ![Coisa_Existe](img/ontologia/Coisa_Existe.jpg)
 
 #### 5.2 Event
+
+Cada conversa é um Eventos.
+Um Evento ocorre em um espaço/tempo e pode ou não ter a participação de agentes ativos ou passivos.
+
+
 ![Evento](img/ontologia/Evento.jpg)
 
 #### 5.3 Timeline
+
+Cada Evento ocorre dentro de uma linha de tempo
+
 ![Linha_Tempo](img/ontologia/Linha_Tempo.jpg)
 
 #### 5.4 Document
+
+Uma Conversa gera um Log que é um tipo de Documento sendo composta por mensagens 
+cada mensagem possui um autor, conteúdo e tempo
+
 ![Documento](img/ontologia/Documento.jpg)
 
 ### 6. Referências
