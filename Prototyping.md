@@ -5,6 +5,8 @@
 |28/03/18|Confecção do protótipo|Cleber, Hiroshi|
 |08/06/18|Adicionando o protótipo à Wiki|Cleber|
 |10/06/18|Sumário adicionado|Mateus Nóbrega|
+|10/06/18|Modificando Introdução e Referências |Hiroshi|
+|11/06/18|Revisão |Hiroshi|
 
 <br></br>
 
