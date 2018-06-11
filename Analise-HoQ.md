@@ -6,7 +6,7 @@ Data |Descrição | Autor
 05/06/18 | Inserindo versão 2 da HoQ | Hiroshi
 
 ### Introdução
-Uma Inpeção de Fagan é um processo estruturado para encotrar defeitos em documentos.
+Uma Inspeção de Fagan é um processo estruturado para encotrar defeitos em documentos.
 O seu nome remete ao seu criador Michael Fagan que é conhecido como o seu inventor formal.
 
 Ela define um processo em que atividade com criterios específicados de entrada e saída em
