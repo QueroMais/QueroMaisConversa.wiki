@@ -8,7 +8,7 @@ Data|Descrição|Autor
 
 <br></br>
 
-### Introdução
+### 1. Introdução
 -----
 
 Após a aplicação das técnicas de elicitação, vários requisitos foram elicitados para definir por onde começar a desenvolver, com o intuito de entregar desde o começo, agregando valor ao cliente. Para isso, foi necessário priorizar esses requisitos. 
@@ -23,7 +23,7 @@ Could Have|São requisitos desejáveis, devem ser implementados quando houver di
 Would Have|São requisitos com baixo retorno ou não adequados para serem realizados, a implementação desses requisitos deve ter a concordância do cliente.
 
 
-### Versões
+### 2. Versões
 ------
 
 **MoSCoW 1.0 -** Nossa [[primeira versão|MoSCoW 1.0]] do MoSCoW foi feita priorizando os requisitos da aplicação Telegram de forma geral e ordenando nossa tabela por prioridade.
@@ -31,7 +31,7 @@ Would Have|São requisitos com baixo retorno ou não adequados para serem realiz
 
 **MoSCoW 2.0 -** Nossa [[segunda versão|MoSCoW 2.0]] do MoSCoW foi feita priorizando primeiramente os módulos da aplicação Telegram, gerando uma tabela de priorização de módulos e posteriormente outras tabelas priorizando os requisitos de cada módulo, todas ordenadas por prioridade.
 
-### Referências
+### 3. Referências
 -----
 
 - [1] SIMONE DINIZ JUNQUEIRO BARBOSA, BRUNO SANTANA DA SILVA, Interação Humano-Computador, 1ª Edição, Editora Campus, 2010.
