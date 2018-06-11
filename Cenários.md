@@ -237,7 +237,7 @@ Os cenários têm como foco as atividades que as pessoas realizam nas organizaç
 |**Exceção:**|A [internet cair](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#internet-cair) durante o procedimento.|
 |**Episódios:**|Clica na área de [contatos](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato).<br></br> **Restrição:** Necessita ter o [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato) adicionado antes.<br></br> Seleciona o [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato) para o qual quer ligar.<br></br> Clica na descrição ou menu de opções e depois clica no ícone para iniciar a chamada com o [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato).|
 
-#### <a name="limpar-historico">Limpar histórico de mensagens</a>
+#### 2.18 Limpar histórico de mensagens
 
 |**Título:**|limpar histórico de mensagens|
 |:---------:|:----------------------------|
