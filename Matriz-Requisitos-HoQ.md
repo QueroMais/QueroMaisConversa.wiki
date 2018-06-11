@@ -6,6 +6,12 @@ Data |Descrição | Autor
 
 ### 1. Introdução
 
+A matriz de rastreabilidade de requisitos é uma tabela que liga os requisitos de produto desde as suas
+origens até as entregas que os satisfazem. A utilização de uma matriz de rastreabilidade ajuda a garantir que
+cada requisito adiciona valor de negócio através da sua ligação aos objetivos de negócio e aos objetivos do
+projeto. Ela fornece um meio de rastreamento do início ao fim do ciclo de vida do projeto, ajudando a garantir
+que os requisitos aprovados na documentação sejam entregues no final do projeto. Finalmente, ela fornece
+uma estrutura de gerenciamento das mudanças do escopo do produto.[1].
 
 ### 2. Matriz de Requisitos da House Of Quality
 ___
@@ -52,3 +58,6 @@ Cód. | Cód. Assoc | Prioridade | Complexidade | Fase | Descrição | Tipo | So
 38	| 8.1	| 3	| 7.0	| Inicial	| Gostaria de integrar os meus bots com diferentes serviços, para integrar mais | Funcional |idades ao meu bot.	| Funcional |	Usuário	| Grupo do Rajesh	| Concluído	| 27/03/18
 39	| 8.2	| 3	| 9.0	| Inicial	| Gostaria de implementar uma API para poder desenvolver bots para o app.	| Funcional |	Usuário	| Grupo do Rajesh	| Concluído	| 20/03/18
 40	| 8.3	| 4	| 8.0	| Inicial	| Gostaria de customizar meu cliente para usá-lo numa cor diferente.	| Funcional |	Usuário	| Grupo do Rajesh	| Concluído	| 27/03/18
+
+### 3. Referencias
+[1]PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK® 5a. ed. EUA: Project Management Institute, 2013.
