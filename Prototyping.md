@@ -13,7 +13,7 @@
 ## Sumário
 
 1. [Introdução](#1-introdução)
-2. [Funcionalidades Encontradas](#-funcionalidades-encontradas)
+2. [Funcionalidades Encontradas](#2-funcionalidades-encontradas)
 3. [Protótipo](#3-protótipo)
 * 3.1 [Visão Geral das telas](#31-visao-geral-das-telas)
 * 3.2 [Tela inicial do aplicativo](#32-tela-inicial-do-aplicativo)
