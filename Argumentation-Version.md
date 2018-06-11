@@ -3,7 +3,6 @@
 
 1. [Introdução](#1-introdução)
 2. [Versões das Argumentações](#versões-das-argumentações)
-3. [Resultados](#3-resultados)
 
 ### 1. Introdução
 
