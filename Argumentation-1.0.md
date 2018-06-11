@@ -2,9 +2,9 @@
 
 ### Histórico
 
-Data|Descrição|Autor
--|-|-
-
+|Data|Descrição|Autor|
+|-|-|-|
+|28/03|Modelagem da argumentação| Felipe Borges
 ___
 
 ### Grafo ACE
