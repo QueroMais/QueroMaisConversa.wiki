@@ -237,7 +237,7 @@ Os cenários têm como foco as atividades que as pessoas realizam nas organizaç
 |**Exceção:**|A [internet cair](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#internet-cair) durante o procedimento.|
 |**Episódios:**|Clica na área de [contatos](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato).<br></br> **Restrição:** Necessita ter o [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato) adicionado antes.<br></br> Seleciona o [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato) para o qual quer ligar.<br></br> Clica na descrição ou menu de opções e depois clica no ícone para iniciar a chamada com o [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato).|
 
-#### 2.18 Limpar histórico de mensagens
+#### <a name="218-limpar-historico">2.18 Limpar histórico de mensagens</a>
 
 |**Título:**|limpar histórico de mensagens|
 |:---------:|:----------------------------|
@@ -259,7 +259,7 @@ Os cenários têm como foco as atividades que as pessoas realizam nas organizaç
 |**Exceção:**|Não ter acesso à internet|
 |**Episódios:**|Entrar em um [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo), [canal](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#canal) ou [supergrupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#supergrupo).<br></br> Receber notificações de algum [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo), [canal](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#canal) ou [supergrupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#supergrupo).<br></br> **Restrição:** Para cada tipo de [chat](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#chat) existe um nível de [notificação](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#notifica%C3%A7%C3%A3o) diferente.|
 
-#### <a name="realizar-chamada">Realizar chamada de vídeo com um contato</a>
+#### <a name="219-realizar-chamada">2.19 Realizar chamada de vídeo com um contato</a>
 
 |**Título:**|realizar chamada de vídeo com um contato|
 |:---------:|:---------------------------------------|
@@ -270,7 +270,7 @@ Os cenários têm como foco as atividades que as pessoas realizam nas organizaç
 |**Exceção:**|A [internet cair](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#internet-cair) durante o procedimento.<br></br> A bateria do celular acabar durante o procedimento.|
 |**Episódios:**|Clica na área de [contatos](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato).<br></br> Seleciona o [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato) com que deseja realizar chamada de vídeo.<br></br> Clica na descrição ou menu de opções.<br></br> Clica no ícone para de iniciar chamada de vídeo com o [contato](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#contato).|
 
-#### <a name="sair-de-chat">Sair de grupo, supergrupo ou canal</a>
+#### <a name="220-sair-de-chat">2.20 Sair de grupo, supergrupo ou canal</a>
 
 |**Título:**|sair de grupo, supergrupo ou canal|
 |:---------:|:---------------------------------|
@@ -281,7 +281,7 @@ Os cenários têm como foco as atividades que as pessoas realizam nas organizaç
 |**Exceção:**||
 |**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona algum [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo), [supergrupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#supergrupo) ou [canal](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#canal).<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica no menu de opções do [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo).<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona a opção sair do [grupo](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#grupo).|
 
-#### <a name="selecionar-timer">Selecionar timer de autodestruição de mensagem em um chat secreto</a>
+#### <a name="221-selecionar-timer">2.21 Selecionar timer de autodestruição de mensagem em um chat secreto</a>
 
 |**Título:**|selecionar timer de autodestruição de mensagem em um chat secreto|
 |:---------:|:-----------------------------|
@@ -292,7 +292,7 @@ Os cenários têm como foco as atividades que as pessoas realizam nas organizaç
 |**Exceção:**|Dispositivo que o [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) estiver utilizando desligar.|
 |**Episódios:**|Abrir menu de opções do [chat](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#chat) secreto.<br></br> Selecionar opção definir [timer](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#timer) de autodestruição.<br></br> Selecionar [timer](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#timer) de autodestruição dentre as opções disponíveis.|
 
-#### Trocar foto de perfil
+#### 2.23 Trocar foto de perfil
 
 |**Título:**|trocar foto de perfil|
 |:---------:|:--------------------|
@@ -303,7 +303,7 @@ Os cenários têm como foco as atividades que as pessoas realizam nas organizaç
 |**Exceção:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) não possuir uma imagem para definir como [foto de perfil](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#foto-de-perfil).<br></br> A [internet cair](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#internet-cair) durante o procedimento.|
 |**Episódios:**|O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica em configurações.<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) clica no ícone de definir [foto de perfil](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#foto-de-perfil).<br></br> O [usuário](https://github.com/QueroMais/QueroMaisConversa/wiki/L%C3%A9xicos#usu%C3%A1rio) seleciona uma imagem e confirma.|
 
-#### <a name="validar">Validar ao logar em um novo aparelho</a>
+#### <a name="224-validar">2.24 Validar ao logar em um novo aparelho</a>
 
 |**Título:**|validar ao logar em um novo aparelho|
 |:---------:|:-----------------------------------|
