@@ -21,7 +21,7 @@
 * 3.4 [Marcar mensagem como não lida](#34-marcar-mensagem-como-não-lida)
 * 3.5 [Votar no administrador do grupo](#35-votar-no-administrador-do-grupo)
 * 3.6 [Exportar mensagens](#36-exportar-mensagens)
-4. [Referências](#4-referencias)
+4. [Referências](#4-referências)
 ___
 <br></br>
 
