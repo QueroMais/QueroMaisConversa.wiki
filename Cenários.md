@@ -12,7 +12,7 @@
 <br></br>
 
 ## Sumário
-1. [Introdução](#introdução)
+1. [Introdução](#1. introdução)
 2. [Cenários](#cenários)
 * 2.1 [Abrir um chat secreto](#abrir-um-chat-secreto)
 * 2.2 [Adicionar à lista negra](#adicionar-à-lista-negra)
