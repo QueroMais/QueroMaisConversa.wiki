@@ -5,11 +5,11 @@
 2. [Versões das Argumentações](#versões-das-argumentações)
 3. [Resultados](#3-resultados)
 
-### Introdução
+### 1. Introdução
 
 O modelo de argumentação utilizando o grafo ACE é um sistema de modelagem que procura solucionar conflitos e identificar pontos não resolvidos em uma discussão no contexto de **Software Requirements**.
 
-##### Versões das Argumentações
+### 2. Versões das Argumentações
 
  + [[Versão 1.0|Argumentation-1.0]]
  + [[Argumentação de Atratividade : 1.0|argumentacao-atratividade-telegram]]
