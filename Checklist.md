@@ -10,32 +10,32 @@ ___
 ## Sumário
 
 1. [Introdução](#1-introdução)
-2. [Checklist](#2-Checklist)
+2. [Checklist](#2-checklist)
 3. [Tabela de Inspeção](#3-tabela-de-inspeção)
-* 4.1 Abri chat secreto(#41-abri-chat-secreto)
-* 4.2 Adicionar à lista negra
-* 4.3 Adicionar um bot
-* 4.4 Apagar contato
-* 4.5 Conversar com contato
-* 4.6 Convidar amigos
-* 4.7 Convidar para o grupo via link
-* 4.8 Criar canal
-* 4.9 Criar grupo
-* 4.10 Criar supergrupo
-* 4.11 Criar um bot
-* 4.12 Definir papel de parede
-* 4.13 Enviar arquivo
-* 4.14 Enviar audio
-* 4.15 Enviar sticker
-* 4.16 Fixar mensagem
-* 4.17 Ligar para um contato
-* 4.18 Limpar histórico de mensagens
-* 4.19 Notificações
-* 4.20 Realizar chamada de vídeo com um contato
-* 4.21 Sair de grupo, supergrupo ou canal
-* 4.22 Selecionar timer de autodestruição de mensagens em um chat secreto
-* 4.23 Trocar foto de perfil
-* 4.24 Validar ao logar em um novo aparelho
+* 4.1 [Abri chat secreto](#41-abri-chat-secreto)
+* 4.2 [Adicionar à lista negra](#42-adicionar-à-lista-negra)
+* 4.3 [Adicionar um bot](#43-adicionar-um-bot)
+* 4.4 [Apagar contato](#44-apagar-contato)
+* 4.5 [Conversar com contato](#45-conversar-com-contato)
+* 4.6 [Convidar amigos](#46-convidar-amigo)
+* 4.7 [Convidar para o grupo via link](#47-convidar-para-o-grupo-via-link)
+* 4.8 [Criar canal](#48-criar-canal)
+* 4.9 [Criar grupo](#49-criar-grupo)
+* 4.10 [Criar supergrupo](#410-criar-supergrupo)
+* 4.11 [Criar um bot](#411-criar-um-bot)
+* 4.12 [Definir papel de parede](#411-definir-papel-de-parede)
+* 4.13 [Enviar arquivo](#413-enviar-arquivo)
+* 4.14 [Enviar audio](#414-enviar-audio)
+* 4.15 [Enviar sticker](#415-enviar-sticker)
+* 4.16 [Fixar mensagem](#416-fixar-mensagem)
+* 4.17 [Ligar para um contato](#417-ligar-para-um-contato)
+* 4.18 [Limpar histórico de mensagens](#418-limpar-histórico-de-mensagens)
+* 4.19 [Notificações](#419-notificações)
+* 4.20 [Realizar chamada de vídeo com um contato](#420-realizar-chamada-de-vídeo-com-um-contato)
+* 4.21 [Sair de grupo, supergrupo ou canal](#421-sair-de-grupo-supergrupo-ou-canal)
+* 4.22 [Selecionar timer de autodestruição de mensagens em um chat secreto](#422-selecionar-timer-de-autodestruição-de-mensagens-em-um-chat-secreto)
+* 4.23 [Trocar foto de perfil](#423-trocar-foto-de-perfil)
+* 4.24 [Validar ao logar em um novo aparelho](#424-validar-ao-logar-em-um-novo-aparelho)
 
 ## 2. Checklist
 ____________
