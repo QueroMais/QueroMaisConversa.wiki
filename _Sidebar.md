@@ -24,7 +24,7 @@
 
  + [[House of Quality|HoQ]]
 
- + [[Comparacao Priorizacao|Comparação entre Priorizações]]
+ + [[Comparação entre Priorizações|Comparacao Priorizacao]]
 
 #### **Modelagem**
 
