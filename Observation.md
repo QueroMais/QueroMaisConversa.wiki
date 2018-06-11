@@ -4,6 +4,7 @@ Data|Descrição|Autor
 -|-|-
 27/03/18|Desenvolvimento da observação|Lucas Siqueira e Felipe Borges
 10/06/18|Adição de Introdução | Lucas Hiroshi
+11/06/18|Revisão |Hiroshi
 
 <br></br>
 
