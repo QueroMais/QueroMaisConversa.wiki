@@ -13,6 +13,8 @@ Data|Descrição|Autor
 3. [Versões](#3-versões)
 4. [Referências](#4-referências)
 
+<br></br>
+
 ### 1. Introdução
 -----
 
