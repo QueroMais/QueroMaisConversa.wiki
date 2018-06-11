@@ -7,6 +7,6 @@ Data|Descrição|Autor
 
 ___
 
-RichPicture sobre a criação de novos usuários no Telegram.
+### RichPicture sobre a criação de novos usuários no Telegram.
 
 ![Chat Secreto](img/richpicture_version/richpicture_novos_usuarios.jpg)
