@@ -51,3 +51,6 @@ Para realizar a modelagem, foi decidido separar em cinco diagramas, definidos pe
 ### Referências:
 
 1. CHUNG, Lawrence et al. Non-functional requirements in software engineering. Springer Science & Business Media, 2012.
+2. MYLOPOULOS, John; CHUNG, Lawrence; YU, Eric. From object-oriented to goal-oriented requirements analysis. Communications of the ACM, v. 42, n. 1, p. 31-37, 1999.
+
+3. MYLOPOULOS, John; CHUNG, Lawrence; NIXON, Brian. Representing and using nonfunctional requirements: A process-oriented approach. IEEE Transactions on software engineering, v. 18, n. 6, p. 483-497, 1992.
