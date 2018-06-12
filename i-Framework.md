@@ -7,6 +7,7 @@
 |16/05/18|Primeira versão do SD e SR da API|Cleber, Hiroshi, Mateus|
 |16/05/18|Primeira versão do SD de grupo, SR administrador, SR usuário do grupo|Lucas Siqueira
 |05/06/18|Introdução|Mateus Nóbrega|
+|11/06/18|Adicionando referências|Felipe Borges|
 
 <br></br>
 
@@ -66,3 +67,8 @@ ______________________
 
 ### 3.5 Api SR
 ![Api SR](img/i_estrela/sr/Strategic_Rationale1_api.jpg)
+
+
+### Referências:
+
+1. SERRANO, Maurício. Desenvolvimento Intencional de Software Transparente Baseado em Argumentação. 2011. Tese de Doutorado. PUC-Rio.
