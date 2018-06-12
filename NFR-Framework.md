@@ -9,6 +9,7 @@
 |07/05/18|Primeira versão do NFR do chat|Felipe Borges|
 |07/05/18|Primeira versão do NFR de privacidade|Lucas Macêdo|
 |05/06/18|Introdução|Mateus Nóbrega|
+|11/06/18|Adicionando Referências|Felipe Borges|
 
 <br></br>
 
@@ -46,3 +47,7 @@ Para realizar a modelagem, foi decidido separar em cinco diagramas, definidos pe
 
 ### 2.5 NFR Privacidade
 ![Privacidade](img/nfr/privacidade.jpg)
+
+### Referências:
+
+1. CHUNG, Lawrence et al. Non-functional requirements in software engineering. Springer Science & Business Media, 2012.
