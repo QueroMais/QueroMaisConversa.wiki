@@ -1,6 +1,7 @@
 |Data|Descrição|Autor|
 |-|-|-|
 |10/06|Criacao do documento| Felipe Borges
+|11/06|Adicionando referências| Felipe Borges
 
 ### Inspeção AD-HOC
 
@@ -20,10 +21,6 @@ Podem conferir na nossa wiki que esses aspectos se encontram nos casos de usos, 
 
 Os únicos artefato que tinha carência de informações desses aspectos era a Argumentação e os Cenários, no caso dos cenários foi adicionado o cenário de [_Adicionar o Bot_](https://github.com/QueroMais/QueroMaisConversa/wiki/Cen%C3%A1rios#adicionar-um-bot) e na argumentação criamos um [grafo dedicado a esses aspectos](https://github.com/QueroMais/QueroMaisConversa/wiki/argumentacao-atratividade-telegram).  
 
-BibTex do artigo:
-```
-@article{araujoinspeccoes,
-  title={Inspe{\c{c}}{\~o}es de Requisitos de Software Utilizando PBR e Apoio Ferramental},
-  author={Ara{\'u}jo, Lu{\'\i}s Felipe Santos Silva Wladmir and Travassos, Chapetta Guilherme Horta}
-}
-```
+### Referências:
+
+1. MELO, Silvana M. Inspeção de Software. University of São Paulo: São Carlos, SP, 2009.
